@@ -1,0 +1,427 @@
+﻿[Script Info]
+Title: Português (Brasil)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 624
+PlayResY: 366
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: sign_31629_361_The_Proud_Fallen,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0215,1
+Style: sign_31789_361_7_Mortal_Sins,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0030,0030,0235,1
+Style: songs,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H0060432F,&H0060432F,1,1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: sign_22320_263_Bath,Arial,28,&H006C7471,&H000000FF,&H00E8EDE5,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,1,0125,0040,0205,1
+Style: sign_25638_308_Lucifer_sama_3_P,Arial,12,&H000A0907,&H000000FF,&H00E9E9E9,&H006AA4C3,1,0,0,0,100,100,0,-15,1,4,0,2,0220,0010,0110,1
+Style: sign_25688_309_Lucifer_sama_5_P,Arial,12,&H00121414,&H000000FF,&H00F1F3F5,&H006AA4C3,1,0,0,0,100,100,0,-35,1,4,0,2,0480,0000,0220,1
+Style: sign_33854_395_Unleashed_Wrath,Times New Roman,30,&H00FBFEFF,&H000000FF,&H005559D2,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0045,1
+Style: sign_33854_394_Episode_8,Times New Roman,22,&H00FFFBFB,&H000000FF,&H005A67CC,&H00000000,1,0,0,0,100,100,0,-15,1,3,0,7,0170,0030,0245,1
+Style: sign_33974_396_Illustration__Mi,Times New Roman,12,&H00FFF8FF,&H000000FF,&H00803549,&H00909393,1,0,0,0,100,100,0,0,1,3,0,1,0060,0050,0050,1
+Style: sign_3204_29_Sete_Pecados_Cap,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0162,0162,0235,1
+Style: sign_4702_30_Gula_Inocente,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0217,0217,0215,1
+Style: sign_22320_264_Banheira_____Ocu,Arial,28,&H006C7471,&H000000FF,&H00E8EDE5,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,1,0125,0203,0205,1
+Style: sign_25638_308_L__cifer_sama_3_,Arial,12,&H000A0907,&H000000FF,&H00E9E9E9,&H006AA4C3,1,0,0,0,100,100,0,-15,1,4,0,2,0371,0161,0110,1
+Style: sign_25688_309_L__cifer_sama_5_,Arial,12,&H00121414,&H000000FF,&H00F1F3F5,&H006AA4C3,1,0,0,0,100,100,0,-35,1,4,0,2,0506,0026,0220,1
+Style: sign_33854_393_Epis__dio_8,Times New Roman,22,&H00FFFBFB,&H000000FF,&H005A67CC,&H00000000,1,0,0,0,100,100,0,-15,1,3,0,7,0170,0358,0245,1
+Style: sign_33854_394_Ira_Descontrolad,Times New Roman,30,&H00FBFEFF,&H000000FF,&H005559D2,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,0188,0188,0045,1
+Style: sign_33974_395_Ilustra____o__Sh,Times New Roman,12,&H00FFF8FF,&H000000FF,&H00803549,&H00909393,1,0,0,0,100,100,0,0,1,3,0,1,0060,0429,0050,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:26.45,0:00:30.16,Italics,A,0000,0000,0000,,Bem-vindos ao Gourmet Nouveau, direto\N da capital mundial da culinária, Paris.
+Dialogue: 0,0:00:30.16,0:00:33.07,Italics,A,0000,0000,0000,,E aqui está Beelzebub-sama,\N a deusa da culinária e Rainha da Gula,
+Dialogue: 0,0:00:33.07,0:00:36.37,Italics,A,0000,0000,0000,,que veio nos guiar para \Num mundo de beleza e boa comida.
+Dialogue: 0,0:00:36.37,0:00:38.46,Main,F,0000,0000,0000,,Obrigado pela comida,\N Beelzebub-sama.
+Dialogue: 0,0:00:38.67,0:00:42.72,Main,Beelze,0000,0000,0000,,Pessoal, sejam bem-vindos\N ao meu jantar guloso.
+Dialogue: 0,0:00:43.08,0:00:47.18,Main,Beelze,0000,0000,0000,,Hoje, nós comeremos\N juntos e ficaremos...
+Dialogue: 0,0:00:47.51,0:00:49.01,Main,Lucifer,0000,0000,0000,,Isso é engraçado demais.
+Dialogue: 0,0:00:50.16,0:00:53.45,Main,Lucifer,0000,0000,0000,,Você está reunindo seguidores \Ncom essa festa cafona?
+Dialogue: 0,0:00:53.45,0:00:54.94,Main,Lucifer,0000,0000,0000,,Mas que vulgar.
+Dialogue: 0,0:00:55.18,0:00:58.66,Main,Lucifer,0000,0000,0000,,O Sexto Pecado, Beelzebub da Gula.
+Dialogue: 0,0:00:58.94,0:01:00.98,Main,Beelze,0000,0000,0000,,L-Lúcifer?
+Dialogue: 0,0:01:01.49,0:01:04.69,Main,Lucifer,0000,0000,0000,,Não me convidaram,\N mas resolvi vir por conta.
+Dialogue: 0,0:01:05.56,0:01:09.19,Main,Lucifer,0000,0000,0000,,Você sabe o que estou \Nfazendo na superfície, não é?
+Dialogue: 0,0:01:09.19,0:01:11.28,Main,Lucifer,0000,0000,0000,,Vou direto ao ponto.
+Dialogue: 0,0:01:11.60,0:01:13.79,Main,Lucifer,0000,0000,0000,,Lute comigo.
+Dialogue: 0,0:01:13.98,0:01:15.01,Main,Beelze,0000,0000,0000,,Lutar?
+Dialogue: 0,0:01:15.99,0:01:19.72,Main,Lucifer,0000,0000,0000,,Meu lema é sempre lutar\N no território inimigo.
+Dialogue: 0,0:01:20.40,0:01:23.80,Main,Lucifer,0000,0000,0000,,Vamos ver quem come mais. \NCombina bem contigo.
+Dialogue: 0,0:01:24.13,0:01:26.04,Main,Beelze,0000,0000,0000,,Eu não...
+Dialogue: 0,0:01:26.04,0:01:30.64,Italics,A,0000,0000,0000,,Senhoras e senhores, temos a chance de ver \No quanto Beelzebub-sama consegue comer.
+Dialogue: 0,0:01:30.64,0:01:34.10,Italics,A,0000,0000,0000,,Apreciem a sua bela gula \Ne gravem isso em suas memórias.
+Dialogue: 0,0:01:34.34,0:01:35.57,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:01:36.00,0:01:37.31,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:01:37.65,0:01:38.29,Main,Beelze,0000,0000,0000,,Mas eu...
+Dialogue: 0,0:01:38.28,0:01:39.56,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:01:39.73,0:01:41.37,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:01:41.78,0:01:43.18,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:01:43.25,0:01:45.29,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:02:13.61,0:02:16.57,sign_3204_29_Sete_Pecados_Cap,,0000,0000,0000,,{\fad(361,1)}Sete Pecados Capitais
+Dialogue: 0,0:03:16.09,0:03:20.05,sign_4702_30_Gula_Inocente,,0000,0000,0000,,{\fad(523,643)}Gula Inocente
+Dialogue: 0,0:03:23.34,0:03:25.53,Main,R,0000,0000,0000,,A Beelzebub-sama é tão fofa.
+Dialogue: 0,0:03:25.53,0:03:27.04,Main,R,0000,0000,0000,,Uma garota fofa e gulosa...
+Dialogue: 0,0:03:27.04,0:03:30.05,Main,R,0000,0000,0000,,Já sabemos quem vai ganhar essa.
+Dialogue: 0,0:03:34.75,0:03:36.85,Main,R2,0000,0000,0000,,Que bela postura à mesa...
+Dialogue: 0,0:03:37.43,0:03:39.55,Main,Levi,0000,0000,0000,,A Lúcifer-oneesama é maravilhosa.
+Dialogue: 0,0:03:39.55,0:03:41.31,Main,Levi,0000,0000,0000,,Quero que você coma a Levi também!
+Dialogue: 0,0:03:48.21,0:03:51.58,Main,Lucifer,0000,0000,0000,,Você seduz o coração das pessoas \Ne faz com que elas se corrompam.
+Dialogue: 0,0:03:51.58,0:03:53.70,Main,Lucifer,0000,0000,0000,,É assim que uma Rainha \NDemônio deve comer.
+Dialogue: 0,0:03:53.70,0:03:55.67,Main,Beelze,0000,0000,0000,,Isso é um concurso de comida.
+Dialogue: 0,0:03:55.67,0:03:57.03,Main,Lucifer,0000,0000,0000,,É claro.
+Dialogue: 0,0:04:03.38,0:04:05.28,Main,Levi,0000,0000,0000,,A Onee-sama já ganhou essa.
+Dialogue: 0,0:04:05.28,0:04:06.17,Main,Maria,0000,0000,0000,,Sim...
+Dialogue: 0,0:04:10.79,0:04:12.99,Italics,Lucifer,0000,0000,0000,,O quê? Minha barriga...
+Dialogue: 0,0:04:12.99,0:04:14.09,Main,Maria,0000,0000,0000,,Hein?
+Dialogue: 0,0:04:14.09,0:04:16.18,Main,Levi,0000,0000,0000,,Você consegue, Onee-sama!
+Dialogue: 0,0:04:18.03,0:04:21.55,Italics,A,0000,0000,0000,,A Beelzebub-sama conseguiu \Nalcançar nos últimos cinco minutos.
+Dialogue: 0,0:04:21.55,0:04:25.16,Italics,A,0000,0000,0000,,Agora é hora de a Rainha da Gula \Nmostrar do que é capaz.
+Dialogue: 0,0:04:26.15,0:04:27.11,Main,BG,0000,0000,0000,,Beelzebub-sama!
+Dialogue: 0,0:04:27.63,0:04:28.78,Italics,Lucifer,0000,0000,0000,,Eu consigo continuar!
+Dialogue: 0,0:04:28.78,0:04:31.26,Italics,Lucifer,0000,0000,0000,,Mas isso dói...
+Dialogue: 0,0:04:32.41,0:04:34.29,Main,,0000,0000,0000,,Burp, burp, burp...
+Dialogue: 0,0:04:41.67,0:04:44.60,Italics,A,0000,0000,0000,,Elas ficaram empatadas!
+Dialogue: 0,0:04:45.25,0:04:46.32,Main,Beelzebub,0000,0000,0000,,Burp...
+Dialogue: 0,0:04:46.32,0:04:49.39,Main,Lucifer,0000,0000,0000,,Bom, por hoje eu vou deixar passar.
+Dialogue: 0,0:04:49.39,0:04:50.79,Main,Levi,0000,0000,0000,,Onee-sama?
+Dialogue: 0,0:04:50.79,0:04:51.69,Main,Maria,0000,0000,0000,,Vamos!
+Dialogue: 0,0:04:56.82,0:04:58.59,Main,Lucifer,0000,0000,0000,,Não acredito que eu...
+Dialogue: 0,0:04:58.59,0:05:00.50,Main,Lucifer,0000,0000,0000,,Vou te contar.
+Dialogue: 0,0:05:00.90,0:05:01.87,Main,Lucifer,0000,0000,0000,,Que dor.
+Dialogue: 0,0:05:02.24,0:05:04.63,Main,Lucifer,0000,0000,0000,,Minha barriga dói.
+Dialogue: 0,0:05:08.67,0:05:10.75,Main,Lucifer,0000,0000,0000,,Ah, dá um tempo.
+Dialogue: 0,0:05:10.75,0:05:12.45,Main,Lucifer,0000,0000,0000,,Isso vai me fazer...
+Dialogue: 0,0:05:22.80,0:05:24.95,Main,Levi,0000,0000,0000,,Onee-sama! Ainda bem...
+Dialogue: 0,0:05:24.95,0:05:26.26,Main,Maria,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:05:26.26,0:05:27.47,Main,Lucifer,0000,0000,0000,,Onde nós estamos?
+Dialogue: 0,0:05:27.47,0:05:28.23,Main,Lucifer,0000,0000,0000,,Ai...
+Dialogue: 0,0:05:28.62,0:05:29.93,Main,Lucifer,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:05:29.93,0:05:30.96,Main,Lucifer,0000,0000,0000,,Onde nós estamos?
+Dialogue: 0,0:05:34.47,0:05:36.13,Main,Lucifer,0000,0000,0000,,Quem é você?
+Dialogue: 0,0:05:36.43,0:05:38.08,Main,Maria,0000,0000,0000,,Nós estamos num hospital.
+Dialogue: 0,0:05:38.41,0:05:40.85,Main,Maria,0000,0000,0000,,Você se lembra de \Ndesmaiar no banheiro?
+Dialogue: 0,0:05:40.85,0:05:42.56,Main,Lucifer,0000,0000,0000,,Desmaiar?
+Dialogue: 0,0:05:46.02,0:05:47.55,Main,Lucifer,0000,0000,0000,,Que patético...
+Dialogue: 0,0:05:47.55,0:05:49.06,Main,Lucifer,0000,0000,0000,,Eu só comi demais.
+Dialogue: 0,0:05:49.39,0:05:50.98,Main,D,0000,0000,0000,,Não é só por ter comido demais.
+Dialogue: 0,0:05:51.50,0:05:53.91,Main,D,0000,0000,0000,,Você está com uma \Ninflamação gástrica.
+Dialogue: 0,0:05:54.19,0:05:55.83,Main,Lucifer,0000,0000,0000,,Inflamação?
+Dialogue: 0,0:05:56.49,0:05:59.45,Main,D,0000,0000,0000,,Como você não tinha imunidade, \Nvocê foi muito afetada.
+Dialogue: 0,0:05:59.45,0:06:01.83,Main,D,0000,0000,0000,,Mas precisamos de outros exames \Npara saber os detalhes,
+Dialogue: 0,0:06:02.32,0:06:04.46,Main,D,0000,0000,0000,,então você deverá \Ncontinuar hospitalizada.
+Dialogue: 0,0:06:04.46,0:06:05.71,Main,D,0000,0000,0000,,Você tem algum parente?
+Dialogue: 0,0:06:06.63,0:06:08.24,Main,Maria,0000,0000,0000,,E-Eu?
+Dialogue: 0,0:06:08.24,0:06:10.60,Main,Levi,0000,0000,0000,,Não tem mais ninguém aqui.
+Dialogue: 0,0:06:10.60,0:06:11.96,Main,Maria,0000,0000,0000,,Realmente...
+Dialogue: 0,0:06:12.72,0:06:15.89,Main,Maria,0000,0000,0000,,Eu posso ser considerada\N parente dela.
+Dialogue: 0,0:06:15.89,0:06:18.10,Main,D,0000,0000,0000,,Então você vai ter que\N cuidar da papelada.
+Dialogue: 0,0:06:18.10,0:06:19.96,Main,D,0000,0000,0000,,A enfermeira vai te explicar tudo.
+Dialogue: 0,0:06:19.96,0:06:22.84,Main,D,0000,0000,0000,,São vários documentos,\N então venha por aqui.
+Dialogue: 0,0:06:22.84,0:06:24.19,Main,Maria,0000,0000,0000,,C-Certo.
+Dialogue: 0,0:06:27.83,0:06:29.70,Main,D,0000,0000,0000,,Totsuka Maria-san,
+Dialogue: 0,0:06:32.05,0:06:34.12,Main,D,0000,0000,0000,,qual é a sua relação com a paciente?
+Dialogue: 0,0:06:34.12,0:06:38.70,Main,Maria,0000,0000,0000,,Bem, é difícil de dizer, \Nmas nós estamos juntas.
+Dialogue: 0,0:06:39.09,0:06:40.66,Main,D,0000,0000,0000,,Isso vai ser um problema.
+Dialogue: 0,0:06:40.66,0:06:43.99,Main,Maria,0000,0000,0000,,Eu não vou servir?
+Dialogue: 0,0:06:44.54,0:06:47.01,Main,D,0000,0000,0000,,Não são só médicos \Nque curam doentes.
+Dialogue: 0,0:06:47.58,0:06:51.72,Main,D,0000,0000,0000,,Eles precisam da pessoa certa \Nao seu lado para dar apoio.
+Dialogue: 0,0:06:52.09,0:06:52.97,Main,D,0000,0000,0000,,Você me entende?
+Dialogue: 0,0:06:53.35,0:06:55.66,Main,Maria,0000,0000,0000,,É-É mesmo.
+Dialogue: 0,0:06:55.66,0:06:56.77,Main,Maria,0000,0000,0000,,Bem...
+Dialogue: 0,0:06:57.21,0:07:02.68,Main,Maria,0000,0000,0000,,Nós duas não vamos \Nnos separar tão cedo.
+Dialogue: 0,0:07:03.32,0:07:06.52,Main,Maria,0000,0000,0000,,Esse não é o único motivo, mas...
+Dialogue: 0,0:07:09.03,0:07:13.07,Main,R,0000,0000,0000,,Lamento, mas preciso que você \Nremova esses chifres.
+Dialogue: 0,0:07:13.07,0:07:13.75,Main,Lucifer,0000,0000,0000,,Hein?
+Dialogue: 0,0:07:13.75,0:07:14.88,Main,Lucifer,0000,0000,0000,,Você consegue vê-los?
+Dialogue: 0,0:07:14.88,0:07:15.66,Main,R,0000,0000,0000,,Sim?
+Dialogue: 0,0:07:20.26,0:07:23.64,Main,R,0000,0000,0000,,Ah, entendo. Tudo bem então.
+Dialogue: 0,0:07:24.89,0:07:27.14,Main,R2,0000,0000,0000,,Hm? O que é isso?
+Dialogue: 0,0:07:28.06,0:07:29.74,Main,R2,0000,0000,0000,,Ela tem dois corações?
+Dialogue: 0,0:07:29.74,0:07:31.29,Main,R2,0000,0000,0000,,Será que a máquina quebrou?
+Dialogue: 0,0:07:32.80,0:07:36.83,Main,Lucifer,0000,0000,0000,,Esse povo fica se preocupando \Ncom tanta coisa desnecessária.
+Dialogue: 0,0:07:36.83,0:07:39.72,Main,Lucifer,0000,0000,0000,,Eu não tenho mágica\N suficiente para isso.
+Dialogue: 0,0:07:41.31,0:07:42.13,Main,Maria,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:07:42.68,0:07:45.11,Main,Lucifer,0000,0000,0000,,Quem diria que eu \Nme apoiaria em você?
+Dialogue: 0,0:07:45.11,0:07:48.06,Main,Maria,0000,0000,0000,,Na verdade, isso \Nme deixa meio feliz.
+Dialogue: 0,0:07:48.06,0:07:50.23,Main,Lucifer,0000,0000,0000,,Hein? Com o quê?
+Dialogue: 0,0:07:50.23,0:07:51.39,Main,Maria,0000,0000,0000,,Não se preocupe.
+Dialogue: 0,0:08:00.53,0:08:03.54,Main,Lucifer,0000,0000,0000,,Por que eu estou aqui?
+Dialogue: 0,0:08:07.55,0:08:10.96,Main,Lucifer,0000,0000,0000,,Não tem privacidade alguma \Nsó com essa cortina em volta.
+Dialogue: 0,0:08:11.36,0:08:13.26,Main,Lucifer,0000,0000,0000,,Aqui é pequeno demais.
+Dialogue: 0,0:08:13.71,0:08:15.46,Main,Lucifer,0000,0000,0000,,Tudo aqui me irrita.
+Dialogue: 0,0:08:23.46,0:08:26.74,Main,Lucifer,0000,0000,0000,,Me impressiona alguém conseguir \Ndormir uma hora dessas.
+Dialogue: 0,0:08:26.74,0:08:28.39,Main,Lucifer,0000,0000,0000,,O que você está fazendo afinal?
+Dialogue: 0,0:08:29.45,0:08:31.07,Main,Lucifer,0000,0000,0000,,Já chega!
+Dialogue: 0,0:08:31.73,0:08:33.01,Main,N1,0000,0000,0000,,O que houve?
+Dialogue: 0,0:08:33.01,0:08:36.53,Main,Lucifer,0000,0000,0000,,Não está na cara? Aqui é tão \Nbarulhento que eu não consigo dormir.
+Dialogue: 0,0:08:36.53,0:08:39.18,Main,Lucifer,0000,0000,0000,,Eu pedi um quarto individual!\NO que está havendo aqui?!
+Dialogue: 0,0:08:39.64,0:08:41.54,Main,N1,0000,0000,0000,,Ordens da médica.
+Dialogue: 0,0:08:41.54,0:08:43.12,Main,Lucifer,0000,0000,0000,,Médica?
+Dialogue: 0,0:08:43.48,0:08:45.38,Main,N1,0000,0000,0000,,Você acabou de ser internada.
+Dialogue: 0,0:08:45.38,0:08:50.27,Main,N1,0000,0000,0000,,A enfermaria é aqui perto, daí podemos\N tratar de tudo o que acontecer.
+Dialogue: 0,0:08:51.43,0:08:52.68,Main,Lucifer,0000,0000,0000,,Que seja.
+Dialogue: 0,0:08:59.39,0:09:02.17,Main,Lucifer,0000,0000,0000,,Queria saber o que a\N Maria está fazendo.
+Dialogue: 0,0:09:03.97,0:09:05.93,Main,Lucifer,0000,0000,0000,,É bom ficar sozinha\N de vez em quando.
+Dialogue: 0,0:09:05.93,0:09:07.20,Main,Lucifer,0000,0000,0000,,É o máximo.
+Dialogue: 0,0:09:08.59,0:09:10.55,Main,Lucifer,0000,0000,0000,,Isso não combina comigo.
+Dialogue: 0,0:09:14.03,0:09:15.20,Main,Lucifer,0000,0000,0000,,Que demora!
+Dialogue: 0,0:09:15.20,0:09:18.21,Main,Lucifer,0000,0000,0000,,Quando é que vocês \Npensavam em vir me ver?
+Dialogue: 0,0:09:18.21,0:09:20.65,Main,Maria,0000,0000,0000,,Mas o horário de \Nvisita começou agora.
+Dialogue: 0,0:09:20.65,0:09:22.11,Main,Lucifer,0000,0000,0000,,E daí?
+Dialogue: 0,0:09:22.87,0:09:26.04,Main,N,0000,0000,0000,,Aqui uma toalha para você se secar \Ne de uma muda de roupas.
+Dialogue: 0,0:09:26.34,0:09:28.42,Main,N,0000,0000,0000,,Eu já venho retirar o seu soro.
+Dialogue: 0,0:09:30.06,0:09:32.04,Main,Levi,0000,0000,0000,,Levi vai te secar!
+Dialogue: 0,0:09:32.04,0:09:32.76,Main,Lucifer,0000,0000,0000,,Pode deixar!
+Dialogue: 0,0:09:32.76,0:09:34.09,Main,Lucifer,0000,0000,0000,,Eu faço isso sozinha!
+Dialogue: 0,0:09:35.50,0:09:37.00,Main,Lucifer,0000,0000,0000,,Que saco! Isso está atrapalhando!
+Dialogue: 0,0:09:37.00,0:09:39.09,Main,Maria,0000,0000,0000,,Cuidado aí!
+Dialogue: 0,0:09:39.09,0:09:41.77,Main,Lucifer,0000,0000,0000,,Por que nada acontece \Ncomo eu quero?!
+Dialogue: 0,0:09:47.01,0:09:49.38,Main,N,0000,0000,0000,,Nos avise quando você \Nterminar de se trocar.
+Dialogue: 0,0:09:49.38,0:09:51.23,Main,Maria,0000,0000,0000,,Muito obrigada.
+Dialogue: 0,0:09:51.84,0:09:53.48,Main,Levi,0000,0000,0000,,Pode deixar com a Levi!
+Dialogue: 0,0:09:53.48,0:09:54.89,Main,Levi,0000,0000,0000,,Tire essas roupas!
+Dialogue: 0,0:09:58.14,0:09:59.94,Main,Lucifer,0000,0000,0000,,Eu vou me queimar, idiota!
+Dialogue: 0,0:10:00.38,0:10:02.91,Main,Levi,0000,0000,0000,,A Onee-sama está de mau humor.
+Dialogue: 0,0:10:02.91,0:10:04.40,Main,Lucifer,0000,0000,0000,,Mau humor?
+Dialogue: 0,0:10:04.40,0:10:05.99,Main,Maria,0000,0000,0000,,Aconteceu algo essa noite?
+Dialogue: 0,0:10:05.99,0:10:07.47,Main,Lucifer,0000,0000,0000,,Ah, pode apostar que sim!
+Dialogue: 0,0:10:07.47,0:10:08.75,Main,Lucifer,0000,0000,0000,,Essa cama é muito dura.
+Dialogue: 0,0:10:08.75,0:10:09.86,Main,Lucifer,0000,0000,0000,,Não gostei do travesseiro.
+Dialogue: 0,0:10:09.86,0:10:10.72,Main,Lucifer,0000,0000,0000,,O quarto é muito pequeno.
+Dialogue: 0,0:10:10.72,0:10:11.66,Main,Lucifer,0000,0000,0000,,Temos que dormir muito cedo.
+Dialogue: 0,0:10:11.66,0:10:12.94,Main,Lucifer,0000,0000,0000,,Não estou nada confortável!
+Dialogue: 0,0:10:12.94,0:10:14.74,Main,Lucifer,0000,0000,0000,,O barulho de tosse \Ne roncos enche o saco!
+Dialogue: 0,0:10:14.74,0:10:16.51,Main,Lucifer,0000,0000,0000,,E eu não consigo dormir!
+Dialogue: 0,0:10:17.73,0:10:18.71,Main,Levi,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:10:18.71,0:10:20.80,Main,Maria,0000,0000,0000,,Você não pode só fazer cara feia \Nse estiver doendo.
+Dialogue: 0,0:10:21.50,0:10:24.15,Main,Lucifer,0000,0000,0000,,Falta um bilhão de anos para \Nvocê poder me dar bronca.
+Dialogue: 0,0:10:24.15,0:10:25.86,Main,Lucifer,0000,0000,0000,,Certo, isso doeu...
+Dialogue: 0,0:10:26.13,0:10:28.11,Main,Maria,0000,0000,0000,,Eu estou preocupada com você!
+Dialogue: 0,0:10:31.24,0:10:32.39,Main,Maria,0000,0000,0000,,Doutora!
+Dialogue: 0,0:10:32.83,0:10:35.54,Main,D,0000,0000,0000,,O analgésico intravenoso \Nparece não ter tido efeito.
+Dialogue: 0,0:10:36.06,0:10:37.61,Main,D,0000,0000,0000,,Teremos que usar um supositório.
+Dialogue: 0,0:10:37.61,0:10:39.43,Main,Lucifer,0000,0000,0000,,Supositório?
+Dialogue: 0,0:10:39.43,0:10:40.64,Main,D,0000,0000,0000,,Vou precisar ver seu bumbum.
+Dialogue: 0,0:10:41.01,0:10:42.32,Main,Lucifer,0000,0000,0000,,Mas eu...
+Dialogue: 0,0:10:42.32,0:10:43.79,Main,D,0000,0000,0000,,Não dê trabalho.
+Dialogue: 0,0:10:46.69,0:10:49.18,Main,Lucifer,0000,0000,0000,,Onde você está olhando?
+Dialogue: 0,0:10:52.07,0:10:53.88,Main,D,0000,0000,0000,,Vamos, tente relaxar.
+Dialogue: 0,0:10:54.13,0:10:56.72,Main,Lucifer,0000,0000,0000,,E-Espere aí um instante.
+Dialogue: 0,0:10:58.80,0:11:00.32,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:11:06.65,0:11:09.06,Main,D,0000,0000,0000,,Me chamem se a dor não passar.
+Dialogue: 0,0:11:10.01,0:11:11.39,Main,Maria,0000,0000,0000,,Lúcifer?
+Dialogue: 0,0:11:11.80,0:11:15.80,Main,Lucifer,0000,0000,0000,,Sinto que fui totalmente derrotada.
+Dialogue: 0,0:11:15.80,0:11:16.96,Main,Lucifer,0000,0000,0000,,Cheguei ao fundo do poço.
+Dialogue: 0,0:11:16.96,0:11:18.79,Main,Levi,0000,0000,0000,,E-Ei, Onee-sama...
+Dialogue: 0,0:11:18.79,0:11:20.85,Main,Lucifer,0000,0000,0000,,Chega... Vão embora.
+Dialogue: 0,0:11:20.85,0:11:22.07,Main,Levi,0000,0000,0000,,Mas...
+Dialogue: 0,0:11:22.07,0:11:23.59,Main,Lucifer,0000,0000,0000,,Vão embora.
+Dialogue: 0,0:11:25.90,0:11:27.98,Main,Levi,0000,0000,0000,,Eu fiquei com dó da Onee-sama.
+Dialogue: 0,0:11:27.98,0:11:30.45,Main,Levi,0000,0000,0000,,Quero fazer ela se sentir melhor.
+Dialogue: 0,0:11:40.36,0:11:42.80,Main,D,0000,0000,0000,,Parece que os remédios \Nestão funcionando.
+Dialogue: 0,0:11:45.80,0:11:52.01,Main,D,0000,0000,0000,,E é triste que até agora \Nvocê não percebeu, Lúcifer.
+Dialogue: 0,0:11:56.76,0:12:00.90,Main,Belial,0000,0000,0000,,Será que você perdeu magia \Ndevido aos Sete Mandamentos?
+Dialogue: 0,0:12:01.56,0:12:05.67,Main,Belial,0000,0000,0000,,Qual foi o motivo da\N sua ida ao Inferno?
+Dialogue: 0,0:12:06.72,0:12:09.33,Main,Belial,0000,0000,0000,,Bem, eu terei de perguntar \Npara o seu corpo.
+Dialogue: 0,0:12:10.11,0:12:13.75,Main,Belial,0000,0000,0000,,{\i1}Me dê tudo o que for seu.{\i0}
+Dialogue: 0,0:12:25.25,0:12:28.31,Main,Belial,0000,0000,0000,,Sabia que você estava\N escondendo algo.
+Dialogue: 0,0:12:29.06,0:12:30.37,Main,Belial,0000,0000,0000,,Um coração?
+Dialogue: 0,0:12:30.37,0:12:31.92,Main,Belial,0000,0000,0000,,De quem ele seria?
+Dialogue: 0,0:12:32.72,0:12:34.77,Main,Belial,0000,0000,0000,,Espera. Será que é daquela garota?
+Dialogue: 0,0:12:37.96,0:12:39.97,Main,Lucifer,0000,0000,0000,,Ele sumiu!
+Dialogue: 0,0:12:40.79,0:12:43.59,Main,Lucifer,0000,0000,0000,,Maldição. Isso é obra da Belial.
+Dialogue: 0,0:12:44.51,0:12:47.29,Main,Maria,0000,0000,0000,,Parece que a doutora \Npediu demissão do nada.
+Dialogue: 0,0:12:47.62,0:12:48.74,Main,Lucifer,0000,0000,0000,,Entendo.
+Dialogue: 0,0:12:49.75,0:12:51.91,Italics,Lucifer,0000,0000,0000,,Eu me descuidei.
+Dialogue: 0,0:12:51.91,0:12:54.37,Italics,Lucifer,0000,0000,0000,,Ela já deve saber de tudo.
+Dialogue: 0,0:12:54.95,0:12:58.21,Italics,Lucifer,0000,0000,0000,,Bem, ela não deve saber sobre \No segredo do coração, mas...
+Dialogue: 0,0:12:58.21,0:12:59.97,Italics,Lucifer,0000,0000,0000,,Como eu pego ele de volta?
+Dialogue: 0,0:12:59.97,0:13:03.95,Italics,Lucifer,0000,0000,0000,,Além disso, não posso deixar \Nque a Maria descubra.
+Dialogue: 0,0:13:04.43,0:13:06.98,Main,Maria,0000,0000,0000,,Lúcifer, você está bem?
+Dialogue: 0,0:13:08.47,0:13:09.69,Main,Maria,0000,0000,0000,,Aconteceu alguma coisa?
+Dialogue: 0,0:13:09.69,0:13:11.07,Main,Lucifer,0000,0000,0000,,N-Nada.
+Dialogue: 0,0:13:11.07,0:13:12.29,Main,Maria,0000,0000,0000,,Mesmo?
+Dialogue: 0,0:13:12.29,0:13:15.88,Main,Maria,0000,0000,0000,,Você precisa nos avisar \Nse sua barriga doer.
+Dialogue: 0,0:13:15.88,0:13:16.73,Main,Lucifer,0000,0000,0000,,Eu estou bem.
+Dialogue: 0,0:13:17.09,0:13:18.40,Main,Lucifer,0000,0000,0000,,Não se preocupe.
+Dialogue: 0,0:13:20.54,0:13:22.84,Main,Maria,0000,0000,0000,,Chegou mais alguém aqui do lado.
+Dialogue: 0,0:13:24.80,0:13:28.82,Main,Maria,0000,0000,0000,,Eu vou perguntar sobre \Nsua nova médica.
+Dialogue: 0,0:13:29.16,0:13:31.99,Main,Maria,0000,0000,0000,,Levi vai te comprar um novo \Njogo de roupas íntimas.
+Dialogue: 0,0:13:31.99,0:13:33.20,Main,Lucifer,0000,0000,0000,,Maria...
+Dialogue: 0,0:13:33.55,0:13:34.40,Main,Maria,0000,0000,0000,,Sim?
+Dialogue: 0,0:13:35.35,0:13:40.14,Main,Lucifer,0000,0000,0000,,Não. Me desculpe por fazer \Nvocê me ajudar tanto.
+Dialogue: 0,0:13:40.14,0:13:41.74,Main,Maria,0000,0000,0000,,Isso não é nada.
+Dialogue: 0,0:13:41.74,0:13:44.59,Main,Lucifer,0000,0000,0000,,Fui eu quem te \Nenvolveu em tudo isso.
+Dialogue: 0,0:13:44.90,0:13:46.17,Main,Lucifer,0000,0000,0000,,Eu sou grata a você.
+Dialogue: 0,0:13:47.47,0:13:49.37,Main,Maria,0000,0000,0000,,Você está meio estranha, sabia?
+Dialogue: 0,0:13:49.37,0:13:51.36,Main,Maria,0000,0000,0000,,Sua barriga ainda está doendo, não é?
+Dialogue: 0,0:13:51.97,0:13:54.86,Main,Lucifer,0000,0000,0000,,É estranho assim eu ser agradecida?
+Dialogue: 0,0:13:54.86,0:13:56.22,Main,Maria,0000,0000,0000,,É sim.
+Dialogue: 0,0:13:56.22,0:14:00.84,Main,Maria,0000,0000,0000,,Eu quero que você melhore e volte\N a ser a Lúcifer de sempre.
+Dialogue: 0,0:14:01.87,0:14:03.69,Main,Lucifer,0000,0000,0000,,Fala sério.
+Dialogue: 0,0:14:04.40,0:14:06.75,Italics,Lucifer,0000,0000,0000,,Não é necessário me afobar.
+Dialogue: 0,0:14:06.75,0:14:10.26,Italics,Lucifer,0000,0000,0000,,Posso recuperá-lo depois de \Nderrotar o resto dos Pecados.
+Dialogue: 0,0:14:11.04,0:14:13.50,Main,N,0000,0000,0000,,Aqui o remédio para \Nsua dilatação gástrica.
+Dialogue: 0,0:14:13.50,0:14:15.50,Main,N,0000,0000,0000,,Parece que você andou \Ncomendo demais também,
+Dialogue: 0,0:14:15.50,0:14:17.60,Main,N,0000,0000,0000,,então você vai ter de ficar \Num tempo sem comer nada.
+Dialogue: 0,0:14:17.92,0:14:20.45,Italics,Lucifer,0000,0000,0000,,É, acho que meu vizinho vai \Nficar sem comer também.
+Dialogue: 0,0:14:20.67,0:14:23.90,Main,N,0000,0000,0000,,Me avise se você precisar \Nde qualquer coisa, Beelzebub-san.
+Dialogue: 0,0:14:23.90,0:14:25.59,Italics,Lucifer,0000,0000,0000,,Beelzebub?!
+Dialogue: 0,0:14:25.59,0:14:26.91,Main,Beelze,0000,0000,0000,,Burp, burp...
+Dialogue: 0,0:14:28.05,0:14:29.88,Italics,Lucifer,0000,0000,0000,,Ela está com dilatação gástrica.
+Dialogue: 0,0:14:30.46,0:14:34.16,Main,Lucifer,0000,0000,0000,,Ah é, ela estava arrotando muito.
+Dialogue: 0,0:14:30.80,0:14:32.43,Top,,0000,0000,0000,,Burp, burp, burp...
+Dialogue: 0,0:14:34.42,0:14:38.42,Italics,Lucifer,0000,0000,0000,,E ela era para ser a \NRainha Demônio da Gula.
+Dialogue: 0,0:14:38.42,0:14:40.75,Main,Lucifer,0000,0000,0000,,Vizinha, tudo bem com você?
+Dialogue: 0,0:14:40.75,0:14:41.91,Main,Beelze,0000,0000,0000,,S-Sim.
+Dialogue: 0,0:14:41.91,0:14:43.82,Main,Lucifer,0000,0000,0000,,Dilatação gástrica?
+Dialogue: 0,0:14:43.82,0:14:46.77,Main,Lucifer,0000,0000,0000,,Eu estou com infecção gástrica.
+Dialogue: 0,0:14:46.77,0:14:48.91,Main,Beelze,0000,0000,0000,,Então você também \Nnão pode comer.
+Dialogue: 0,0:14:48.91,0:14:50.27,Main,Lucifer,0000,0000,0000,,Exatamente.
+Dialogue: 0,0:14:50.27,0:14:53.46,Main,Lucifer,0000,0000,0000,,Eu estou faminta.
+Dialogue: 0,0:14:53.46,0:14:55.57,Main,Beelze,0000,0000,0000,,Também estou com fome.
+Dialogue: 0,0:14:55.57,0:15:00.11,Main,Lucifer,0000,0000,0000,,Já viu como ficamos com fome quando \Nnosso estômago dá algum problema?
+Dialogue: 0,0:15:00.11,0:15:01.67,Main,Beelze,0000,0000,0000,,Comida não é má.
+Dialogue: 0,0:15:01.67,0:15:02.40,Main,Lucifer,0000,0000,0000,,Hein?
+Dialogue: 0,0:15:02.40,0:15:05.64,Main,Beelze,0000,0000,0000,,É o melhor remédio para \Ncolocar um sorriso no rosto.
+Dialogue: 0,0:15:05.64,0:15:07.50,Main,Beelze,0000,0000,0000,,Espero poder comer de novo logo.
+Dialogue: 0,0:15:08.04,0:15:09.55,Main,Lucifer,0000,0000,0000,,Eu também.
+Dialogue: 0,0:15:12.39,0:15:14.21,Main,Beelze,0000,0000,0000,,L-Lúcifer?!
+Dialogue: 0,0:15:15.44,0:15:16.93,Main,Maria,0000,0000,0000,,O que está acontecendo?
+Dialogue: 0,0:15:19.39,0:15:21.65,Main,Lucifer,0000,0000,0000,,Ela é bem divertida, na verdade.
+Dialogue: 0,0:15:21.65,0:15:23.85,Main,Lucifer,0000,0000,0000,,Ela já foi hospitalizada antes,
+Dialogue: 0,0:15:23.85,0:15:25.60,Main,Lucifer,0000,0000,0000,,e me ensinou diversas coisas.
+Dialogue: 0,0:15:25.60,0:15:26.23,Main,Lucifer,0000,0000,0000,,Não é?
+Dialogue: 0,0:15:30.90,0:15:32.36,sign_22320_264_Banheira_____Ocu,Lucifer,0000,0000,0000,,Banheira     {\c&H000000&}Ocupada
+Dialogue: 0,0:15:33.03,0:15:35.69,Main,Levi,0000,0000,0000,,Não é bom que te deram \Nautorização para tomar banho?
+Dialogue: 0,0:15:35.69,0:15:37.58,Main,Lucifer,0000,0000,0000,,Eu consigo fazer isso sozinha.
+Dialogue: 0,0:15:37.58,0:15:40.40,Main,Levi,0000,0000,0000,,Falaram que alguém \Nprecisa te acompanhar.
+Dialogue: 0,0:15:40.40,0:15:42.53,Main,Levi,0000,0000,0000,,Vou lavar cada dobrinha sua.
+Dialogue: 0,0:15:48.50,0:15:51.86,Main,Lucifer,0000,0000,0000,,Você não precisa me lavar aqui.
+Dialogue: 0,0:15:52.90,0:15:54.46,Main,Levi,0000,0000,0000,,Gostou?
+Dialogue: 0,0:15:54.46,0:15:56.40,Main,Lucifer,0000,0000,0000,,Pare com isso.
+Dialogue: 0,0:15:58.44,0:16:01.08,Main,Levi,0000,0000,0000,,Você sempre me \Nprovoca, Onee-sama.
+Dialogue: 0,0:16:01.08,0:16:05.05,Main,Levi,0000,0000,0000,,A Levi todinha para você e você aí \Nfazendo amizade com a Beelzebub.
+Dialogue: 0,0:16:06.11,0:16:07.77,Main,Lucifer,0000,0000,0000,,Eu vou ficar brava.
+Dialogue: 0,0:16:08.33,0:16:10.55,Main,Levi,0000,0000,0000,,Não vou te largar.
+Dialogue: 0,0:16:11.74,0:16:13.06,Main,Lucifer,0000,0000,0000,,Já chega.
+Dialogue: 0,0:16:13.06,0:16:14.56,Main,Lucifer,0000,0000,0000,,Troque com a Maria.
+Dialogue: 0,0:16:14.56,0:16:16.21,Main,Lucifer,0000,0000,0000,,Maria, você está aí?!
+Dialogue: 0,0:16:16.21,0:16:17.70,Main,Levi,0000,0000,0000,,Por que você não gosta?!
+Dialogue: 0,0:16:17.93,0:16:19.26,Main,Levi,0000,0000,0000,,Você sempre faz isso!
+Dialogue: 0,0:16:19.26,0:16:22.75,Main,Levi,0000,0000,0000,,A Levi gosta tanto de você.
+Dialogue: 0,0:16:23.06,0:16:26.16,Main,Levi,0000,0000,0000,,Sabe o quanto isso \Nme deixa triste?
+Dialogue: 0,0:16:26.16,0:16:27.55,Main,Lucifer,0000,0000,0000,,Levi...
+Dialogue: 0,0:16:28.63,0:16:30.21,Main,Levi,0000,0000,0000,,Eu quero que você me dê atenção.
+Dialogue: 0,0:16:30.77,0:16:33.31,Main,Levi,0000,0000,0000,,Eu estou do seu lado \Ndesde que você caiu do céu,
+Dialogue: 0,0:16:33.31,0:16:35.97,Main,Levi,0000,0000,0000,,e além disso eu só me\N importo com você.
+Dialogue: 0,0:16:35.97,0:16:40.20,Main,Levi,0000,0000,0000,,Mas nem sei mais por que \Neu saí do Inferno contigo.
+Dialogue: 0,0:16:40.20,0:16:43.13,Main,Levi,0000,0000,0000,,Levi é burra, então não sei \Ncomo te explicar melhor.
+Dialogue: 0,0:16:43.13,0:16:44.03,Main,Levi,0000,0000,0000,,Mas...
+Dialogue: 0,0:16:44.03,0:16:46.80,Main,Levi,0000,0000,0000,,Mas eu te amo.
+Dialogue: 0,0:16:47.11,0:16:47.95,Main,Lucifer,0000,0000,0000,,Levi...
+Dialogue: 0,0:16:48.44,0:16:50.31,Main,Levi,0000,0000,0000,,Você odeia a Levi?
+Dialogue: 0,0:16:51.07,0:16:53.53,Main,Lucifer,0000,0000,0000,,Boba. É claro que não.
+Dialogue: 0,0:16:54.46,0:16:55.89,Main,Levi,0000,0000,0000,,Onee-sama...
+Dialogue: 0,0:16:59.22,0:17:01.33,Main,Lucifer,0000,0000,0000,,Só hoje, tá?
+Dialogue: 0,0:17:01.33,0:17:03.45,Main,Levi,0000,0000,0000,,Sim. Eu estou muito feliz.
+Dialogue: 0,0:17:03.92,0:17:05.94,Main,Levi,0000,0000,0000,,Parece que minhas preocupações \Nforam embora.
+Dialogue: 0,0:17:06.40,0:17:08.14,Main,Lucifer,0000,0000,0000,,Mas que criança.
+Dialogue: 0,0:17:18.94,0:17:20.95,Main,Levi,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:17:20.95,0:17:23.36,Main,Levi,0000,0000,0000,,Levi, você vai me pagar por isso.
+Dialogue: 0,0:17:25.31,0:17:29.91,Main,Lucifer,0000,0000,0000,,Quando finalmente me dão comida,\N é essa aveia aguada sem graça.
+Dialogue: 0,0:17:31.14,0:17:32.64,Main,Beelze,0000,0000,0000,,Que gostoso.
+Dialogue: 0,0:17:32.64,0:17:33.80,Main,Lucifer,0000,0000,0000,,Mesmo?
+Dialogue: 0,0:17:33.80,0:17:34.66,Main,Lucifer,0000,0000,0000,,Essa coisa?
+Dialogue: 0,0:17:34.66,0:17:39.59,Main,Beelze,0000,0000,0000,,Tem tanto tempo que não como, \Nessa colherada foi só felicidade.
+Dialogue: 0,0:17:39.96,0:17:41.70,Main,Lucifer,0000,0000,0000,,Sei não, hein.
+Dialogue: 0,0:17:42.78,0:17:47.33,Main,Lucifer,0000,0000,0000,,Na verdade, poder comer depois \Nde tanto tempo é bom sim.
+Dialogue: 0,0:17:49.29,0:17:52.34,sign_25638_308_L__cifer_sama_3_,Lucifer,0000,0000,0000,,{\fad(987,1020)}Lúcifer-sama\N{\fs14}3 Pratos, Mingau
+Dialogue: 0,0:17:49.29,0:17:54.73,songs,SONG,0000,0000,0000,,Estreia à la carte, com aperitivo.
+Dialogue: 0,0:17:51.38,0:17:53.30,sign_25688_309_L__cifer_sama_5_,Lucifer,0000,0000,0000,,{\fad(941,1)}Lúcifer-sama\N{\fs14}5 Pratos, Mingau
+Dialogue: 0,0:17:54.73,0:17:57.40,Main,Lucifer,0000,0000,0000,,Eu gostaria de algo mais sólido.
+Dialogue: 0,0:17:57.40,0:17:58.27,Main,Beelze,0000,0000,0000,,Mas ficou bom.
+Dialogue: 0,0:17:58.27,0:18:00.34,Main,Lucifer,0000,0000,0000,,Você não quer algo mais?
+Dialogue: 0,0:18:00.73,0:18:02.41,Main,Beelze,0000,0000,0000,,Isso é o suficiente.
+Dialogue: 0,0:18:02.39,0:18:03.93,Main,Beelze,0000,0000,0000,,A doçura do mingau,
+Dialogue: 0,0:18:03.93,0:18:07.35,Main,Beelze,0000,0000,0000,,e a quantidade certa de sal nos \Nacompanhamentos criam o sabor perfeito.
+Dialogue: 0,0:18:07.35,0:18:08.85,Main,Lucifer,0000,0000,0000,,Agora que você falou...
+Dialogue: 0,0:18:12.98,0:18:14.49,Main,Lucifer,0000,0000,0000,,É gostoso mesmo.
+Dialogue: 0,0:18:14.51,0:18:15.27,Main,Beelze,0000,0000,0000,,Não disse?
+Dialogue: 0,0:18:15.27,0:18:17.99,Main,Lucifer,0000,0000,0000,,E é só um mingau.
+Dialogue: 0,0:18:18.39,0:18:19.94,Main,Beelze,0000,0000,0000,,Não, porque é mingau.
+Dialogue: 0,0:18:19.94,0:18:21.76,Main,Lucifer,0000,0000,0000,,Porque é mingau?
+Dialogue: 0,0:18:21.76,0:18:22.40,Main,Lucifer,0000,0000,0000,,Hein?
+Dialogue: 0,0:18:22.78,0:18:25.89,Main,Beelze,0000,0000,0000,,Como é um mingau, eu consigo \Nsentir os sabores individuais,
+Dialogue: 0,0:18:26.20,0:18:28.37,Main,Beelze,0000,0000,0000,,mais do que qualquer outra coisa.
+Dialogue: 0,0:18:28.37,0:18:32.14,Main,Lucifer,0000,0000,0000,,Entendo. Acho que meu paladar \Nficou mais refinado.
+Dialogue: 0,0:18:32.14,0:18:35.34,Main,Lucifer,0000,0000,0000,,Eu consigo perceber os sabores \Ne o sal muito melhor.
+Dialogue: 0,0:18:35.34,0:18:37.56,Main,Beelze,0000,0000,0000,,E é isso o que deixa ele gostoso.
+Dialogue: 0,0:18:37.56,0:18:40.35,Main,Lucifer,0000,0000,0000,,Você é mesmo a Rainha \NDemônio da Gula?
+Dialogue: 0,0:18:40.81,0:18:42.70,Main,Lucifer,0000,0000,0000,,Eu não entendo.
+Dialogue: 0,0:18:42.70,0:18:45.55,Main,Lucifer,0000,0000,0000,,Seus atos são totalmente opostos \Naos de alguém guloso.
+Dialogue: 0,0:18:46.89,0:18:49.19,Main,Lucifer,0000,0000,0000,,E é de estranhar que a \NRainha Demônio da Gula
+Dialogue: 0,0:18:49.19,0:18:51.40,Main,Lucifer,0000,0000,0000,,seria internada por dilatação gástrica.
+Dialogue: 0,0:18:51.40,0:18:54.68,Main,Lucifer,0000,0000,0000,,Não parece que a \Nsua magia foi selada.
+Dialogue: 0,0:18:54.68,0:18:56.42,Main,Beelze,0000,0000,0000,,Você não gosta de hospitais?
+Dialogue: 0,0:18:56.42,0:18:58.18,Main,Lucifer,0000,0000,0000,,Mas é claro que não!
+Dialogue: 0,0:18:58.18,0:19:00.32,Main,Beelze,0000,0000,0000,,Bem, eu gosto.
+Dialogue: 0,0:19:00.63,0:19:02.41,Main,Beelze,0000,0000,0000,,O mingau é gostoso.
+Dialogue: 0,0:19:08.59,0:19:12.69,Main,Lucifer,0000,0000,0000,,É uma grande coincidência que nós duas \Nfomos liberadas do hospital no mesmo dia.
+Dialogue: 0,0:19:12.69,0:19:15.83,Main,Beelze,0000,0000,0000,,É, você se esforçou, Lúcifer.
+Dialogue: 0,0:19:16.45,0:19:17.68,Main,Lucifer,0000,0000,0000,,Você também.
+Dialogue: 0,0:19:17.96,0:19:19.75,Main,Levi,0000,0000,0000,,Eu não gosto nada disso.
+Dialogue: 0,0:19:19.75,0:19:21.62,Main,Levi,0000,0000,0000,,Por que ela está com a gente?
+Dialogue: 0,0:19:21.62,0:19:23.55,Main,Maria,0000,0000,0000,,Bem, acho que elas se prometeram.
+Dialogue: 0,0:19:25.18,0:19:27.05,Main,Lucifer,0000,0000,0000,,É um tanto irônico.
+Dialogue: 0,0:19:27.05,0:19:29.90,Main,Lucifer,0000,0000,0000,,Humanos consideram\N comer um pecado.
+Dialogue: 0,0:19:30.43,0:19:32.85,Main,Lucifer,0000,0000,0000,,Acho que é isso o que \Ntorna eles tão interessantes.
+Dialogue: 0,0:19:33.41,0:19:39.46,Main,Beelze,0000,0000,0000,,Eu só quero que eles \Ncomam bem e sejam felizes.
+Dialogue: 0,0:19:40.19,0:19:42.37,Main,Lucifer,0000,0000,0000,,Não está dando certo \Ncomo você esperava?
+Dialogue: 0,0:19:42.67,0:19:45.97,Main,Beelze,0000,0000,0000,,Eu costumava comer\N bastante também,
+Dialogue: 0,0:19:46.48,0:19:49.82,Main,Beelze,0000,0000,0000,,mas não importa quanto eu comia, \Neu não ficava satisfeita.
+Dialogue: 0,0:19:50.86,0:19:52.88,Main,Lucifer,0000,0000,0000,,Certo, vamos comer.
+Dialogue: 0,0:19:56.74,0:19:57.92,Main,Beelze,0000,0000,0000,,Carne!
+Dialogue: 0,0:19:57.92,0:19:59.58,Main,Beelze,0000,0000,0000,,Snif, snif...
+Dialogue: 0,0:19:59.58,0:20:01.08,Main,Beelze,0000,0000,0000,,Vamos competir novamente?
+Dialogue: 0,0:20:01.38,0:20:02.46,Main,Lucifer,0000,0000,0000,,Não.
+Dialogue: 0,0:20:04.17,0:20:08.63,Main,Lucifer,0000,0000,0000,,Você vai comer tudo que \Neu te der, tudo bem?
+Dialogue: 0,0:20:08.63,0:20:10.84,Main,Beelze,0000,0000,0000,,Certo, sem problemas.
+Dialogue: 0,0:20:15.93,0:20:18.06,Main,Beelze,0000,0000,0000,,Sua carne é uma delícia.
+Dialogue: 0,0:20:18.38,0:20:19.47,Main,Lucifer,0000,0000,0000,,Não é?
+Dialogue: 0,0:20:19.82,0:20:23.27,Main,Beelze,0000,0000,0000,,Lúcifer, eu vou te dar o meu trono.
+Dialogue: 0,0:20:24.01,0:20:25.52,Main,Levi,0000,0000,0000,,O que está acontecendo?
+Dialogue: 0,0:20:25.52,0:20:26.98,Main,Levi,0000,0000,0000,,Isso não é nada bom.
+Dialogue: 0,0:20:27.19,0:20:28.60,Main,Lucifer,0000,0000,0000,,Eu não preciso dele.
+Dialogue: 0,0:20:28.60,0:20:32.11,Main,Lucifer,0000,0000,0000,,Quando chegar a hora,\N tudo vai mudar.
+Dialogue: 0,0:20:32.54,0:20:34.45,Main,Lucifer,0000,0000,0000,,Hoje estamos comemorando\N nossa melhora.
+Dialogue: 0,0:20:34.45,0:20:35.28,Main,Beelze,0000,0000,0000,,Certo.
+Dialogue: 0,0:20:35.28,0:20:36.53,Main,Lucifer,0000,0000,0000,,Aqui, Bub.
+Dialogue: 0,0:20:36.53,0:20:37.82,Main,Lucifer,0000,0000,0000,,Abra a boca.
+Dialogue: 0,0:20:39.66,0:20:40.95,Main,Beelze,0000,0000,0000,,Eu quero mais.
+Dialogue: 0,0:20:40.95,0:20:41.90,Main,Lucifer,0000,0000,0000,,Aqui está.
+Dialogue: 0,0:20:41.90,0:20:44.50,Main,Lucifer,0000,0000,0000,,Faça questão de aproveitar, Bub.
+Dialogue: 0,0:20:44.85,0:20:48.47,Main,Levi,0000,0000,0000,,Oneesama, você é \Nmuito cruel, tão cruel...
+Dialogue: 0,0:20:48.78,0:20:50.94,Main,Maria,0000,0000,0000,,Quando chegar a hora...?
+Dialogue: 0,0:20:51.37,0:20:53.21,Main,Beelze,0000,0000,0000,,Obrigada pela comida.
+Dialogue: 0,0:20:53.21,0:20:54.19,Main,Lucifer,0000,0000,0000,,Certo.
+Dialogue: 0,0:20:54.19,0:20:56.20,Main,Lucifer,0000,0000,0000,,Isso ficou bonito em você, Bub.
+Dialogue: 0,0:20:56.65,0:20:57.78,Main,Beelze,0000,0000,0000,,Ainda bem.
+Dialogue: 0,0:20:57.78,0:20:59.74,Main,Beelze,0000,0000,0000,,Obrigada, Lúcifer.
+Dialogue: 0,0:21:00.64,0:21:03.82,Main,Lucifer,0000,0000,0000,,Bub, quero que continue \Nfazendo o que tem feito.
+Dialogue: 0,0:21:03.82,0:21:05.66,Main,Beelze,0000,0000,0000,,Certo, eu entendi.
+Dialogue: 0,0:21:07.00,0:21:10.53,Main,Beelze,0000,0000,0000,,Vou te esperar, faminta no Inferno.
+Dialogue: 0,0:21:14.02,0:21:16.42,Main,Lucifer,0000,0000,0000,,Vamos dar uma volta \Npara ajudar na digestão.
+Dialogue: 0,0:21:16.42,0:21:18.16,Main,Lucifer,0000,0000,0000,,Ou então ficaremos gordas.
+Dialogue: 0,0:21:18.69,0:21:20.51,Main,Lucifer,0000,0000,0000,,Anda Levi, vamos indo.
+Dialogue: 0,0:21:20.51,0:21:21.96,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:21:26.44,0:21:28.78,Main,Maria,0000,0000,0000,,D-Doutora?!
+Dialogue: 0,0:21:28.78,0:21:30.56,Main,Maria,0000,0000,0000,,Muito obrigada por...
+Dialogue: 0,0:21:31.81,0:21:34.71,Italics,Maria,0000,0000,0000,,Hein? Não consigo me mexer...
+Dialogue: 0,0:21:35.43,0:21:39.03,Main,Maria,0000,0000,0000,,Espere aí. Será que você é...
+Dialogue: 0,0:21:48.16,0:21:50.07,Main,Levi,0000,0000,0000,,Hm? Cadê a Maria?
+Dialogue: 0,0:21:59.30,0:22:00.56,Main,Lucifer,0000,0000,0000,,Belial...
+Dialogue: 0,0:23:31.97,0:23:36.97,sign_33854_393_Epis__dio_8,{Episode 8,0000,0000,0000,,Episódio 8
+Dialogue: 0,0:23:31.97,0:23:36.97,sign_33854_394_Ira_Descontrolad,{Episode 8,0000,0000,0000,,Ira Descontrolada
+Dialogue: 0,0:23:36.97,0:23:39.97,sign_33974_395_Ilustra____o__Sh,,0000,0000,0000,,Ilustração: Shouji Ayumu

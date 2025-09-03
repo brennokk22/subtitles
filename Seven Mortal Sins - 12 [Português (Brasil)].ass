@@ -1,0 +1,320 @@
+﻿[Script Info]
+Title: Português (Brasil)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 624
+PlayResY: 366
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H0049090B,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: sign_31789_361_7_Mortal_Sins,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0030,0030,0235,1
+Style: Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: sign_31533_298_Ask__and_It_Shal,Times New Roman,28,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0001,0001,0205,1
+Style: sign_33855_299_Illustration__,Times New Roman,12,&H00FFF9FD,&H000000FF,&H00657A8A,&H00909393,1,0,0,0,100,100,0,0,1,3,0,9,0030,0045,0050,1
+Style: sign_769_5_Sete_Pecados_Cap,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0162,0162,0235,1
+Style: sign_33714_297_Deus_em_seu_para,Times New Roman,28,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0205,1
+Style: sign_33854_298_Ilustra____o__Ni,Times New Roman,12,&H00FFF9FD,&H000000FF,&H00657A8A,&H00909393,1,0,0,0,100,100,0,0,1,3,0,9,0507,0045,0050,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.48,0:00:18.05,Main,Maria,0000,0000,0000,,Um anjo...
+Dialogue: 0,0:00:23.20,0:00:25.99,Main,Belial,0000,0000,0000,,Parece que eu venci \Nno fim das contas.
+Dialogue: 0,0:00:26.80,0:00:28.07,Main,Belial,0000,0000,0000,,O céu...
+Dialogue: 0,0:00:28.07,0:00:30.17,Main,Belial,0000,0000,0000,,Enfim vou voltar ao Céu!
+Dialogue: 0,0:00:32.05,0:00:36.51,sign_769_5_Sete_Pecados_Cap,,0000,0000,0000,,{\fad(1984,683)}Sete Pecados Capitais
+Dialogue: 0,0:00:38.29,0:00:39.74,Main,Satan,0000,0000,0000,,Sua traidora!
+Dialogue: 0,0:00:40.89,0:00:42.93,Main,Astaroth,0000,0000,0000,,B-Belial-sama...
+Dialogue: 0,0:00:45.41,0:00:49.12,Main,Michael,0000,0000,0000,,Há quanto tempo, Lúcifer.
+Dialogue: 0,0:00:49.45,0:00:50.81,Main,Lucifer,0000,0000,0000,,Michael...
+Dialogue: 0,0:00:51.57,0:00:54.52,Main,Belial,0000,0000,0000,,Você veio, Michael!
+Dialogue: 0,0:00:55.49,0:00:56.99,Main,Michael,0000,0000,0000,,Você é...
+Dialogue: 0,0:00:57.27,0:00:59.17,Main,Belial,0000,0000,0000,,Sou Satanael.
+Dialogue: 0,0:00:59.46,0:01:01.18,Main,Belial,0000,0000,0000,,O anjo, Satanael.
+Dialogue: 0,0:01:00.21,0:01:04.48,Top,Michael,0000,0000,0000,,...Belial, a Rainha Demônio da Vaidade.
+Dialogue: 0,0:01:05.43,0:01:08.87,Main,Belial,0000,0000,0000,,Como prometido, estou \Nte entregando o Inferno.
+Dialogue: 0,0:01:09.33,0:01:10.09,Main,Satan,0000,0000,0000,,O quê?!
+Dialogue: 0,0:01:10.09,0:01:11.17,Main,Astaroth,0000,0000,0000,,Belial-sama!
+Dialogue: 0,0:01:12.03,0:01:15.08,Main,Belial,0000,0000,0000,,Eu me rendo à vontade de Deus.
+Dialogue: 0,0:01:15.50,0:01:19.47,Main,Belial,0000,0000,0000,,Agora, mais uma vez, \Nestarei ao lado de Deus.
+Dialogue: 0,0:01:19.47,0:01:22.22,Main,Michael,0000,0000,0000,,Deus não negocia com Rainhas Demônio.
+Dialogue: 0,0:01:23.28,0:01:28.39,Main,Michael,0000,0000,0000,,É normal que as criações de Deus \Nobedeçam às suas ordens.
+Dialogue: 0,0:01:28.69,0:01:31.41,Main,Michael,0000,0000,0000,,No entanto, é imperdoável que elas\Nesperem algo em retorno.
+Dialogue: 0,0:01:32.42,0:01:35.36,Main,Lucifer,0000,0000,0000,,Aposto que ela disse que \Ndeixaria você voltar ao Céu
+Dialogue: 0,0:01:35.36,0:01:39.81,Main,Lucifer,0000,0000,0000,,se os ajudasse a conquistar o Inferno.\NE você aceitou na hora.
+Dialogue: 0,0:01:40.21,0:01:42.76,Main,Lucifer,0000,0000,0000,,Ingênua. Você é muito ingênua.
+Dialogue: 0,0:01:42.76,0:01:45.07,Main,Lucifer,0000,0000,0000,,Qualquer um consegue ver suas intenções.
+Dialogue: 0,0:01:45.58,0:01:49.82,Main,Lucifer,0000,0000,0000,,Deus nunca considerou te perdoar,
+Dialogue: 0,0:01:49.82,0:01:52.34,Main,Lucifer,0000,0000,0000,,ou então pode ser que alguém resolveu
+Dialogue: 0,0:01:52.34,0:01:55.80,Main,Lucifer,0000,0000,0000,,agir sem falar de sua decisão \Npara Deus desde o início.
+Dialogue: 0,0:01:57.95,0:01:59.65,Main,Belial,0000,0000,0000,,Não pode ser...
+Dialogue: 0,0:01:59.65,0:02:01.08,Main,Astaroth,0000,0000,0000,,Belial-sama!
+Dialogue: 0,0:02:01.08,0:02:04.86,Main,Lucifer,0000,0000,0000,,Vamos logo dar um fim \Nnessa besteira toda.
+Dialogue: 0,0:02:07.13,0:02:08.14,Main,Michael,0000,0000,0000,,Lealdade.
+Dialogue: 0,0:02:17.51,0:02:18.73,Main,Lucifer,0000,0000,0000,,Essas são...
+Dialogue: 0,0:02:18.73,0:02:20.81,Main,Michael,0000,0000,0000,,As Asas Sagradas da Luz.
+Dialogue: 0,0:02:20.81,0:02:26.07,Main,Michael,0000,0000,0000,,A prova da confiança de Deus, dada apenas \Nà líder das Sete Virtudes Cardinais.
+Dialogue: 0,0:02:26.45,0:02:29.22,Main,Michael,0000,0000,0000,,Você as perdeu quando \Nse rebelou contra Deus.
+Dialogue: 0,0:02:54.60,0:02:57.51,Flashback,Michael,0000,0000,0000,,Lúcifer, você ainda tem salvação!
+Dialogue: 0,0:02:57.51,0:02:59.36,Flashback,Michael,0000,0000,0000,,Volte para a graça de Deus!
+Dialogue: 0,0:02:59.36,0:03:00.82,Flashback,Lucifer,0000,0000,0000,,Você quer que eu me desculpe?!
+Dialogue: 0,0:03:00.82,0:03:01.83,Flashback,Lucifer,0000,0000,0000,,Hmph!
+Dialogue: 0,0:03:01.83,0:03:03.82,Flashback,Lucifer,0000,0000,0000,,Isso nunca vai acontecer!
+Dialogue: 0,0:03:04.03,0:03:05.23,Flashback,Michael,0000,0000,0000,,Lúcifer!
+Dialogue: 0,0:03:05.23,0:03:08.29,Flashback,Lucifer,0000,0000,0000,,Eu não fiz nada de errado!
+Dialogue: 0,0:03:19.70,0:03:22.01,Main,Michael,0000,0000,0000,,Eu queria te salvar.
+Dialogue: 0,0:03:22.01,0:03:23.27,Main,Lucifer,0000,0000,0000,,Mesmo?
+Dialogue: 0,0:03:23.56,0:03:27.02,Main,Lucifer,0000,0000,0000,,Só que eu não lembro de você \Ntentando me salvar.
+Dialogue: 0,0:03:27.44,0:03:30.11,Main,Lucifer,0000,0000,0000,,Você sabia do erro de Deus, não é?
+Dialogue: 0,0:03:30.30,0:03:32.56,Main,Michael,0000,0000,0000,,Eu sou um anjo leal.
+Dialogue: 0,0:03:32.73,0:03:35.27,Main,Lucifer,0000,0000,0000,,Então você vai aceitar \Nos erros de Deus.
+Dialogue: 0,0:03:36.02,0:03:37.69,Main,Michael,0000,0000,0000,,Deus não se engana.
+Dialogue: 0,0:03:43.66,0:03:46.66,Main,Lucifer,0000,0000,0000,,Não pode pensar por si mesma?
+Dialogue: 0,0:03:54.67,0:04:00.10,Main,Michael,0000,0000,0000,,Irei apagar o Inferno da existência, \Ncomo comandado por Deus.
+Dialogue: 0,0:04:00.72,0:04:03.21,Main,Michael,0000,0000,0000,,Esse será um sacrifício pela \NNova Ordem Mundial.
+Dialogue: 0,0:04:11.04,0:04:13.36,Main,Belial,0000,0000,0000,,Michael!
+Dialogue: 0,0:04:34.74,0:04:37.86,Main,Asmodeus,0000,0000,0000,,Se continuar assim, \No Inferno será destruído.
+Dialogue: 0,0:04:37.86,0:04:40.11,Main,Mammon,0000,0000,0000,,Temos que derrotar a Michael-san.
+Dialogue: 0,0:04:40.36,0:04:42.24,Main,Beelzebub,0000,0000,0000,,Eu quero lutar!
+Dialogue: 0,0:04:44.81,0:04:46.61,Main,Satan,0000,0000,0000,,Agora estou animada!
+Dialogue: 0,0:04:46.61,0:04:50.43,Main,Belphegor,0000,0000,0000,,Eu não, mas fazer o quê.
+Dialogue: 0,0:04:51.77,0:04:52.97,Main,Lucifer,0000,0000,0000,,Esperem!
+Dialogue: 0,0:04:53.34,0:04:54.84,Main,Lucifer,0000,0000,0000,,Não subestimem a Michael!
+Dialogue: 0,0:04:56.08,0:05:02.82,Main,Lucifer,0000,0000,0000,,Cada "pena" das Asas de Luz tem poder \Ncomparável ao das Sete Virtudes Cardinais.
+Dialogue: 0,0:05:04.22,0:05:09.42,Main,Mammon,0000,0000,0000,,Então temos que começar \Ndando um jeito nessas asas.
+Dialogue: 0,0:05:10.42,0:05:11.73,Main,Belial,0000,0000,0000,,Gnosis!
+Dialogue: 0,0:05:18.87,0:05:23.83,Main,Belial,0000,0000,0000,,Pela honra da família Byrnedale, \Neu terei a minha vingança!
+Dialogue: 0,0:05:23.83,0:05:25.50,Main,Gnosis,0000,0000,0000,,Que seja feita sua vontade!
+Dialogue: 0,0:05:25.50,0:05:27.01,Main,Gnosis,0000,0000,0000,,Vamos, você e eu.
+Dialogue: 0,0:05:38.57,0:05:40.43,Main,Belial,0000,0000,0000,,Eu terei a minha vingança!
+Dialogue: 0,0:05:47.30,0:05:48.57,Main,Belial,0000,0000,0000,,Michael!
+Dialogue: 0,0:05:48.57,0:05:50.70,Main,Michael,0000,0000,0000,,Não há mais nada o que ser dito aqui.
+Dialogue: 0,0:05:54.69,0:05:58.90,Main,Belphegor,0000,0000,0000,,Uma família tão famosa que todos \Nno Inferno conhecem o seu nome...
+Dialogue: 0,0:05:58.90,0:06:04.69,Main,Belphegor,0000,0000,0000,,Como herdeira dessa família, eu \Nsou a mais graciosa, a mais bela...
+Dialogue: 0,0:06:09.24,0:06:11.28,Main,Belphegor,0000,0000,0000,,Escute até o fim!
+Dialogue: 0,0:06:11.63,0:06:14.76,Main,Belphegor,0000,0000,0000,,Eu sou a Rainha Demônio da Vaidade, Belial!
+Dialogue: 0,0:06:15.25,0:06:17.27,Main,Belphegor,0000,0000,0000,,Prepare-se, Michael!
+Dialogue: 0,0:06:23.53,0:06:28.60,Main,Belphegor,0000,0000,0000,,Suas soberbas asas de luz...\NLevarei uma delas para a Terra.
+Dialogue: 0,0:06:35.30,0:06:38.04,Main,Satan,0000,0000,0000,,Bom trabalho, Lorde Belial!
+Dialogue: 0,0:06:39.75,0:06:42.57,Main,Belphegor,0000,0000,0000,,Se você tentar você consegue, viu!
+Dialogue: 0,0:06:43.57,0:06:46.23,Main,Asmodeus,0000,0000,0000,,Não esperava isso. \NAté fiquei molhadinha.
+Dialogue: 0,0:06:46.23,0:06:49.29,Main,Mammon,0000,0000,0000,,Bem o que esperava da antiga \Nlíder dos Sete Pecados Capitais.
+Dialogue: 0,0:06:49.29,0:06:50.67,Main,Beelzebub,0000,0000,0000,,Sim.
+Dialogue: 0,0:06:55.64,0:06:56.98,Main,Belial,0000,0000,0000,,Astaroth?
+Dialogue: 0,0:06:56.98,0:07:00.31,Main,Astaroth,0000,0000,0000,,Belial-sama, ficarei do seu lado até o fim.
+Dialogue: 0,0:07:01.41,0:07:02.91,Main,Belial,0000,0000,0000,,Faça o que você quiser.
+Dialogue: 0,0:07:12.92,0:07:13.96,Main,Maria,0000,0000,0000,,O que está acontecendo?
+Dialogue: 0,0:07:14.88,0:07:15.85,Main,Levi,0000,0000,0000,,A estátua...
+Dialogue: 0,0:07:16.29,0:07:17.72,Main,Maria,0000,0000,0000,,Ali também!
+Dialogue: 0,0:07:21.45,0:07:22.79,Main,Levi,0000,0000,0000,,Astaroth?
+Dialogue: 0,0:07:22.79,0:07:23.92,Main,Levi,0000,0000,0000,,Hein?
+Dialogue: 0,0:07:25.49,0:07:26.69,Main,Levi,0000,0000,0000,,Eu?!
+Dialogue: 0,0:07:30.83,0:07:33.77,Main,Lucifer,0000,0000,0000,,Apresento-lhes dois novos Pecados Capitais...
+Dialogue: 0,0:07:36.11,0:07:39.04,Main,Lucifer,0000,0000,0000,,A Rainha Demônio da Inveja, Leviathan!
+Dialogue: 0,0:07:41.61,0:07:45.10,Main,Lucifer,0000,0000,0000,,E a nova líder dos Sete Pecados Capitais...
+Dialogue: 0,0:07:46.52,0:07:50.14,Main,Lucifer,0000,0000,0000,,A Rainha Demônio do Orgulho: Lúcifer!
+Dialogue: 0,0:07:57.40,0:08:01.36,Main,Michael,0000,0000,0000,,Pecados Capitais, venham todas juntas.
+Dialogue: 0,0:08:02.05,0:08:03.19,Main,Mammon,0000,0000,0000,,Ela é forte.
+Dialogue: 0,0:08:03.19,0:08:05.93,Main,Asmodeus,0000,0000,0000,,Mas nós também...
+Dialogue: 0,0:08:06.32,0:08:08.30,Main,Beelzebub,0000,0000,0000,,Deve ter algo que possamos fazer!
+Dialogue: 0,0:08:08.30,0:08:11.92,Main,Satan,0000,0000,0000,,A Lorde Belial nos mostrou como se faz!
+Dialogue: 0,0:08:12.75,0:08:15.72,Main,Michael,0000,0000,0000,,Irei acabar com a essa cólera sua, Ira!
+Dialogue: 0,0:08:21.26,0:08:22.51,Main,Satan,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:08:22.51,0:08:25.38,Main,Satan,0000,0000,0000,,Eu não temo a luz de Deus!
+Dialogue: 0,0:08:26.01,0:08:28.95,Main,Satan,0000,0000,0000,,Uive, Lança da Ira!
+Dialogue: 0,0:08:28.95,0:08:30.92,Main,Satan,0000,0000,0000,,Guilhotina do Purgatório!
+Dialogue: 0,0:08:31.98,0:08:32.83,Main,Michael,0000,0000,0000,,O quê?
+Dialogue: 0,0:08:40.39,0:08:43.87,Main,Satan,0000,0000,0000,,Você entende a minha ira agora?
+Dialogue: 0,0:08:46.84,0:08:51.00,Main,Belphegor,0000,0000,0000,,É normal que todos se juntem para \Nenfrentar o último inimigo.
+Dialogue: 0,0:08:51.69,0:08:52.84,Main,Michael,0000,0000,0000,,Não me toque!
+Dialogue: 0,0:09:03.10,0:09:05.86,Main,Belphegor,0000,0000,0000,,Fui tostada...
+Dialogue: 0,0:09:10.64,0:09:15.43,Main,Asmodeus,0000,0000,0000,,Vou arrancar fora essas asas \Nde luz que você tanto gosta.
+Dialogue: 0,0:09:15.43,0:09:17.76,Main,Michael,0000,0000,0000,,P-Pare com isso...
+Dialogue: 0,0:09:17.76,0:09:19.12,Main,Beelzebub,0000,0000,0000,,Obrigada pela comida.
+Dialogue: 0,0:09:27.45,0:09:30.20,Main,Asmodeus,0000,0000,0000,,Estou adorando esses gemidos seus.
+Dialogue: 0,0:09:30.93,0:09:32.33,Main,Asmodeus,0000,0000,0000,,Está crescendo dentro de mim...
+Dialogue: 0,0:09:33.20,0:09:37.50,Main,Asmodeus,0000,0000,0000,,Garota, você é demais!
+Dialogue: 0,0:09:39.87,0:09:41.00,Main,Michael,0000,0000,0000,,Maldita...
+Dialogue: 0,0:09:53.31,0:09:56.60,Main,Michael,0000,0000,0000,,Você não lucrará nada com isso,
+Dialogue: 0,0:09:56.60,0:09:58.24,Main,Michael,0000,0000,0000,,Rainha Demônio da Avareza.
+Dialogue: 0,0:09:59.57,0:10:02.87,Main,Mammon,0000,0000,0000,,Isso não é verdade, Michael-san.
+Dialogue: 0,0:10:02.87,0:10:05.99,Main,Mammon,0000,0000,0000,,Seja consumida pela escuridão e volte ao pó.
+Dialogue: 0,0:10:07.66,0:10:08.75,Main,Michael,0000,0000,0000,,Seja destruída.
+Dialogue: 0,0:10:13.60,0:10:14.45,Main,Michael,0000,0000,0000,,O que houve?
+Dialogue: 0,0:10:18.81,0:10:19.88,Main,Michael,0000,0000,0000,,Isso...
+Dialogue: 0,0:10:21.62,0:10:22.93,Main,Michael,0000,0000,0000,,Não pode ser.
+Dialogue: 0,0:10:22.93,0:10:24.40,Main,Michael,0000,0000,0000,,Elas estão corroendo.
+Dialogue: 0,0:10:24.40,0:10:25.81,Main,Michael,0000,0000,0000,,Minhas asas de luz...
+Dialogue: 0,0:10:31.26,0:10:33.76,Main,Mammon,0000,0000,0000,,Deixo o resto com você,
+Dialogue: 0,0:10:35.00,0:10:36.78,Main,Mammon,0000,0000,0000,,Lúcifer-san.
+Dialogue: 0,0:10:37.11,0:10:40.40,Main,Lucifer,0000,0000,0000,,E aí, o que achou? Esse é o poder \Ndos Pecados Capitais.
+Dialogue: 0,0:10:40.64,0:10:42.55,Main,Lucifer,0000,0000,0000,,Impressionante, não é?
+Dialogue: 0,0:10:42.55,0:10:45.05,Main,Lucifer,0000,0000,0000,,E para fechar com chave de ouro...
+Dialogue: 0,0:10:45.44,0:10:46.75,Main,Lucifer,0000,0000,0000,,Chegou a minha vez!
+Dialogue: 0,0:10:47.55,0:10:49.38,Main,Michael,0000,0000,0000,,Vamos lá!
+Dialogue: 0,0:10:52.91,0:10:54.03,Main,Michael,0000,0000,0000,,Venha comigo.
+Dialogue: 0,0:10:54.44,0:10:55.34,Main,Lucifer,0000,0000,0000,,Espere!
+Dialogue: 0,0:11:08.82,0:11:13.01,Main,Michael,0000,0000,0000,,Vamos lutar aqui, Lúcifer. \NCom o mundo inteiro em jogo.
+Dialogue: 0,0:11:14.25,0:11:15.67,Main,Lucifer,0000,0000,0000,,Muito bem.
+Dialogue: 0,0:11:15.67,0:11:16.97,Main,Lucifer,0000,0000,0000,,Venha com tudo!
+Dialogue: 0,0:11:25.94,0:11:27.16,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:11:27.43,0:11:28.65,Main,Maria,0000,0000,0000,,Começou.
+Dialogue: 0,0:11:30.06,0:11:31.31,Main,Michael,0000,0000,0000,,Estou feliz.
+Dialogue: 0,0:11:31.74,0:11:34.32,Main,Michael,0000,0000,0000,,Você nunca me enfrentou antes.
+Dialogue: 0,0:11:36.24,0:11:38.15,Main,Lucifer,0000,0000,0000,,Claro que sim! Várias vezes!
+Dialogue: 0,0:11:38.15,0:11:39.71,Main,Michael,0000,0000,0000,,Não seriamente.
+Dialogue: 0,0:11:41.59,0:11:43.12,Main,Michael,0000,0000,0000,,Eu queria que você me levasse a sério.
+Dialogue: 0,0:11:43.73,0:11:46.27,Main,Michael,0000,0000,0000,,Não me incomodaria se você \Ntivesse caído com isso.
+Dialogue: 0,0:11:46.63,0:11:48.30,Main,Lucifer,0000,0000,0000,,Você é idiota?
+Dialogue: 0,0:11:48.63,0:11:54.02,Main,Michael,0000,0000,0000,,Quando você caiu, eu achei que fosse \NDeus me dando uma última chance.
+Dialogue: 0,0:11:54.60,0:11:56.97,Main,,0000,0000,0000,,Ah, é, você está sorrindo.
+Dialogue: 0,0:12:00.77,0:12:03.61,Main,Michael,0000,0000,0000,,Agora você vai me levar a sério.
+Dialogue: 0,0:12:04.42,0:12:08.07,Main,Levi,0000,0000,0000,,Ela gosta da Onee-sama...
+Dialogue: 0,0:12:08.43,0:12:09.29,Main,Maria,0000,0000,0000,,Hm?
+Dialogue: 0,0:12:09.29,0:12:12.37,Main,Levi,0000,0000,0000,,Deus é absoluto para um anjo fiel.
+Dialogue: 0,0:12:13.87,0:12:15.83,Main,Levi,0000,0000,0000,,Foi por isso que ela ficou estranha.
+Dialogue: 0,0:12:16.70,0:12:18.81,Main,Michael,0000,0000,0000,,Lúcifer, eu estou feliz.
+Dialogue: 0,0:12:18.81,0:12:20.21,Main,Michael,0000,0000,0000,,Me sinto ótima.
+Dialogue: 0,0:12:20.71,0:12:23.29,Main,Michael,0000,0000,0000,,Estou lutando com você agora.
+Dialogue: 0,0:12:24.20,0:12:25.77,Main,Lucifer,0000,0000,0000,,Eu também.
+Dialogue: 0,0:12:25.77,0:12:29.97,Main,Lucifer,0000,0000,0000,,Depois de cortar os meus laços com vocês, \Nconheci as melhores amigas que se pode ter.
+Dialogue: 0,0:12:30.67,0:12:32.17,Main,Michael,0000,0000,0000,,Isso é impossível!
+Dialogue: 0,0:12:32.17,0:12:35.60,Main,Lucifer,0000,0000,0000,,Rainhas Demônios, que falam o que \Nrealmente pensam e sentem
+Dialogue: 0,0:12:35.60,0:12:38.85,Main,Lucifer,0000,0000,0000,,são melhores que alguém que puxa saco \Nde Deus, como vocês anjos.
+Dialogue: 0,0:12:43.52,0:12:47.95,Main,Lucifer,0000,0000,0000,,Eu já não aguentava mais \Ntolerar a tirania de Deus.
+Dialogue: 0,0:12:50.89,0:12:55.10,Flashback,Michael,0000,0000,0000,,Os tolos dos humanos \Nirão acabar no Inferno.
+Dialogue: 0,0:12:55.75,0:12:58.52,Flashback,Michael,0000,0000,0000,,Levaremos tudo de volta \Nao seu caos original,
+Dialogue: 0,0:12:58.52,0:13:01.89,Flashback,Michael,0000,0000,0000,,recriando o Céu e a Terra com \Numa Nova Ordem Mundial.
+Dialogue: 0,0:13:02.33,0:13:04.83,Flashback,Michael,0000,0000,0000,,Essa é a vontade de Deus.
+Dialogue: 0,0:13:05.22,0:13:06.80,Flashback,Lucifer,0000,0000,0000,,Só pode estar brincando!
+Dialogue: 0,0:13:07.14,0:13:11.65,Flashback,Lucifer,0000,0000,0000,,Vocês fizeram eles e agora querem destruí-los \Nsó porque não fazem o que vocês querem?
+Dialogue: 0,0:13:11.65,0:13:13.25,Flashback,Lucifer,0000,0000,0000,,Vocês até parecem crianças!
+Dialogue: 0,0:13:13.49,0:13:17.38,Flashback,Lucifer,0000,0000,0000,,Não abandonem o mundo que \Nvocês criaram antes do fim!
+Dialogue: 0,0:13:18.25,0:13:20.18,Flashback,Michael,0000,0000,0000,,Isso é o que Deus disse.
+Dialogue: 0,0:13:20.55,0:13:23.17,Flashback,Michael,0000,0000,0000,,"Minha graça chegou aos limites."
+Dialogue: 0,0:13:24.05,0:13:26.62,Flashback,Lucifer,0000,0000,0000,,Então deixe de ser Deus!
+Dialogue: 0,0:13:29.96,0:13:31.46,Main,Maria,0000,0000,0000,,Eu...
+Dialogue: 0,0:13:32.03,0:13:33.81,Main,Maria,0000,0000,0000,,Eu não sabia disso.
+Dialogue: 0,0:13:34.11,0:13:37.75,Main,Maria,0000,0000,0000,,A Lúcifer foi a única que tentou \Nproteger os humanos.
+Dialogue: 0,0:13:40.37,0:13:46.42,Flashback,MM,0000,0000,0000,,Maria, esse anjo está \Nsempre nos observando.
+Dialogue: 0,0:13:47.15,0:13:50.44,Flashback,MM,0000,0000,0000,,Não importa o que aconteça, \Nela sempre estará do nosso lado.
+Dialogue: 0,0:13:51.25,0:13:52.82,Flashback,Maria,0000,0000,0000,,Esse anjo...
+Dialogue: 0,0:13:53.13,0:13:54.95,Flashback,Maria,0000,0000,0000,,Qual o nome dela?
+Dialogue: 0,0:13:54.95,0:13:56.45,Flashback,MM,0000,0000,0000,,O nome dela é...
+Dialogue: 0,0:14:02.55,0:14:03.64,Flashback,Maria,0000,0000,0000,,Mamãe...
+Dialogue: 0,0:14:20.84,0:14:25.16,Main,Michael,0000,0000,0000,,Essa lança foi criada apenas para derrotar \NRainhas Demônio. É a Lança de Longino.
+Dialogue: 0,0:14:25.49,0:14:27.88,Main,Michael,0000,0000,0000,,Lúcifer, esse é o fim.
+Dialogue: 0,0:14:37.31,0:14:38.27,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:14:43.00,0:14:44.18,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:14:49.16,0:14:50.40,Flashback,Maria,0000,0000,0000,,Esse anjo...
+Dialogue: 0,0:14:50.40,0:14:52.15,Flashback,Maria,0000,0000,0000,,Qual o nome dela?
+Dialogue: 0,0:14:52.15,0:14:53.65,Flashback,MM,0000,0000,0000,,O nome dela é...
+Dialogue: 0,0:14:57.95,0:15:00.84,Main,Maria,0000,0000,0000,,Lúcifer!
+Dialogue: 0,0:15:03.43,0:15:07.54,Main,Michael,0000,0000,0000,,Se você não se rebelasse contra Deus, \Npoderíamos ter ficado juntas.
+Dialogue: 0,0:15:08.46,0:15:10.39,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:15:10.39,0:15:12.59,Main,Maria,0000,0000,0000,,Rainhas Demônio não morrem, não é?!
+Dialogue: 0,0:15:12.59,0:15:13.31,Main,Maria,0000,0000,0000,,Acorde!
+Dialogue: 0,0:15:13.90,0:15:15.74,Main,Maria,0000,0000,0000,,Lúcifer!
+Dialogue: 0,0:15:19.36,0:15:21.41,Main,Michael,0000,0000,0000,,Adeus, Lúcifer.
+Dialogue: 0,0:15:55.68,0:15:59.91,Main,Maria,0000,0000,0000,,O que precisamos fazer para um \Ndemônio escutar as suas preces?
+Dialogue: 0,0:15:59.91,0:16:00.70,Main,Levi,0000,0000,0000,,Hein?
+Dialogue: 0,0:16:02.31,0:16:05.85,Main,Levi,0000,0000,0000,,Bem, você precisa de um sacrifício.
+Dialogue: 0,0:16:07.52,0:16:08.40,Main,Maria,0000,0000,0000,,Sendo assim...
+Dialogue: 0,0:16:09.45,0:16:11.11,Main,Maria,0000,0000,0000,,Rainha Demônio Lúcifer...
+Dialogue: 0,0:16:11.95,0:16:13.99,Main,Maria,0000,0000,0000,,Eu me entrego em sacrifício.
+Dialogue: 0,0:16:14.62,0:16:16.36,Main,Maria,0000,0000,0000,,Então, por favor, volte.
+Dialogue: 0,0:16:16.78,0:16:18.14,Main,Levi,0000,0000,0000,,Isso não vai dar certo!
+Dialogue: 0,0:16:18.14,0:16:22.20,Main,Maria,0000,0000,0000,,Você é sempre muito arrogante e confiante,
+Dialogue: 0,0:16:22.20,0:16:26.03,Main,Maria,0000,0000,0000,,mas não consegue nem responder \Nao desejo de um humano?!
+Dialogue: 0,0:16:27.14,0:16:29.19,Main,Maria,0000,0000,0000,,E você se acha uma Rainha Demônio?
+Dialogue: 0,0:16:33.80,0:16:36.69,Main,Maria,0000,0000,0000,,Volte de novo à vida, Lúcifer.
+Dialogue: 0,0:16:37.23,0:16:38.44,Main,Maria,0000,0000,0000,,Por favor...
+Dialogue: 0,0:16:39.26,0:16:40.82,Main,Maria,0000,0000,0000,,Por favor, volte...
+Dialogue: 0,0:16:41.58,0:16:44.36,Main,Maria,0000,0000,0000,,Volte de novo à vida, Lúcifer!
+Dialogue: 0,0:16:47.46,0:16:48.51,Main,Lucifer,0000,0000,0000,,Maria!
+Dialogue: 0,0:17:04.08,0:17:05.58,Main,Lucifer,0000,0000,0000,,Mas que boba.
+Dialogue: 0,0:17:05.58,0:17:07.56,Main,Lucifer,0000,0000,0000,,Deve ter algo de errado com você.
+Dialogue: 0,0:17:07.84,0:17:10.51,Main,Lucifer,0000,0000,0000,,Não acredito que você \Nse ofereceu como sacrifício.
+Dialogue: 0,0:17:11.00,0:17:14.98,Main,Maria,0000,0000,0000,,Mas eu tinha a impressão \Nque as coisas acabariam assim.
+Dialogue: 0,0:17:15.32,0:17:17.78,Main,Maria,0000,0000,0000,,Acho que estava encantada com você.
+Dialogue: 0,0:17:17.78,0:17:20.78,Main,Maria,0000,0000,0000,,Então eu concordo com isso.
+Dialogue: 0,0:17:39.99,0:17:40.98,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:17:43.00,0:17:46.50,Italics,Lucifer,0000,0000,0000,,Maria, eu que me encantei com você.
+Dialogue: 0,0:17:47.03,0:17:50.32,Italics,Lucifer,0000,0000,0000,,Eu te observava desde \Nque estava no Céu.
+Dialogue: 0,0:17:50.88,0:17:53.56,Italics,Lucifer,0000,0000,0000,,Você sempre orou por mim.
+Dialogue: 0,0:17:53.56,0:17:57.55,Italics,Lucifer,0000,0000,0000,,Sobre seus problemas, o que te deixava feliz, \No que estava fazendo da vida.
+Dialogue: 0,0:17:58.04,0:18:01.70,Italics,Lucifer,0000,0000,0000,,Falava demais da sua amiga esquisita, \Nbeirando o exagero, mas...
+Dialogue: 0,0:18:02.44,0:18:05.49,Italics,Lucifer,0000,0000,0000,,Eu não queria destruir \No mundo que você vivia.
+Dialogue: 0,0:18:06.33,0:18:12.70,Italics,Lucifer,0000,0000,0000,,Eu te juro, usarei todo o meu poder \Npara destruir o Céu.
+Dialogue: 0,0:18:14.13,0:18:15.35,Main,Michael,0000,0000,0000,,Lúcifer...
+Dialogue: 0,0:18:16.05,0:18:20.58,Main,Michael,0000,0000,0000,,Aquela humana tola se sacrificou.
+Dialogue: 0,0:18:20.83,0:18:21.78,Main,Lucifer,0000,0000,0000,,Michael!
+Dialogue: 0,0:18:22.74,0:18:26.78,Main,Lucifer,0000,0000,0000,,Não menospreze a força daqueles \Nque você chama de estúpidos!
+Dialogue: 0,0:18:28.74,0:18:32.66,Main,Lucifer,0000,0000,0000,,Se o líder renasce, todos os Pecados\N Capitais também renascem.
+Dialogue: 0,0:18:33.22,0:18:35.62,Main,Lucifer,0000,0000,0000,,É assim que nós demônios operamos.
+Dialogue: 0,0:18:38.76,0:18:40.01,Main,Michael,0000,0000,0000,,É só derrotar todas de novo!
+Dialogue: 0,0:18:45.85,0:18:49.09,Main,Lucifer,0000,0000,0000,,Essa lança pode ter sido criada \Npara exterminar demônios,
+Dialogue: 0,0:18:50.15,0:18:51.02,Main,Lucifer,0000,0000,0000,,mas...
+Dialogue: 0,0:18:51.75,0:18:55.49,Main,Lucifer,0000,0000,0000,,A Maria deu a própria vida para me reviver,
+Dialogue: 0,0:18:55.49,0:18:58.77,Main,Lucifer,0000,0000,0000,,então isso não funcionará em mim agora!
+Dialogue: 0,0:19:01.51,0:19:04.11,Main,Michael,0000,0000,0000,,O quê? Essa não é a Lúcifer que eu conheço!
+Dialogue: 0,0:19:04.46,0:19:06.11,Main,Michael,0000,0000,0000,,Quem é você?
+Dialogue: 0,0:19:08.59,0:19:10.00,Main,Lucifer,0000,0000,0000,,Um anjo caído!
+Dialogue: 0,0:19:11.95,0:19:14.43,Main,Lucifer,0000,0000,0000,,A líder dos Sete Pecados Capitais!
+Dialogue: 0,0:19:14.43,0:19:19.89,Main,Lucifer,0000,0000,0000,,E estou viva novamente, \Ngraças ao corpo de Maria!
+Dialogue: 0,0:19:20.72,0:19:22.82,Main,Michael,0000,0000,0000,,Não pode ser... uma trindade?!
+Dialogue: 0,0:19:22.82,0:19:26.61,Main,Michael,0000,0000,0000,,Você conseguiu o poder de todas elas.
+Dialogue: 0,0:19:27.84,0:19:30.30,Main,Lucifer,0000,0000,0000,,É isso o que os humanos chamam de milagre.
+Dialogue: 0,0:19:31.03,0:19:34.81,Main,Lucifer,0000,0000,0000,,E não é só Deus quem pode operar milagres.
+Dialogue: 0,0:19:35.17,0:19:38.36,Main,Lucifer,0000,0000,0000,,Eu conheço o Céu. Eu conheço o Inferno.
+Dialogue: 0,0:19:38.36,0:19:40.24,Main,Lucifer,0000,0000,0000,,E sei como as coisas funcionam na Terra.
+Dialogue: 0,0:19:40.79,0:19:44.08,Main,Lucifer,0000,0000,0000,,Quero acabar com \No Céu e com o Inferno,
+Dialogue: 0,0:19:45.63,0:19:48.26,Main,Lucifer,0000,0000,0000,,para que tudo continue \Ncomo está: livre.
+Dialogue: 0,0:19:49.58,0:19:51.12,Main,Beelzebub,0000,0000,0000,,Lágrimas de sangue...
+Dialogue: 0,0:19:51.42,0:19:53.79,Main,Mammon,0000,0000,0000,,A tristeza de ter perdido a Maria.
+Dialogue: 0,0:19:54.11,0:19:55.81,Main,Satan,0000,0000,0000,,Sentimentos de raiva contra si mesma.
+Dialogue: 0,0:19:56.22,0:19:58.52,Main,Belphegor,0000,0000,0000,,E arrependimento.
+Dialogue: 0,0:19:59.00,0:20:01.00,Main,Asmodeus,0000,0000,0000,,É por isso que ela não pode perder.
+Dialogue: 0,0:20:01.00,0:20:04.76,Main,Lucifer,0000,0000,0000,,Esse é o milagre que a Maria criou!
+Dialogue: 0,0:20:12.13,0:20:14.27,Main,Michael,0000,0000,0000,,Mais uma vez, não consegui vencer.
+Dialogue: 0,0:20:16.14,0:20:18.14,Main,Michael,0000,0000,0000,,Vamos, me mate.
+Dialogue: 0,0:20:19.06,0:20:21.87,Main,Michael,0000,0000,0000,,Quero morrer pelas suas mãos.
+Dialogue: 0,0:20:21.87,0:20:23.30,Main,Lucifer,0000,0000,0000,,Entendido.
+Dialogue: 0,0:20:23.56,0:20:24.83,Main,Lucifer,0000,0000,0000,,Prepare-se.
+Dialogue: 0,0:20:32.54,0:20:33.75,Main,Lucifer,0000,0000,0000,,Isso mesmo.
+Dialogue: 0,0:20:34.68,0:20:37.81,Main,Lucifer,0000,0000,0000,,Michael, eu vou lhe perdoar dessa vez.
+Dialogue: 0,0:20:38.93,0:20:40.16,Main,Michael,0000,0000,0000,,Piedade?
+Dialogue: 0,0:20:41.05,0:20:44.20,Main,Michael,0000,0000,0000,,Um péssimo jeito de dizer adeus, Lúcifer.
+Dialogue: 0,0:20:54.62,0:20:56.73,Main,Lucifer,0000,0000,0000,,As Sete Virtudes Cardinais...
+Dialogue: 0,0:20:57.15,0:20:59.43,Main,Lucifer,0000,0000,0000,,Eu irei atrás de vocês.
+Dialogue: 0,0:20:59.84,0:21:02.19,Main,Lucifer,0000,0000,0000,,Vocês serão as próximas!
+Dialogue: 0,0:21:13.73,0:21:19.04,Main,Levi,0000,0000,0000,,Não sei se fico feliz ou se fico triste.
+Dialogue: 0,0:21:19.78,0:21:20.82,Main,Lucifer,0000,0000,0000,,Maria...
+Dialogue: 0,0:21:29.52,0:21:30.19,Main,Levi,0000,0000,0000,,O-O quê?
+Dialogue: 0,0:21:48.76,0:21:50.14,Main,Lucifer,0000,0000,0000,,Maria...
+Dialogue: 0,0:21:54.29,0:21:55.28,Main,Maria,0000,0000,0000,,Hein?
+Dialogue: 0,0:21:56.06,0:21:57.18,Main,Maria,0000,0000,0000,,Eu...
+Dialogue: 0,0:22:06.10,0:22:09.39,Main,Maria,0000,0000,0000,,Lúcifer, eu vi tudo.
+Dialogue: 0,0:22:09.39,0:22:09.85,Main,Lucifer,0000,0000,0000,,Sim.
+Dialogue: 0,0:22:10.58,0:22:12.46,Main,Levi,0000,0000,0000,,Maria!
+Dialogue: 0,0:22:11.61,0:22:12.81,Top,Beelzebub,0000,0000,0000,,Como?
+Dialogue: 0,0:22:13.20,0:22:17.62,Main,Belphegor,0000,0000,0000,,Aposto que tinha algum sangue \Nde anjo na {\i1}Lucy{\i0} ainda.
+Dialogue: 0,0:22:17.94,0:22:21.02,Main,Asmodeus,0000,0000,0000,,Então foi assim que \Na Maria-chan renasceu?
+Dialogue: 0,0:22:21.02,0:22:24.17,Main,Asmodeus,0000,0000,0000,,Sem chance. Isso é impossível!
+Dialogue: 0,0:22:24.78,0:22:27.24,Main,Mammon,0000,0000,0000,,Isso é o que chamamos de milagre.
+Dialogue: 0,0:22:27.74,0:22:29.98,Main,Satan,0000,0000,0000,,Quantos milagres...
+Dialogue: 0,0:22:30.39,0:22:32.26,Main,Satan,0000,0000,0000,,Bem, isso foi interessante.
+Dialogue: 0,0:22:33.85,0:22:37.92,Main,Levi,0000,0000,0000,,Quer dizer que não há mais \Nsangue de anjo em você, Onee-sama?
+Dialogue: 0,0:22:37.92,0:22:40.94,Main,Lucifer,0000,0000,0000,,Por mim, a Maria que fique com ele.
+Dialogue: 0,0:22:40.94,0:22:41.93,Main,Maria,0000,0000,0000,,Lúcifer...
+Dialogue: 0,0:22:48.93,0:22:52.25,Main,Lucifer,0000,0000,0000,,Porque eu sou...
+Dialogue: 0,0:22:54.09,0:22:55.99,Main,Lucifer,0000,0000,0000,,o melhor do que há no Inferno,
+Dialogue: 0,0:22:56.53,0:22:59.43,Main,Lucifer,0000,0000,0000,,a líder dos Sete Pecados Capitais,
+Dialogue: 0,0:22:59.43,0:23:01.39,Main,Lucifer,0000,0000,0000,,a Rainha Demônio do Orgulho,
+Dialogue: 0,0:23:02.19,0:23:03.52,Main,Lucifer,0000,0000,0000,,Lúcifer!
+Dialogue: 0,0:23:22.52,0:23:26.00,Main,Astaroth,0000,0000,0000,,Belial-sama, a comida está pronta.
+Dialogue: 0,0:23:26.13,0:23:29.76,sign_33714_297_Deus_em_seu_para,,0000,0000,0000,,{\fad(692,644)}Deus em seu paraíso, tudo certo com o mundo
+Dialogue: 0,0:23:26.93,0:23:31.96,Main,Astaroth,0000,0000,0000,,Não vá se esquecer de ir \Nao meu show ao ar livre hoje.
+Dialogue: 0,0:23:31.97,0:23:34.96,sign_33854_298_Ilustra____o__Ni,,0000,0000,0000,,Ilustração: Niθ

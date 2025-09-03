@@ -1,0 +1,321 @@
+﻿[Script Info]
+Title: Português (Brasil)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 624
+PlayResY: 366
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: sign_31789_361_7_Mortal_Sins,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0030,0030,0235,1
+Style: sign_33854_305_The_Languid_Diva,Times New Roman,30,&H00FFFBFF,&H000000FF,&H00B02790,&H00000000,1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0050,1
+Style: sign_33854_304_Episode_5,Times New Roman,22,&H00F9F3F9,&H000000FF,&H00CB0A98,&H00000000,1,0,0,0,100,100,0,-36,1,3,0,7,0435,0030,0035,1
+Style: sign_14751_170_G_R_E_E_D,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,7,0180,0030,0045,1
+Style: sign_14942_173_L_U_S_T,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,0290,0030,0045,1
+Style: sign_3178_4_A_Cidade_Nebulos,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0215,1
+Style: sign_4449_43_Sete_Pecados_Cap,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0162,0162,0235,1
+Style: sign_6014_44_Isso____Sem_D__v,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0215,1
+Style: sign_13596_114_L_U_X____R_I_A,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,0437,0177,0045,1
+Style: sign_22088_187_A_V_A_R_E_Z_A,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,7,0180,0435,0045,1
+Style: sign_29415_262_G_U_L_A,Times New Roman,26,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,7,0180,0437,0045,1
+Style: sign_29534_264_P_R_E_G_U_I____A,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,7,0180,0433,0045,1
+Style: sign_29653_266_I_R_A,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,0437,0177,0045,1
+Style: sign_29743_268_V_A_I_D_A_D_E,Times New Roman,30,&H000000EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,0437,0177,0045,1
+Style: sign_31768_290_Epis__dio_5,Times New Roman,22,&H00F9F3F9,&H000000FF,&H00CB0A98,&H00000000,1,0,0,0,100,100,0,-36,1,3,0,7,0435,0093,0035,1
+Style: sign_31768_291_A_Diva_Abatida,Times New Roman,30,&H00FFFBFF,&H000000FF,&H00B02790,&H00000000,1,0,0,0,100,100,0,0,1,3,0,2,0207,0207,0050,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.06,0:00:06.36,Main,Michael,0000,0000,0000,,Nosso Senhor ordenou o seguinte:
+Dialogue: 0,0:00:08.06,0:00:10.05,Main,Michael,0000,0000,0000,,Lúcifer deve ser apagado.
+Dialogue: 0,0:00:10.65,0:00:12.67,Italics,N,0000,0000,0000,,Um arcanjo,
+Dialogue: 0,0:00:12.67,0:00:19.24,Italics,N,0000,0000,0000,,um daqueles que servem a Deus e que dos céus\Nreinam sobre todas as criações, perdeu tudo.
+Dialogue: 0,0:00:19.52,0:00:23.30,Main,Lucifer,0000,0000,0000,,Vou cair até a Terra ou ao\NInferno como eu bem entender!
+Dialogue: 0,0:00:27.50,0:00:33.48,Italics,N,0000,0000,0000,,Para se arrepender de seu orgulho\Npecaminoso, Lúcifer é expulsa do Céu.
+Dialogue: 0,0:00:40.18,0:00:43.54,Italics,N,0000,0000,0000,,O arcanjo cai para a Terra
+Dialogue: 0,0:00:44.04,0:00:48.52,Italics,N,0000,0000,0000,,e o destino a leva a\Nencontrar uma garota: Maria.
+Dialogue: 0,0:00:51.19,0:00:53.77,Main,Lucifer,0000,0000,0000,,Você consegue me enxergar?
+Dialogue: 0,0:00:54.72,0:00:55.99,Main,Maria,0000,0000,0000,,Hein? É claro que sim.
+Dialogue: 0,0:00:55.99,0:00:56.90,Main,Maria,0000,0000,0000,,Esse sangue...
+Dialogue: 0,0:00:56.90,0:00:58.32,Main,Lucifer,0000,0000,0000,,Espere um instante.
+Dialogue: 0,0:00:58.52,0:01:00.59,Main,Lucifer,0000,0000,0000,,Sabia que eu sou um anjo?
+Dialogue: 0,0:01:00.59,0:01:02.77,Main,Lucifer,0000,0000,0000,,Humanos não podem me ver.
+Dialogue: 0,0:01:03.69,0:01:06.37,Italics,N,0000,0000,0000,,E como ela conseguia ver Lúcifer,
+Dialogue: 0,0:01:07.00,0:01:11.27,Italics,N,0000,0000,0000,,a vida dela foi virada de ponta-cabeça.
+Dialogue: 0,0:01:12.81,0:01:14.93,Main,Levi,0000,0000,0000,,Você escolheu esse biquíni de propósito!
+Dialogue: 0,0:01:14.93,0:01:16.26,Main,Maria,0000,0000,0000,,Não foi não!
+Dialogue: 0,0:01:16.75,0:01:19.73,Main,Lucifer,0000,0000,0000,,Você já ouviu falar de mim?
+Dialogue: 0,0:01:20.57,0:01:22.05,Main,Levi,0000,0000,0000,,Mas é claro que sim.
+Dialogue: 0,0:01:22.05,0:01:23.22,Main,Levi,0000,0000,0000,,Eu ansiava por você.
+Dialogue: 0,0:01:23.62,0:01:26.23,Italics,N,0000,0000,0000,,Leviathan, a Rainha Demônio que\Nreina sob o pecado da Inveja,
+Dialogue: 0,0:01:26.23,0:01:29.57,Italics,N,0000,0000,0000,,adora, venera e tem inveja de Lúcifer,
+Dialogue: 0,0:01:30.02,0:01:33.48,Italics,N,0000,0000,0000,,percorre a linha entre o amor e o ódio.
+Dialogue: 0,0:01:33.48,0:01:37.17,Main,Levi,0000,0000,0000,,Levi sempre se inspirou em\Nvocê, o Arcanjo Lúcifer.
+Dialogue: 0,0:01:37.67,0:01:38.77,Main,Levi,0000,0000,0000,,Ah, já sei.
+Dialogue: 0,0:01:38.77,0:01:41.12,Main,Levi,0000,0000,0000,,E se nós dominarmos o Inferno?
+Dialogue: 0,0:01:41.12,0:01:44.34,Main,Levi,0000,0000,0000,,Quem sabe assim eu me torno\Num Pecado Capital também.
+Dialogue: 0,0:01:45.34,0:01:48.87,Main,NEWNA,0000,0000,0000,,E assim as três garotas se viram juntas
+Dialogue: 0,0:01:48.87,0:01:52.73,Main,NEWNA,0000,0000,0000,,em uma jornada de vingança\Ncontra os Sete Pecados Capitais.
+Dialogue: 0,0:01:53.46,0:01:55.74,Main,Belial,0000,0000,0000,,Em nome de Belial, sua líder,
+Dialogue: 0,0:01:55.74,0:01:57.47,Main,Belial,0000,0000,0000,,ordeno aos Sete Pecados Capitais:
+Dialogue: 0,0:01:58.05,0:02:00.34,Main,Belial,0000,0000,0000,,Capturem o anjo caído, Lúcifer!
+Dialogue: 0,0:02:04.75,0:02:06.94,Italics,,0000,0000,0000,,O que esperava por elas
+Dialogue: 0,0:02:06.94,0:02:08.89,Italics,,0000,0000,0000,,era sem dúvidas o trabalho de demônios.
+Dialogue: 0,0:02:09.59,0:02:12.98,Italics,,0000,0000,0000,,Hoje, teremos um\Nbanquete de imoralidade...
+Dialogue: 0,0:02:14.98,0:02:16.42,Main,Maria,0000,0000,0000,,Aquele anjo...
+Dialogue: 0,0:02:16.42,0:02:18.24,Main,Lucifer,0000,0000,0000,,Totsuka Maria...
+Dialogue: 0,0:02:19.48,0:02:21.43,Main,Lucifer,0000,0000,0000,,Eu não sou um anjo.
+Dialogue: 0,0:02:29.81,0:02:31.75,Main,Lucifer,0000,0000,0000,,Eu sou um demônio.
+Dialogue: 0,0:02:31.75,0:02:33.53,Main,Lucifer,0000,0000,0000,,O demônio Lúcifer!
+Dialogue: 0,0:02:34.09,0:02:38.92,Italics,,0000,0000,0000,,Será que você se tornará mais\Noutro seguidor da rainha demônio?
+Dialogue: 0,0:03:05.56,0:03:09.40,sign_4449_43_Sete_Pecados_Cap,,0000,0000,0000,,{\fad(1614,1)}Sete Pecados Capitais
+Dialogue: 0,0:04:10.83,0:04:13.43,sign_6014_44_Isso____Sem_D__v,Levi,0000,0000,0000,,{\fad(796,1)}Isso é Sem Dúvida o Trabalho de Demônios...
+Dialogue: 0,0:04:11.39,0:04:13.23,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:04:16.56,0:04:19.27,Main,Levi,0000,0000,0000,,Entre na água comigo!
+Dialogue: 0,0:04:22.84,0:04:25.32,Italics,N,0000,0000,0000,,Essas garotas enfrentarão\Nos Sete Pecados Capitais.
+Dialogue: 0,0:04:26.03,0:04:32.36,Italics,N,0000,0000,0000,,No entanto, para alcançar esse objetivo,\Nelas precisam purificar seus corpos e almas.
+Dialogue: 0,0:04:32.36,0:04:33.86,Italics,N,0000,0000,0000,,ao se prepararem para a batalha.
+Dialogue: 0,0:04:48.47,0:04:53.23,Main,Levi,0000,0000,0000,,Seu corpo é perfeito, Onee-sama.
+Dialogue: 0,0:04:53.23,0:04:54.44,Main,Lucifer,0000,0000,0000,,Obviamente.
+Dialogue: 0,0:04:56.68,0:04:58.65,Main,Levi,0000,0000,0000,,E como você é sensível.
+Dialogue: 0,0:04:59.48,0:05:01.36,Main,Lucifer,0000,0000,0000,,Maria, venha aqui.
+Dialogue: 0,0:05:02.78,0:05:08.24,Italics,Levi,0000,0000,0000,,Onee-sama, por que se\Nimporta tanto com ela?
+Dialogue: 0,0:05:08.82,0:05:12.00,Italics,N,0000,0000,0000,,Mas devido aos sentimentos\Nde ódio e inveja de Leviathan,
+Dialogue: 0,0:05:12.00,0:05:15.46,Italics,N,0000,0000,0000,,Maria é colocada numa situação terrível.
+Dialogue: 0,0:05:16.36,0:05:21.55,Italics,N,0000,0000,0000,,Leviathan tem sentimentos por Lúcifer,\Nmas essa somente dá atenção para Maria.
+Dialogue: 0,0:05:22.83,0:05:26.80,Italics,N,0000,0000,0000,,As emoções de Leviathan\Nexplodem e ela ataca Maria.
+Dialogue: 0,0:05:27.55,0:05:31.38,Italics,N,0000,0000,0000,,A vida de Maria passa a estar em perigo.
+Dialogue: 0,0:05:31.93,0:05:36.60,Main,Levi,0000,0000,0000,,Sem você por perto, a Onee-sama\Nme dará toda a sua atenção.
+Dialogue: 0,0:05:37.45,0:05:38.60,Main,Maria,0000,0000,0000,,P-Pare!
+Dialogue: 0,0:05:44.86,0:05:47.93,Main,Levi,0000,0000,0000,,Tenho que obedecer a Onee-sama.
+Dialogue: 0,0:05:48.66,0:05:52.03,Main,Levi,0000,0000,0000,,Então vou me limitar a destruir a sua mente.
+Dialogue: 0,0:05:59.63,0:06:04.15,Main,Levi,0000,0000,0000,,Vai sentir tanta vergonha\Nque vai preferir morrer!
+Dialogue: 0,0:06:04.15,0:06:05.96,Main,Maria,0000,0000,0000,,Isso é asqueroso...
+Dialogue: 0,0:06:08.13,0:06:12.39,Main,Levi,0000,0000,0000,,Seria mesmo terrível se alguém\Nte visse assim, tenho certeza.
+Dialogue: 0,0:06:14.47,0:06:18.69,Main,Levi,0000,0000,0000,,Já pensou se alguém entra no elevador?
+Dialogue: 0,0:06:39.83,0:06:41.75,Main,Levi,0000,0000,0000,,Vão pensar que é uma depravada
+Dialogue: 0,0:06:41.75,0:06:44.04,Main,Levi,0000,0000,0000,,se você não tentar se controlar.
+Dialogue: 0,0:06:45.09,0:06:46.26,Main,Maria,0000,0000,0000,,Eu...
+Dialogue: 0,0:06:47.72,0:06:52.60,Italics,N,0000,0000,0000,,Maria se nega a ser vista como uma depravada\Ne faz de tudo para resistir a tortura,
+Dialogue: 0,0:06:52.60,0:06:57.39,Italics,N,0000,0000,0000,,mas a fúria de Leviathan fala mais\Nalto e é descontada em Maria.
+Dialogue: 0,0:06:57.69,0:06:59.44,Main,R,0000,0000,0000,,Tudo bem com você?
+Dialogue: 0,0:07:00.69,0:07:04.23,Main,Maria,0000,0000,0000,,T-Tudo bem sim.
+Dialogue: 0,0:07:04.23,0:07:04.98,Main,R,0000,0000,0000,,Certo.
+Dialogue: 0,0:07:05.15,0:07:07.71,Main,Levi,0000,0000,0000,,Agindo como se estivesse tudo bem...
+Dialogue: 0,0:07:07.71,0:07:10.45,Main,Levi,0000,0000,0000,,Você se sentirá muito melhor se soltando.
+Dialogue: 0,0:07:10.45,0:07:13.78,Main,Levi,0000,0000,0000,,Ele vai achar que você é\Numa depravada, só isso.
+Dialogue: 0,0:07:13.78,0:07:17.37,Main,Maria,0000,0000,0000,,Não quero isso.
+Dialogue: 0,0:07:21.75,0:07:23.79,Main,Levi,0000,0000,0000,,O que será que passa pela cabeça dele?
+Dialogue: 0,0:07:23.79,0:07:25.17,Main,Levi,0000,0000,0000,,Vergonhoso, não é?
+Dialogue: 0,0:07:27.80,0:07:29.51,Main,Levi,0000,0000,0000,,Parece que ele percebeu.
+Dialogue: 0,0:07:29.51,0:07:30.72,Main,Levi,0000,0000,0000,,Vai pensar coisas ruins.
+Dialogue: 0,0:07:31.13,0:07:33.68,Main,Levi,0000,0000,0000,,Você não consegue se controlar mais, não é?
+Dialogue: 0,0:07:34.18,0:07:37.35,Main,Maria,0000,0000,0000,,Eu não fiz nada de errado...
+Dialogue: 0,0:07:38.77,0:07:43.60,Main,Levi,0000,0000,0000,,O quê? A Onee-sama gosta de\Nvocê e isso não te deixa feliz?
+Dialogue: 0,0:07:43.80,0:07:47.48,Main,Levi,0000,0000,0000,,Você tem o que a Levi quer!
+Dialogue: 0,0:07:47.48,0:07:49.65,Main,Levi,0000,0000,0000,,Eu tenho ciúmes de você!
+Dialogue: 0,0:07:49.65,0:07:50.82,Main,Levi,0000,0000,0000,,Tenho inveja!
+Dialogue: 0,0:07:50.82,0:07:52.36,Main,Levi,0000,0000,0000,,Eu te odeio!
+Dialogue: 0,0:07:54.07,0:07:57.24,Main,Levi,0000,0000,0000,,A inveja é um pecado capital\Nque te levaria para o inferno!
+Dialogue: 0,0:07:57.24,0:08:01.00,Main,Maria,0000,0000,0000,,Não, a inveja não é um pecado.
+Dialogue: 0,0:08:01.83,0:08:03.25,Main,Levi,0000,0000,0000,,Pare com isso...
+Dialogue: 0,0:08:03.25,0:08:05.00,Main,Levi,0000,0000,0000,,Não diga isso!
+Dialogue: 0,0:08:11.88,0:08:14.64,Main,Levi,0000,0000,0000,,E-Era você, Onee-sama?!
+Dialogue: 0,0:08:15.09,0:08:16.39,Main,Levi,0000,0000,0000,,Aquele homem...
+Dialogue: 0,0:08:17.58,0:08:20.35,Main,Lucifer,0000,0000,0000,,Você perdeu, Leviathan.
+Dialogue: 0,0:08:23.89,0:08:27.22,Italics,N,0000,0000,0000,,Contrariada, Leviathan\Nreconhece a força de Maria.
+Dialogue: 0,0:08:27.88,0:08:33.18,Italics,N,0000,0000,0000,,Mas havia um segredo que\NLúcifer confiara a Maria.
+Dialogue: 0,0:08:34.24,0:08:35.99,Main,Lucifer,0000,0000,0000,,Então vamos logo com isso.
+Dialogue: 0,0:08:40.70,0:08:42.37,Main,Maria,0000,0000,0000,,Lúcifer-san, o que você está fazendo?!
+Dialogue: 0,0:08:42.61,0:08:45.87,Main,Lucifer,0000,0000,0000,,Concentre-se e tente descobrir.
+Dialogue: 0,0:08:59.02,0:09:00.76,Main,Maria,0000,0000,0000,,Estou tendo uma visão.
+Dialogue: 0,0:09:01.06,0:09:03.23,Main,Lucifer,0000,0000,0000,,Me diga, Maria.
+Dialogue: 0,0:09:03.23,0:09:04.48,Main,Lucifer,0000,0000,0000,,Onde você está?
+Dialogue: 0,0:09:06.85,0:09:08.44,Main,Maria,0000,0000,0000,,Miami!
+Dialogue: 0,0:09:11.53,0:09:13.24,Main,Lucifer,0000,0000,0000,,Não fiquem aí paradas!
+Dialogue: 0,0:09:14.57,0:09:15.95,Main,Levi,0000,0000,0000,,Onee-sama?
+Dialogue: 0,0:09:17.15,0:09:18.37,Main,Lucifer,0000,0000,0000,,Vamos indo.
+Dialogue: 0,0:09:20.33,0:09:21.99,Italics,,0000,0000,0000,,Miami?
+Dialogue: 0,0:09:22.62,0:09:26.17,Italics,,0000,0000,0000,,Com o poder de Maria despertado\Npelo sangue angelical,
+Dialogue: 0,0:09:26.17,0:09:30.37,Italics,N,0000,0000,0000,,elas encontram o paradeiro da Rainha\NDemônio da Luxúria, Asmodeus,
+Dialogue: 0,0:09:27.06,0:09:29.07,sign_13596_114_L_U_X____R_I_A,N,0000,0000,0000,,{\fad(1,556)}L\NU\NX\NÚ\NR\NI\NA
+Dialogue: 0,0:09:30.93,0:09:34.40,Italics,N,0000,0000,0000,,e partem para Miami, nos EUA.
+Dialogue: 0,0:09:41.81,0:09:43.42,Main,R,0000,0000,0000,,Quem é essa mulher?!
+Dialogue: 0,0:09:46.98,0:09:52.69,Main,Lucifer,0000,0000,0000,,Sentiu minha falta, Sétimo Pecado\NCapital, Demônio da Luxúria, Asmodeus?
+Dialogue: 0,0:09:52.69,0:09:56.65,Main,Asmo,0000,0000,0000,,Ah, se não é Lúcifer-chan, a fracassada!
+Dialogue: 0,0:09:59.54,0:10:03.54,Italics,N,0000,0000,0000,,Maria é raptada por Asmodeus,
+Dialogue: 0,0:10:04.12,0:10:07.00,Italics,N,0000,0000,0000,,e recebe um tratamento terrível.
+Dialogue: 0,0:10:14.21,0:10:16.80,Main,Asmo,0000,0000,0000,,E então? Gostou?
+Dialogue: 0,0:10:19.59,0:10:21.60,Main,Asmo,0000,0000,0000,,Nem um pouco.
+Dialogue: 0,0:10:24.67,0:10:26.30,Main,Asmo,0000,0000,0000,,Mas que graça...
+Dialogue: 0,0:10:26.30,0:10:29.73,Main,Asmo,0000,0000,0000,,Queria tanto ver essa expressão em você!
+Dialogue: 0,0:10:30.11,0:10:33.98,Main,Asmo,0000,0000,0000,,É tão bom quando garotas como\Nvocê ficam envergonhadas.
+Dialogue: 0,0:10:36.19,0:10:43.08,Main,Asmo,0000,0000,0000,,Quanto mais conseguir\Naguentar, melhor para mim.
+Dialogue: 0,0:10:44.87,0:10:46.08,Main,Asmo,0000,0000,0000,,Isso é tão bom.
+Dialogue: 0,0:10:46.62,0:10:50.54,Main,Asmo,0000,0000,0000,,Você tenta resistir, até não\Nconseguir mais se segurar...
+Dialogue: 0,0:10:50.67,0:10:54.63,Main,Asmo,0000,0000,0000,,Quero ver o seu rosto quando\Nvocê for tomada pela luxúria.
+Dialogue: 0,0:10:57.13,0:10:58.80,Main,Asmo,0000,0000,0000,,Isso é bom, não é?
+Dialogue: 0,0:11:02.26,0:11:03.80,Main,Asmo,0000,0000,0000,,Seus gemidos são demais.
+Dialogue: 0,0:11:04.56,0:11:08.64,Italics,NEWNAR,0000,0000,0000,,Seria o corpo de Maria\Ncapaz de aguentar até o fim?
+Dialogue: 0,0:11:09.33,0:11:10.59,Main,Maria,0000,0000,0000,,Eu...
+Dialogue: 0,0:11:10.59,0:11:14.32,Main,Asmo,0000,0000,0000,,É normal que você queira sentir prazer.
+Dialogue: 0,0:11:23.51,0:11:25.11,Main,Maria,0000,0000,0000,,Pare...
+Dialogue: 0,0:11:26.20,0:11:29.25,Main,Maria,0000,0000,0000,,Não... Por quê? Por quê?
+Dialogue: 0,0:11:29.79,0:11:30.83,Main,Asmo,0000,0000,0000,,Está tudo bem.
+Dialogue: 0,0:11:30.83,0:11:35.04,Main,Asmo,0000,0000,0000,,Me diga o que quer que eu faça com você.
+Dialogue: 0,0:11:43.01,0:11:44.18,Main,Lucifer,0000,0000,0000,,Já chega.
+Dialogue: 0,0:11:45.60,0:11:47.56,Main,Asmo,0000,0000,0000,,Até que você demorou.
+Dialogue: 0,0:11:47.56,0:11:50.39,Main,Asmo,0000,0000,0000,,Essa garota agora é minha.
+Dialogue: 0,0:11:50.39,0:11:53.19,Main,Asmo,0000,0000,0000,,Não sobrou nada para você aqui.
+Dialogue: 0,0:11:53.19,0:11:54.65,Main,Lucifer,0000,0000,0000,,Não teria tanta certeza disso.
+Dialogue: 0,0:11:56.61,0:11:58.15,Main,Asmo,0000,0000,0000,,Entendo.
+Dialogue: 0,0:11:58.61,0:12:01.90,Main,Asmo,0000,0000,0000,,Você não quer que eu coloque\Nminhas mãos no que é seu.
+Dialogue: 0,0:12:01.90,0:12:03.53,Main,Lucifer,0000,0000,0000,,Exatamente.
+Dialogue: 0,0:12:03.53,0:12:05.37,Main,Lucifer,0000,0000,0000,,Eu gosto bastante dela.
+Dialogue: 0,0:12:05.37,0:12:10.08,Main,Lucifer,0000,0000,0000,,Mas se quer ela tanto assim,\Nvocê terá de me derrotar.
+Dialogue: 0,0:12:14.67,0:12:18.00,Main,Asmo,0000,0000,0000,,Eu não tinha a intenção\Nde te dar ouvidos, mas...
+Dialogue: 0,0:12:18.00,0:12:21.63,Main,Asmo,0000,0000,0000,,Gostei bastante da Maria-chan,\Nentão vou tomá-la de você.
+Dialogue: 0,0:12:26.39,0:12:27.56,Main,Lucifer,0000,0000,0000,,Isso não vai me derrotar!
+Dialogue: 0,0:12:37.94,0:12:39.15,Main,Asmo,0000,0000,0000,,O que achou?
+Dialogue: 0,0:12:39.15,0:12:42.40,Main,Asmo,0000,0000,0000,,Não é um cheiro suave e doce?
+Dialogue: 0,0:12:42.40,0:12:44.09,Main,Asmo,0000,0000,0000,,O mais forte dos afrodisíacos.
+Dialogue: 0,0:12:58.04,0:13:00.50,Main,Asmo,0000,0000,0000,,Qualquer um ficaria excitado\Nte vendo nessa pose.
+Dialogue: 0,0:13:00.50,0:13:05.26,Main,Asmo,0000,0000,0000,,Eu preferiria um anjo\Ninocente e puro, mas...
+Dialogue: 0,0:13:07.51,0:13:09.76,Main,Asmo,0000,0000,0000,,O que houve?
+Dialogue: 0,0:13:09.76,0:13:13.35,Main,Asmo,0000,0000,0000,,Só estou massageando\Nos seus pés, nada mais.
+Dialogue: 0,0:13:15.23,0:13:17.31,Main,Asmo,0000,0000,0000,,Será que é tão bom assim?
+Dialogue: 0,0:13:17.73,0:13:20.82,Main,Asmo,0000,0000,0000,,Vou massagear aqui também.
+Dialogue: 0,0:13:20.82,0:13:22.78,Main,Lucifer,0000,0000,0000,,O que você fez?
+Dialogue: 0,0:13:23.32,0:13:26.03,Main,Asmo,0000,0000,0000,,Eu disse que era o mais forte\Ndos afrodisíacos, não foi?
+Dialogue: 0,0:13:26.03,0:13:29.28,Main,Asmo,0000,0000,0000,,O seu corpo inteiro no momento\Nestá sentindo o prazer sexual.
+Dialogue: 0,0:13:29.28,0:13:31.86,Main,Asmo,0000,0000,0000,,Veja só isso...
+Dialogue: 0,0:13:36.04,0:13:38.46,Italics,N,0000,0000,0000,,O estímulo transforma o corpo\Ntodo em uma zona erógena
+Dialogue: 0,0:13:41.09,0:13:43.21,Italics,N,0000,0000,0000,,e é interminável.
+Dialogue: 0,0:13:47.84,0:13:51.85,Main,Asmo,0000,0000,0000,,Você deve ser uma depravada para\Nse excitar com um sopro na axila.
+Dialogue: 0,0:13:51.85,0:13:53.85,Main,Lucifer,0000,0000,0000,,Quanta tolice. Mesma enganação que Deus...
+Dialogue: 0,0:13:53.85,0:13:56.44,Main,Lucifer,0000,0000,0000,,É apenas sexo. Sexo vulgar.
+Dialogue: 0,0:13:56.85,0:13:58.65,Main,Asmo,0000,0000,0000,,E o que tem de errado nisso?
+Dialogue: 0,0:14:01.29,0:14:03.40,Main,Lucifer,0000,0000,0000,,Absolutamente nada.
+Dialogue: 0,0:14:03.40,0:14:07.40,Main,Lucifer,0000,0000,0000,,Para mim, não há pecado algum no sexo.
+Dialogue: 0,0:14:07.40,0:14:08.66,Main,Lucifer,0000,0000,0000,,É fofo.
+Dialogue: 0,0:14:09.07,0:14:10.53,Main,Asmo,0000,0000,0000,,O-O quê...
+Dialogue: 0,0:14:14.01,0:14:19.92,Main,Lucifer,0000,0000,0000,,Divirta-se pregando os benefícios\Ndo sexo o quanto quiser.
+Dialogue: 0,0:14:20.37,0:14:24.42,Main,Lucifer,0000,0000,0000,,Não existe motivo para\Nvocê ser um Pecado Capital.
+Dialogue: 0,0:14:24.95,0:14:27.45,Main,Asmo,0000,0000,0000,,Não... Por quê?
+Dialogue: 0,0:14:28.09,0:14:30.80,Main,Asmo,0000,0000,0000,,Não sinto o poder de uma Rainha Demônio.
+Dialogue: 0,0:14:30.80,0:14:33.56,Main,Asmo,0000,0000,0000,,A Lúcifer deveria estar indefesa agora.
+Dialogue: 0,0:14:33.56,0:14:35.60,Main,Asmo,0000,0000,0000,,Que bela...
+Dialogue: 0,0:14:38.08,0:14:41.23,Main,Asmo,0000,0000,0000,,Não creio que eu, a Luxúria,\Nestou me excitando com isso.
+Dialogue: 0,0:14:42.36,0:14:43.65,Main,Asmo,0000,0000,0000,,É impossível!
+Dialogue: 0,0:14:44.15,0:14:47.19,Main,Asmo,0000,0000,0000,,Mas a Lúcifer é tão bela...
+Dialogue: 0,0:14:48.86,0:14:50.63,Main,Asmo,0000,0000,0000,,N-Não...
+Dialogue: 0,0:14:54.98,0:14:56.53,Main,Asmo,0000,0000,0000,,Soltando...
+Dialogue: 0,0:15:12.82,0:15:17.27,Main,Lucifer,0000,0000,0000,,A Soberba tem esse nome justamente\Npor não se render aos outros.
+Dialogue: 0,0:15:17.60,0:15:20.31,Italics,N,0000,0000,0000,,Excelente. Lúcifer conseguiu\Nderrotar Asmodeus.
+Dialogue: 0,0:15:20.65,0:15:22.23,Italics,N,0000,0000,0000,,Agora está na hora da próxima história.
+Dialogue: 0,0:15:21.25,0:15:23.22,sign_22088_187_A_V_A_R_E_Z_A,N,0000,0000,0000,,{\fad(1,518)}A\NV\NA\NR\NE\NZ\NA
+Dialogue: 0,0:15:22.57,0:15:26.71,Italics,N,0000,0000,0000,,Mammon, a Rainha Demônio da Avareza,\Nestava em Londres, na Inglaterra.
+Dialogue: 0,0:15:29.22,0:15:31.50,Main,Levi,0000,0000,0000,,Londres, Londres...
+Dialogue: 0,0:15:31.50,0:15:32.99,Main,Maria,0000,0000,0000,,Uau!
+Dialogue: 0,0:15:32.99,0:15:35.38,Main,Levi,0000,0000,0000,,Ei, você escutou?
+Dialogue: 0,0:15:35.38,0:15:36.71,Main,Maria,0000,0000,0000,,M-Me desculpe.
+Dialogue: 0,0:15:36.71,0:15:38.58,Main,Levi,0000,0000,0000,,Tente ser útil.
+Dialogue: 0,0:15:38.58,0:15:39.79,Main,Lucifer,0000,0000,0000,,Se esforce mais.
+Dialogue: 0,0:15:40.84,0:15:43.97,Italics,Maria,0000,0000,0000,,Eu estava totalmente em clima de férias.
+Dialogue: 0,0:15:43.97,0:15:46.00,Italics,Maria,0000,0000,0000,,Onde eu estava com a cabeça?
+Dialogue: 0,0:15:46.00,0:15:49.80,Italics,Maria,0000,0000,0000,,Não posso me acostumar com essa situação.
+Dialogue: 0,0:15:53.59,0:15:56.60,Italics,N,0000,0000,0000,,As garotas entram na base\Nde operações da Mammon.
+Dialogue: 0,0:15:56.60,0:16:02.30,Italics,N,0000,0000,0000,,Mas elas caem numa\Narmadilha e são aprisionadas.
+Dialogue: 0,0:16:04.69,0:16:09.07,Italics,,0000,0000,0000,,Mammon consegue separar\NMaria das outras duas.
+Dialogue: 0,0:16:16.37,0:16:17.87,Main,Mammon,0000,0000,0000,,Eu tenho pena de você.
+Dialogue: 0,0:16:17.87,0:16:21.54,Main,Mammon,0000,0000,0000,,A Lúcifer-san tomou algo\Nmuito valioso de você.
+Dialogue: 0,0:16:22.46,0:16:25.29,Main,Mammon,0000,0000,0000,,Eu vou te ajudar.
+Dialogue: 0,0:16:25.29,0:16:26.38,Main,Mammon,0000,0000,0000,,Venha aqui.
+Dialogue: 0,0:16:31.84,0:16:33.45,Main,Mammon,0000,0000,0000,,Não precisa ter medo.
+Dialogue: 0,0:16:33.45,0:16:35.39,Main,Mammon,0000,0000,0000,,Confie em mim.
+Dialogue: 0,0:16:37.99,0:16:40.15,Main,Maria,0000,0000,0000,,Eu me sinto tão calma.
+Dialogue: 0,0:16:41.76,0:16:43.83,Italics,Maria,0000,0000,0000,,Posso confiar nela, não é?
+Dialogue: 0,0:16:46.52,0:16:49.07,Main,Mammon,0000,0000,0000,,Sim, isso mesmo.
+Dialogue: 0,0:16:58.85,0:17:01.08,Main,Mammon,0000,0000,0000,,Acordou, Lúcifer-san?
+Dialogue: 0,0:17:01.08,0:17:02.75,Main,Mammon,0000,0000,0000,,Como está se sentindo?
+Dialogue: 0,0:17:04.42,0:17:06.00,Main,Lucifer,0000,0000,0000,,Terrível.
+Dialogue: 0,0:17:06.58,0:17:08.21,Main,Lucifer,0000,0000,0000,,Minha cabeça está explodindo.
+Dialogue: 0,0:17:10.66,0:17:12.25,Main,Lucifer,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:17:12.25,0:17:13.17,Main,Lucifer,0000,0000,0000,,Ai.
+Dialogue: 0,0:17:13.17,0:17:15.09,Main,Mammon,0000,0000,0000,,Seu castigo.
+Dialogue: 0,0:17:15.55,0:17:16.64,Main,Lucifer,0000,0000,0000,,Por quê?
+Dialogue: 0,0:17:17.51,0:17:22.02,Main,Mammon,0000,0000,0000,,Aquela luta diminuiu o\Nvalor desta propriedade.
+Dialogue: 0,0:17:22.02,0:17:23.89,Main,Lucifer,0000,0000,0000,,Como se eu me importasse.
+Dialogue: 0,0:17:23.89,0:17:26.35,Main,Lucifer,0000,0000,0000,,O que eu tenho a ver com isso?
+Dialogue: 0,0:17:27.98,0:17:31.65,Main,Mammon,0000,0000,0000,,Só vai ficar pior se você resistir.
+Dialogue: 0,0:17:31.98,0:17:35.45,Main,Mammon,0000,0000,0000,,Lúcifer-san, terei reembolso do prejuízo?
+Dialogue: 0,0:17:35.61,0:17:37.28,Main,Lucifer,0000,0000,0000,,De quem...
+Dialogue: 0,0:17:37.74,0:17:40.12,Main,Mammon,0000,0000,0000,,De você, Lúcifer-san.
+Dialogue: 0,0:17:45.04,0:17:46.96,Main,Mammon,0000,0000,0000,,Por favor, sim?
+Dialogue: 0,0:17:51.17,0:17:53.80,Main,Mammon,0000,0000,0000,,Quero que reflita sobre suas\Nações por um tempinho.
+Dialogue: 0,0:17:53.80,0:17:57.93,Main,Mammon,0000,0000,0000,,Apesar de nós Rainhas Demônio\Ntermos toda a eternidade...
+Dialogue: 0,0:17:57.93,0:18:01.56,Main,Mammon,0000,0000,0000,,eu quero que esse\N"tempinho" passe bem rápido.
+Dialogue: 0,0:18:05.02,0:18:08.69,Italics,N,0000,0000,0000,,Lúcifer é presa e recebe\Num desafio da Mammon...
+Dialogue: 0,0:18:12.40,0:18:16.74,Italics,N,0000,0000,0000,,Será ela capaz de aguentar o cavalo?
+Dialogue: 0,0:18:17.88,0:18:19.75,Main,,0000,0000,0000,,Eu vim te salvar!
+Dialogue: 0,0:18:21.45,0:18:23.49,Main,Lucifer,0000,0000,0000,,Não se meta onde não foi chamada!
+Dialogue: 0,0:18:25.75,0:18:30.17,Main,Lucifer,0000,0000,0000,,Eu preciso superar isso por conta própria.
+Dialogue: 0,0:18:41.68,0:18:44.26,Main,Mammon,0000,0000,0000,,Você se libertou do meu leite...
+Dialogue: 0,0:18:46.59,0:18:47.69,Main,Lucifer,0000,0000,0000,,Soberba?
+Dialogue: 0,0:18:48.11,0:18:49.41,Main,Lucifer,0000,0000,0000,,Isso me parece bom.
+Dialogue: 0,0:18:49.41,0:18:51.23,Main,Lucifer,0000,0000,0000,,Não é, Maria?
+Dialogue: 0,0:18:51.78,0:18:53.19,Main,Maria,0000,0000,0000,,Lúcifer-san!
+Dialogue: 0,0:18:53.55,0:18:55.94,Main,Lucifer,0000,0000,0000,,Mammon, você perdeu.
+Dialogue: 0,0:18:56.27,0:18:58.40,Main,Lucifer,0000,0000,0000,,Eu venci a sua tortura.
+Dialogue: 0,0:18:58.81,0:19:00.61,Main,Mammon,0000,0000,0000,,Eu não perdi ainda.
+Dialogue: 0,0:19:00.99,0:19:03.58,Main,Lucifer,0000,0000,0000,,Quer acertar as contas então?
+Dialogue: 0,0:19:04.07,0:19:09.07,Main,Mammon,0000,0000,0000,,Sim, eu vou te cobrar cada\Ncentavo que você me deve.
+Dialogue: 0,0:19:22.59,0:19:23.91,Main,Mammon,0000,0000,0000,,Minha loja!
+Dialogue: 0,0:19:24.35,0:19:26.61,Main,Mammon,0000,0000,0000,,Ela vai pegar fogo!
+Dialogue: 0,0:19:27.95,0:19:29.63,Main,Lucifer,0000,0000,0000,,Entendeu agora?
+Dialogue: 0,0:19:29.63,0:19:31.06,Main,Lucifer,0000,0000,0000,,Eu vencerei.
+Dialogue: 0,0:19:31.06,0:19:33.02,Main,Mammon,0000,0000,0000,,Eu perdi!
+Dialogue: 0,0:19:33.45,0:19:35.30,Main,Mammon,0000,0000,0000,,Por favor, pare!
+Dialogue: 0,0:19:39.57,0:19:41.52,Main,Mammon,0000,0000,0000,,Minha fortuna...
+Dialogue: 0,0:19:48.41,0:19:50.62,Main,Lucifer,0000,0000,0000,,Acho que não preciso mais te pagar isso.
+Dialogue: 0,0:19:54.31,0:19:56.29,Italics,N,0000,0000,0000,,Maria deu uma lição em Mammon,
+Dialogue: 0,0:19:57.01,0:19:59.34,Italics,N,0000,0000,0000,,E Lúcifer venceu a si mesma.
+Dialogue: 0,0:20:00.76,0:20:04.43,Main,Levi,0000,0000,0000,,Posso fazer qualquer coisa\Npara ficar junto da Onee-sama!
+Dialogue: 0,0:20:06.42,0:20:08.18,Main,Levi,0000,0000,0000,,Isso dói!
+Dialogue: 0,0:20:08.18,0:20:09.35,Main,Levi,0000,0000,0000,,Ai, ai, ai.
+Dialogue: 0,0:20:10.21,0:20:11.77,Main,Levi,0000,0000,0000,,Eu não aguento mais.
+Dialogue: 0,0:20:13.05,0:20:15.73,Italics,N,0000,0000,0000,,E a Leviathan simplesmente desmaiou.
+Dialogue: 0,0:20:16.65,0:20:19.49,Italics,N,0000,0000,0000,,As três conseguiram por pouco derrotar\Ndois primeiros pecados até agora.
+Dialogue: 0,0:20:19.49,0:20:21.23,Italics,N,0000,0000,0000,,Quem será a próxima oponente delas?
+Dialogue: 0,0:20:26.83,0:20:29.31,sign_29415_262_G_U_L_A,N,0000,0000,0000,,{\fad(1,518)}G\NU\NL\NA
+Dialogue: 0,0:20:29.04,0:20:31.79,Main,Beelze,0000,0000,0000,,Mastiga, mastiga, mastiga,\Nmastiga, mastiga, mastiga...
+Dialogue: 0,0:20:31.81,0:20:34.28,sign_29534_264_P_R_E_G_U_I____A,Beelze,0000,0000,0000,,{\fad(1,515)}P\NR\NE\NG\NU\NI\NÇ\NA
+Dialogue: 0,0:20:34.04,0:20:36.75,Main,Beelze,0000,0000,0000,,Eu não me importo com anjos.
+Dialogue: 0,0:20:36.75,0:20:39.24,sign_29653_266_I_R_A,Beelze,0000,0000,0000,,{\fad(1,521)}I\NR\NA
+Dialogue: 0,0:20:37.83,0:20:39.47,Main,Satan,0000,0000,0000,,Ai...
+Dialogue: 0,0:20:40.51,0:20:43.16,sign_29743_268_V_A_I_D_A_D_E,Satan,0000,0000,0000,,{\fad(488,1223)}V\NA\NI\ND\NA\ND\NE
+Dialogue: 0,0:20:42.08,0:20:43.93,Main,Belial,0000,0000,0000,,A Mammon caiu.
+Dialogue: 0,0:20:44.57,0:20:46.85,Main,Belial,0000,0000,0000,,Maldita Lúcifer.
+Dialogue: 0,0:20:47.39,0:20:49.55,Main,,0000,0000,0000,,{\i1}Thousand Apocalypse!{\i0}
+Dialogue: 0,0:20:52.18,0:20:54.82,Main,N,0000,0000,0000,,Terá Lúcifer êxito em sua vingança
+Dialogue: 0,0:20:54.82,0:20:58.77,Italics,N,0000,0000,0000,,com novos poderosos inimigos pela frente?
+Dialogue: 0,0:21:05.71,0:21:08.97,Main,Lucifer,0000,0000,0000,,Vou te derrotar e, a partir de agora,
+Dialogue: 0,0:21:09.53,0:21:13.07,Main,Lucifer,0000,0000,0000,,Lúcifer irá liderar...\Nos Sete Pecados Capitais!
+Dialogue: 0,0:21:14.29,0:21:18.96,Italics,N,0000,0000,0000,,Será que os sentimentos da Leviathan\Nchegarão até Lúcifer, que a ignora?
+Dialogue: 0,0:21:23.11,0:21:25.63,Main,Levi,0000,0000,0000,,Onee-sama!
+Dialogue: 0,0:21:26.01,0:21:28.26,Main,Levi,0000,0000,0000,,Vou passar bronzeador em você!
+Dialogue: 0,0:21:28.26,0:21:29.30,Main,Lucifer,0000,0000,0000,,Nem pensar.
+Dialogue: 0,0:21:29.30,0:21:30.60,Main,Lucifer,0000,0000,0000,,Vai só me lambuzar, não?
+Dialogue: 0,0:21:31.48,0:21:35.69,Italics,N,0000,0000,0000,,E a garota que por algum motivo atrai a\Natenção de todas as Rainhas Demônio, Maria.
+Dialogue: 0,0:21:36.83,0:21:39.91,Italics,Mammon,0000,0000,0000,,Qual é a sua relação com a Lúcifer-san?
+Dialogue: 0,0:21:40.79,0:21:43.53,Main,Mammon,0000,0000,0000,,O que uma humana faz\Ncom uma Rainha Demônio?
+Dialogue: 0,0:21:44.51,0:21:48.50,Italics,N,0000,0000,0000,,E o que irá acontecer com o\Ncoração que lhe foi tirado?
+Dialogue: 0,0:21:49.06,0:21:51.66,Main,Lucifer,0000,0000,0000,,Você não precisa saber disso.
+Dialogue: 0,0:21:53.61,0:21:57.54,Main,N,0000,0000,0000,,Agora... as cartas estão na mesa...
+Dialogue: 0,0:21:58.05,0:21:59.83,Main,Lucifer,0000,0000,0000,,Meu nome é Lúcifer,
+Dialogue: 0,0:22:00.38,0:22:01.93,Main,Lucifer,0000,0000,0000,,aquela que se rebelou contra Deus,
+Dialogue: 0,0:22:01.93,0:22:04.97,Main,Lucifer,0000,0000,0000,,o demônio marcado pelo pecado da Soberba!
+Dialogue: 0,0:22:04.97,0:22:09.97,sign_31768_290_Epis__dio_5,Lucifer,0000,0000,0000,,Episódio 5
+Dialogue: 0,0:22:04.97,0:22:09.97,sign_31768_291_A_Diva_Abatida,Lucifer,0000,0000,0000,,A Diva Abatida

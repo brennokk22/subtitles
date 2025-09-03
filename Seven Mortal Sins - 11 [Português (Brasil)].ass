@@ -1,0 +1,319 @@
+﻿[Script Info]
+Title: Português (Brasil)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 624
+PlayResY: 366
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H0049090B,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: sign_31789_361_7_Mortal_Sins,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0030,0030,0235,1
+Style: sign_31533_298_Ask__and_It_Shal,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0205,1
+Style: sign_33855_299_Illustration__,Times New Roman,12,&H00FFF9FD,&H000000FF,&H00657A8A,&H00909393,1,0,0,0,100,100,0,0,1,3,0,9,0055,0055,0050,1
+Style: sign_2340_11_Sete_Pecados_Cap,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0162,0162,0235,1
+Style: sign_31533_297_Pe__am__e_Lhes_S,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0137,0137,0205,1
+Style: sign_33855_298_Ilustra____o_,Times New Roman,12,&H00FFF9FD,&H000000FF,&H00657A8A,&H00909393,1,0,0,0,100,100,0,0,1,3,0,9,0521,0055,0050,1
+Style: sign_33855_298_Ilustra____o__Hi,Times New Roman,12,&H00FFF9FD,&H000000FF,&H00657A8A,&H00909393,1,0,0,0,100,100,0,0,1,3,0,9,0480,0055,0050,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.07,0:00:16.70,Main,Belial,0000,0000,0000,,Como está se sentindo, Lúcifer?
+Dialogue: 0,0:00:19.45,0:00:24.24,Main,Lucifer,0000,0000,0000,,Horrível. A última coisa que queria \Nera acordar e dar de cara com você.
+Dialogue: 0,0:00:24.47,0:00:26.72,Main,Belial,0000,0000,0000,,Você não mudou nada mesmo.
+Dialogue: 0,0:00:28.56,0:00:29.91,Main,Belial,0000,0000,0000,,Esse olhar.
+Dialogue: 0,0:00:30.24,0:00:32.76,Main,Belial,0000,0000,0000,,Você sempre foi assim.
+Dialogue: 0,0:00:34.44,0:00:38.05,Main,Belial,0000,0000,0000,,Como não há ninguém nos Céus \Nque não conheça o seu nome,
+Dialogue: 0,0:00:38.05,0:00:41.86,Main,Belial,0000,0000,0000,,eu te darei a melhor hospitalidade \Npossível aqui no Inferno.
+Dialogue: 0,0:00:42.98,0:00:44.56,Main,Lucifer,0000,0000,0000,,Me parece divertido.
+Dialogue: 0,0:00:56.41,0:00:59.01,Main,Lucifer,0000,0000,0000,,Melhor hospitalidade possível?
+Dialogue: 0,0:00:59.01,0:01:01.32,Main,Lucifer,0000,0000,0000,,Isso não me satisfaz.
+Dialogue: 0,0:01:37.57,0:01:40.53,sign_2340_11_Sete_Pecados_Cap,,0000,0000,0000,,{\fad(361,1)}Sete Pecados Capitais
+Dialogue: 0,0:02:46.19,0:02:52.03,Main,Lucifer,0000,0000,0000,,A antiga líder das Sete Virtudes \NCardinais chegou a esse ponto, hein?
+Dialogue: 0,0:02:52.86,0:02:54.14,Main,Lucifer,0000,0000,0000,,Líder?
+Dialogue: 0,0:02:54.14,0:02:57.58,Main,Lucifer,0000,0000,0000,,É, acho que eu era mesmo...
+Dialogue: 0,0:03:03.00,0:03:08.45,Main,Belial,0000,0000,0000,,Ser queimada viva é o fim perfeito para \Num anjo caído que se rebelou contra Deus.
+Dialogue: 0,0:03:09.75,0:03:13.97,Main,Belial,0000,0000,0000,,Se quer dizer suas últimas palavras, \Nseria um prazer escutá-las.
+Dialogue: 0,0:03:14.78,0:03:15.93,Main,Lucifer,0000,0000,0000,,Cadê a Maria?
+Dialogue: 0,0:03:17.31,0:03:20.32,Main,Belial,0000,0000,0000,,E qual a importância de uma única humana?
+Dialogue: 0,0:03:20.80,0:03:24.36,Main,Belial,0000,0000,0000,,Ou você está preocupada \Ncom alguma outra coisa?
+Dialogue: 0,0:03:24.36,0:03:26.38,Main,Lucifer,0000,0000,0000,,Vá direto ao ponto.
+Dialogue: 0,0:03:28.90,0:03:30.68,Main,Belial,0000,0000,0000,,Deixe eu me divertir um pouco antes.
+Dialogue: 0,0:03:30.91,0:03:35.23,Main,Belial,0000,0000,0000,,Seu sangue angelical estava \Nescondido dentro dela.
+Dialogue: 0,0:03:36.41,0:03:39.14,Main,Belial,0000,0000,0000,,O que você estava pensando\N em fazer com isso?
+Dialogue: 0,0:03:39.14,0:03:43.10,Main,Belial,0000,0000,0000,,Não me diga que você escondeu ele \Nquerendo voltar para o Céu?
+Dialogue: 0,0:03:43.49,0:03:45.02,Main,Belial,0000,0000,0000,,De todo modo...
+Dialogue: 0,0:03:54.20,0:03:55.41,Main,Lucifer,0000,0000,0000,,Maria!
+Dialogue: 0,0:03:55.72,0:03:57.75,Main,Belial,0000,0000,0000,,Ela está apenas dormindo.
+Dialogue: 0,0:03:57.75,0:04:04.84,Main,Belial,0000,0000,0000,,Apesar de que, se eu não acordá-la, \Nela continuará dormindo pela eternidade.
+Dialogue: 0,0:04:05.91,0:04:08.09,Main,Lucifer,0000,0000,0000,,Belial, sua...
+Dialogue: 0,0:04:08.54,0:04:13.80,Main,Belial,0000,0000,0000,,Mas não se preocupe. Vou dar \Num bom uso para seu sangue angelical.
+Dialogue: 0,0:04:14.03,0:04:17.12,Main,Belial,0000,0000,0000,,Para poder voltar para o Céu.
+Dialogue: 0,0:04:17.60,0:04:19.77,Main,Lucifer,0000,0000,0000,,Certo. E daí?
+Dialogue: 0,0:04:20.26,0:04:23.98,Main,Lucifer,0000,0000,0000,,Você quer que todos riam de \Numa Rainha Demônio do Inferno?
+Dialogue: 0,0:04:24.21,0:04:26.94,Main,Belial,0000,0000,0000,,Você não se lembra de mim?
+Dialogue: 0,0:04:27.33,0:04:29.00,Main,Belial,0000,0000,0000,,O anjo, Satanael.
+Dialogue: 0,0:04:29.00,0:04:31.47,Main,Lucifer,0000,0000,0000,,Satanael? Quem é essa?
+Dialogue: 0,0:04:31.78,0:04:34.43,Main,Belial,0000,0000,0000,,Sim... É claro que não.
+Dialogue: 0,0:04:34.43,0:04:36.06,Main,Belial,0000,0000,0000,,Você sempre foi assim.
+Dialogue: 0,0:04:36.94,0:04:41.06,Main,Belial,0000,0000,0000,,Uma pilha de orgulho que \Nsó pensa em si mesma.
+Dialogue: 0,0:04:41.06,0:04:42.42,Main,Belial,0000,0000,0000,,É o mesmo que da outra vez...
+Dialogue: 0,0:04:43.45,0:04:45.84,Flashback,Satanael,0000,0000,0000,,O-O que você disse?
+Dialogue: 0,0:04:46.10,0:04:47.63,Flashback,Lucifer,0000,0000,0000,,Você está indo lá para baixo.
+Dialogue: 0,0:04:47.63,0:04:48.79,Flashback,Satanael,0000,0000,0000,,Por quê?
+Dialogue: 0,0:04:48.79,0:04:50.74,Flashback,Satanael,0000,0000,0000,,Por que eu?
+Dialogue: 0,0:04:51.15,0:04:56.70,Flashback,Lucifer,0000,0000,0000,,Você espalhou rumores sobre milagres falsos \Npara os humanos, não foi?
+Dialogue: 0,0:04:56.70,0:04:58.17,Flashback,Satanael,0000,0000,0000,,Do que está falando?
+Dialogue: 0,0:04:58.17,0:05:01.86,Flashback,Satanael,0000,0000,0000,,Mais pessoas começaram a acreditar \Nem Deus por conta do que fiz.
+Dialogue: 0,0:05:02.77,0:05:04.66,Flashback,Lucifer,0000,0000,0000,,Você nem mesmo sabe o que fez.
+Dialogue: 0,0:05:04.66,0:05:06.77,Flashback,Satanael,0000,0000,0000,,Apenas cumpri o meu dever como um anjo...
+Dialogue: 0,0:05:06.77,0:05:08.50,Flashback,Lucifer,0000,0000,0000,,Já chega.
+Dialogue: 0,0:05:09.25,0:05:10.92,Flashback,Satanael,0000,0000,0000,,Por favor, espere!
+Dialogue: 0,0:05:11.37,0:05:14.16,Flashback,Satanael,0000,0000,0000,,Michael, você entende, não é?
+Dialogue: 0,0:05:14.16,0:05:16.13,Flashback,Satanael,0000,0000,0000,,Eu fiz isso por Deus!
+Dialogue: 0,0:05:16.62,0:05:19.22,Flashback,Satanael,0000,0000,0000,,Isso está errado!
+Dialogue: 0,0:05:19.57,0:05:21.63,Flashback,Lucifer,0000,0000,0000,,Não, você estava errada.
+Dialogue: 0,0:05:22.05,0:05:23.80,Flashback,Lucifer,0000,0000,0000,,Para o Inferno!
+Dialogue: 0,0:05:28.84,0:05:31.50,Flashback,Lucifer,0000,0000,0000,,Eu sempre estou correta.
+Dialogue: 0,0:05:31.50,0:05:33.10,Flashback,Satanael,0000,0000,0000,,Lúcifer!
+Dialogue: 0,0:05:33.10,0:05:35.43,Flashback,Satanael,0000,0000,0000,,Um dia... Um dia...
+Dialogue: 0,0:05:36.22,0:05:39.62,Flashback,Satanael,0000,0000,0000,,Eu vou conseguir me vingar de você!
+Dialogue: 0,0:05:41.95,0:05:43.58,Main,Belial,0000,0000,0000,,Aquela humilhação...
+Dialogue: 0,0:05:43.95,0:05:46.70,Main,Belial,0000,0000,0000,,Não me esqueci dela em momento algum.
+Dialogue: 0,0:05:46.96,0:05:48.28,Main,Lucifer,0000,0000,0000,,É mesmo?
+Dialogue: 0,0:05:48.28,0:05:51.65,Main,Lucifer,0000,0000,0000,,Eu costumo me esquecer \Nde coisas que não me importo.
+Dialogue: 0,0:05:53.51,0:05:57.02,Main,Belial,0000,0000,0000,,Acho que te queimar viva \Nnão vai ser o suficiente.
+Dialogue: 0,0:05:57.02,0:06:02.62,Main,Belial,0000,0000,0000,,Então te deixarei assim, passando vergonha,\N por toda a eternidade aqui no Inferno.
+Dialogue: 0,0:06:12.23,0:06:15.20,Main,Belial,0000,0000,0000,,Chore e implore por perdão!
+Dialogue: 0,0:06:15.20,0:06:17.55,Main,Belial,0000,0000,0000,,Não que isso vá mudar alguma coisa!
+Dialogue: 0,0:06:17.55,0:06:19.60,Main,Lucifer,0000,0000,0000,,Você acha que vou chorar?
+Dialogue: 0,0:06:20.10,0:06:23.10,Main,Lucifer,0000,0000,0000,,Ah é, acho que estou me lembrando agora.
+Dialogue: 0,0:06:23.44,0:06:27.27,Main,Lucifer,0000,0000,0000,,Tinha uma garota patética que \Nficava puxando o saco de Deus.
+Dialogue: 0,0:06:27.67,0:06:32.60,Main,Lucifer,0000,0000,0000,,Que falava aos humanos sobre \Nvários milagres que não existiram...
+Dialogue: 0,0:06:33.03,0:06:36.49,Main,Lucifer,0000,0000,0000,,Essa perdedora que \Ntentou conquistar fiéis.
+Dialogue: 0,0:06:40.00,0:06:44.23,Main,Belial,0000,0000,0000,,É o dever de um anjo conseguir \Nnovos seguidores de Deus.
+Dialogue: 0,0:06:44.23,0:06:47.51,Main,Belial,0000,0000,0000,,Meu sucesso nisso foi até maior \Nque o das Sete Virtudes Cardinais.
+Dialogue: 0,0:06:47.51,0:06:52.19,Main,Belial,0000,0000,0000,,Eu deveria ter sido a líder.
+Dialogue: 0,0:06:52.78,0:06:54.49,Main,Belial,0000,0000,0000,,É por isso que você...
+Dialogue: 0,0:06:54.87,0:06:57.26,Main,Belial,0000,0000,0000,,Vocês estavam com inveja de mim, não é?
+Dialogue: 0,0:06:57.26,0:07:02.55,Main,Belial,0000,0000,0000,,Eu era a mais fiel à Deus \Ne a que mais atraiu seguidores...
+Dialogue: 0,0:07:02.55,0:07:03.82,Main,Lucifer,0000,0000,0000,,Você corrompeu eles.
+Dialogue: 0,0:07:05.79,0:07:07.40,Main,Belial,0000,0000,0000,,Do que está falando?
+Dialogue: 0,0:07:09.61,0:07:12.70,Main,Lucifer,0000,0000,0000,,Os humanos que você "atraiu" \Npassaram a contar com milagres,
+Dialogue: 0,0:07:12.70,0:07:17.08,Main,Lucifer,0000,0000,0000,,e dependiam de Deus \Npara fazer tudo por eles.
+Dialogue: 0,0:07:17.45,0:07:22.17,Main,Lucifer,0000,0000,0000,,Quando perceberam que milagres não viriam, \Neles se renderam aos Pecados Capitais.
+Dialogue: 0,0:07:22.55,0:07:24.05,Main,Lucifer,0000,0000,0000,,Você não entendeu?
+Dialogue: 0,0:07:24.05,0:07:26.31,Main,Lucifer,0000,0000,0000,,A "missão" na qual você se colocou,
+Dialogue: 0,0:07:26.31,0:07:31.42,Main,Lucifer,0000,0000,0000,,causou danos à humanidade \Ne prejudicou Deus no final.
+Dialogue: 0,0:07:34.00,0:07:37.43,Main,Lucifer,0000,0000,0000,,Você não era bem um anjo. \NVocê estava agindo mais como um demônio.
+Dialogue: 0,0:07:37.75,0:07:41.98,Main,Lucifer,0000,0000,0000,,O Inferno era o lugar perfeito para você.
+Dialogue: 0,0:07:41.98,0:07:42.97,Main,Lucifer,0000,0000,0000,,Entendeu agora?
+Dialogue: 0,0:07:44.77,0:07:46.30,Main,Belial,0000,0000,0000,,Calada!
+Dialogue: 0,0:07:49.13,0:07:53.69,Main,Belial,0000,0000,0000,,Sabe como eu me senti em \Ncada dia que passei no Inferno?
+Dialogue: 0,0:07:53.69,0:07:55.61,Main,Belial,0000,0000,0000,,Tive que abandonar o meu \Norgulho como um anjo,
+Dialogue: 0,0:07:55.61,0:07:58.49,Main,Belial,0000,0000,0000,,e me curvar frente às malditas \NRainhas Demônio.
+Dialogue: 0,0:07:58.73,0:08:01.13,Main,Belial,0000,0000,0000,,E tudo isso está para ser recompensado.
+Dialogue: 0,0:08:01.13,0:08:04.46,Main,Belial,0000,0000,0000,,Um milagre impossível \Nestá prestes a acontecer!
+Dialogue: 0,0:08:05.47,0:08:07.11,Main,Lucifer,0000,0000,0000,,Um milagre, é?
+Dialogue: 0,0:08:07.11,0:08:08.91,Main,Lucifer,0000,0000,0000,,Você fez algum tipo de trato?
+Dialogue: 0,0:08:09.25,0:08:11.69,Main,Belial,0000,0000,0000,,Nada do que te interessa.
+Dialogue: 0,0:08:13.10,0:08:15.57,Main,Lucifer,0000,0000,0000,,Ah, agora eu entendi.
+Dialogue: 0,0:08:15.57,0:08:17.83,Main,Lucifer,0000,0000,0000,,Você entregou esse lugar aos Céus.
+Dialogue: 0,0:08:18.68,0:08:22.56,Main,Belial,0000,0000,0000,,Não vai demorar muito até chegar a hora.
+Dialogue: 0,0:08:22.56,0:08:24.87,Main,Belial,0000,0000,0000,,O Céu e a Terra não importarão mais.
+Dialogue: 0,0:08:24.87,0:08:27.85,Main,Belial,0000,0000,0000,,Uma nova era sob Deus irá começar.
+Dialogue: 0,0:08:28.33,0:08:33.19,Main,Belial,0000,0000,0000,,E, nesse novo mundo, \Nrenascerei como o anjo Satanael!
+Dialogue: 0,0:08:33.19,0:08:37.27,Main,Belial,0000,0000,0000,,Eu não preciso mais ser \Na líder dos Pecados Capitais.
+Dialogue: 0,0:08:38.48,0:08:40.84,Main,Lucifer,0000,0000,0000,,Não precisa ser a líder?
+Dialogue: 0,0:08:41.54,0:08:43.24,Main,Lucifer,0000,0000,0000,,Você finalmente assumiu.
+Dialogue: 0,0:08:44.10,0:08:47.37,Main,Lucifer,0000,0000,0000,,Você não precisa ser, não é?
+Dialogue: 0,0:08:49.61,0:08:51.17,Main,Belial,0000,0000,0000,,Do que está rindo?
+Dialogue: 0,0:08:51.17,0:08:54.12,Main,Lucifer,0000,0000,0000,,Parece que conquistei minha vitória.
+Dialogue: 0,0:08:54.12,0:08:55.96,Main,Lucifer,0000,0000,0000,,Você ainda não percebeu?
+Dialogue: 0,0:08:56.27,0:09:01.42,Main,Lucifer,0000,0000,0000,,Você não tinha mais um lugar no Céu, \Ne agora perdeu o seu lugar no Inferno.
+Dialogue: 0,0:09:05.39,0:09:09.11,Main,Lucifer,0000,0000,0000,,Aquelas garotas foram obrigadas \Na aceitar a tortura
+Dialogue: 0,0:09:09.11,0:09:13.28,Main,Lucifer,0000,0000,0000,,justamente porque você era a líder \Ndos Sete Pecados Capitais.
+Dialogue: 0,0:09:40.68,0:09:44.18,Main,Lucifer,0000,0000,0000,,Cada uma dos Pecados tem \Numa grande quantidade de poder.
+Dialogue: 0,0:09:44.60,0:09:47.14,Main,Lucifer,0000,0000,0000,,Se pensar um pouco, elas \Nnão vão perder para você
+Dialogue: 0,0:09:47.14,0:09:49.77,Main,Lucifer,0000,0000,0000,,só porque você ficou \Num pouco mais forte.
+Dialogue: 0,0:09:51.00,0:09:56.65,Main,Lucifer,0000,0000,0000,,Elas perderam por conta da força \Nque a palavra "líder" contém.
+Dialogue: 0,0:09:59.03,0:10:03.23,Main,Lucifer,0000,0000,0000,,E você acabou de abandonar esse título.
+Dialogue: 0,0:10:03.81,0:10:05.48,Main,Lucifer,0000,0000,0000,,Você consegue escutar, não é?
+Dialogue: 0,0:10:06.65,0:10:10.46,Main,Lucifer,0000,0000,0000,,Os mandamentos que prendiam \Nos Pecados se desfazendo.
+Dialogue: 0,0:10:10.95,0:10:12.35,Main,Lucifer,0000,0000,0000,,Está escutando?
+Dialogue: 0,0:10:12.35,0:10:15.66,Main,Lucifer,0000,0000,0000,,Os passos delas se aproximam.
+Dialogue: 0,0:10:24.06,0:10:25.39,Main,Lucifer,0000,0000,0000,,Vocês demoraram.
+Dialogue: 0,0:10:29.67,0:10:31.51,Main,Belial,0000,0000,0000,,V-Vocês...
+Dialogue: 0,0:10:31.76,0:10:33.16,Main,Satan,0000,0000,0000,,Sua traidora!
+Dialogue: 0,0:10:33.16,0:10:35.50,Main,Belphe,0000,0000,0000,,Então você era um anjo caído!
+Dialogue: 0,0:10:35.50,0:10:37.98,Main,Asmo,0000,0000,0000,,Nós fomos totalmente enganadas.
+Dialogue: 0,0:10:37.98,0:10:39.54,Main,Bub,0000,0000,0000,,Sua mentirosa.
+Dialogue: 0,0:10:39.54,0:10:43.70,Main,Mammon,0000,0000,0000,,Você vai pagar muito caro \Npor ter traído o Inferno.
+Dialogue: 0,0:10:44.13,0:10:45.67,Main,Satan,0000,0000,0000,,Esse é o fim!
+Dialogue: 0,0:10:45.67,0:10:47.20,Main,Satan,0000,0000,0000,,Desista!
+Dialogue: 0,0:10:48.06,0:10:49.63,Main,Belial,0000,0000,0000,,O fim?
+Dialogue: 0,0:10:50.57,0:10:53.62,Main,Belial,0000,0000,0000,,Vocês são muito engraçadas.
+Dialogue: 0,0:10:53.63,0:10:54.29,Main,,0000,0000,0000,,O quê?
+Dialogue: 0,0:10:54.29,0:10:57.91,Main,Belial,0000,0000,0000,,Mesmo que eu não seja a líder, \Nvocês não podem me derrotar.
+Dialogue: 0,0:10:58.89,0:11:03.01,Main,Belial,0000,0000,0000,,Eu consumi todo o poder mágico da Lúcifer!
+Dialogue: 0,0:11:07.58,0:11:08.70,Main,Belial,0000,0000,0000,,Isso é tão bom...
+Dialogue: 0,0:11:08.70,0:11:10.83,Main,Belial,0000,0000,0000,,É tão grande,
+Dialogue: 0,0:11:10.83,0:11:12.94,Main,Belial,0000,0000,0000,,e quente...
+Dialogue: 0,0:11:22.47,0:11:25.08,Main,Belial,0000,0000,0000,,Nossa, eu quase gozei agora.
+Dialogue: 0,0:11:25.55,0:11:30.28,Main,Belial,0000,0000,0000,,Era tão espesso! Parecia até que iria \Ntransbordar de mim, Lúcifer.
+Dialogue: 0,0:11:30.28,0:11:32.76,Main,Mammon,0000,0000,0000,,Está na hora de acertarmos nossas contas.
+Dialogue: 0,0:11:32.76,0:11:34.49,Main,Satan,0000,0000,0000,,Prepare-se, Belial!
+Dialogue: 0,0:11:34.93,0:11:38.71,Main,Belial,0000,0000,0000,,Venham. Vou cuidar de todas de uma vez só.
+Dialogue: 0,0:11:40.04,0:11:42.38,Main,Asmo,0000,0000,0000,,{\i1}Pheromone Wind!{\i0}
+Dialogue: 0,0:11:48.51,0:11:50.22,Main,Satan,0000,0000,0000,,Aceite o seu castigo!
+Dialogue: 0,0:11:50.22,0:11:53.30,Main,Belial,0000,0000,0000,,Condene-as, Dáinsleif!
+Dialogue: 0,0:11:57.59,0:11:59.36,Main,Mammon,0000,0000,0000,,E-Esse poder...!
+Dialogue: 0,0:12:10.86,0:12:13.23,Main,Belial,0000,0000,0000,,Que maravilhoso!
+Dialogue: 0,0:12:13.23,0:12:16.42,Main,Belial,0000,0000,0000,,Esse foi o poder que eu sempre quis!
+Dialogue: 0,0:12:17.93,0:12:20.34,Main,Belial,0000,0000,0000,,Não há como ser precavida demais.
+Dialogue: 0,0:12:20.34,0:12:21.85,Main,Lucifer,0000,0000,0000,,O sangue da Maria...
+Dialogue: 0,0:12:21.85,0:12:23.00,Main,Belial,0000,0000,0000,,Isso mesmo.
+Dialogue: 0,0:12:23.00,0:12:26.14,Main,Belial,0000,0000,0000,,Eu fiz a Dáinsleif consumir ele todo.
+Dialogue: 0,0:12:26.14,0:12:27.80,Main,Belial,0000,0000,0000,,Esse era mesmo o seu plano.
+Dialogue: 0,0:12:27.80,0:12:31.36,Main,Belial,0000,0000,0000,,O sangue de um anjo fere demônios,
+Dialogue: 0,0:12:31.36,0:12:34.05,Main,Belial,0000,0000,0000,,mas com humanos é outra história.
+Dialogue: 0,0:12:34.38,0:12:37.40,Main,Belial,0000,0000,0000,,Eu consegui recuperar meu poder.
+Dialogue: 0,0:12:37.90,0:12:44.43,Main,Belial,0000,0000,0000,,Eu pensei num jeito melhor \Ne mais cruel de acabar com você.
+Dialogue: 0,0:12:51.32,0:12:51.99,Main,Maria,0000,0000,0000,,Hein?
+Dialogue: 0,0:12:54.95,0:12:56.90,Main,Maria,0000,0000,0000,,L-Lúcifer?
+Dialogue: 0,0:12:56.90,0:12:57.97,Main,Lucifer,0000,0000,0000,,Bom dia.
+Dialogue: 0,0:12:58.67,0:13:02.48,Main,Belial,0000,0000,0000,,Está na hora de acabar com seu pesadelo.
+Dialogue: 0,0:13:02.48,0:13:02.91,Main,Maria,0000,0000,0000,,Hein?
+Dialogue: 0,0:13:04.54,0:13:08.42,Main,Belial,0000,0000,0000,,Você vai usar essa estaca de prata \Npara perfurar o coração da Lúcifer.
+Dialogue: 0,0:13:08.89,0:13:11.40,Main,Maria,0000,0000,0000,,E-Eu não posso fazer isso!
+Dialogue: 0,0:13:11.40,0:13:13.18,Main,Belial,0000,0000,0000,,Sim, você pode.
+Dialogue: 0,0:13:15.17,0:13:18.65,Main,Belial,0000,0000,0000,,Tome de volta o seu coração \Ncom suas próprias mãos.
+Dialogue: 0,0:13:18.65,0:13:21.82,Main,Belial,0000,0000,0000,,É a sua última chance de voltar para a Terra.
+Dialogue: 0,0:13:22.84,0:13:25.32,Main,Belial,0000,0000,0000,,Essa é a minha forma de compaixão.
+Dialogue: 0,0:13:33.00,0:13:35.17,Main,Levi,0000,0000,0000,,Ei! Você ainda não acabou com isso?
+Dialogue: 0,0:13:36.76,0:13:39.18,Main,Astaroth,0000,0000,0000,,Não dá para quebrar o gelo do Cócito.
+Dialogue: 0,0:13:39.18,0:13:40.72,Main,Astaroth,0000,0000,0000,,Ter pressa não adiantará nada.
+Dialogue: 0,0:13:40.72,0:13:43.66,Main,Levi,0000,0000,0000,,Mas eu estou com um \Npéssimo pressentimento!
+Dialogue: 0,0:13:43.66,0:13:46.89,Main,Levi,0000,0000,0000,,Algo está acontecendo com a Onee-sama!
+Dialogue: 0,0:13:46.89,0:13:49.29,Main,Astaroth,0000,0000,0000,,Eu tenho um mau pressentimento também.
+Dialogue: 0,0:13:49.29,0:13:50.06,Main,Levi,0000,0000,0000,,Não é?
+Dialogue: 0,0:13:50.06,0:13:51.29,Main,Levi,0000,0000,0000,,Temos que andar logo!
+Dialogue: 0,0:13:51.71,0:13:53.63,Main,Astaroth,0000,0000,0000,,Certo, me ajude então.
+Dialogue: 0,0:13:54.04,0:13:55.49,Main,Astaroth,0000,0000,0000,,Minha guitarra.
+Dialogue: 0,0:13:56.98,0:14:00.66,Main,Astaroth,0000,0000,0000,,Eu vou usar minha música para \Ncriar vibrações e quebrar o gelo...
+Dialogue: 0,0:14:00.66,0:14:01.40,Main,Astaroth,0000,0000,0000,,Talvez.
+Dialogue: 0,0:14:02.47,0:14:04.71,Main,Levi,0000,0000,0000,,E quem é que vai tocar?
+Dialogue: 0,0:14:04.71,0:14:05.90,Main,Astaroth,0000,0000,0000,,O pequeno ali.
+Dialogue: 0,0:14:07.36,0:14:08.67,Main,Levi,0000,0000,0000,,O Behemoth?
+Dialogue: 0,0:14:09.23,0:14:12.44,Main,Belial,0000,0000,0000,,Vamos, esfaqueie a Lúcifer.
+Dialogue: 0,0:14:13.76,0:14:16.91,Main,Lucifer,0000,0000,0000,,Solte a Maria!
+Dialogue: 0,0:14:18.60,0:14:21.47,Main,Belial,0000,0000,0000,,Você está sem magia alguma \Ne também está ferida.
+Dialogue: 0,0:14:21.47,0:14:22.88,Main,Belial,0000,0000,0000,,O que você poderia fazer?
+Dialogue: 0,0:14:25.39,0:14:26.60,Main,Lucifer,0000,0000,0000,,Maria!
+Dialogue: 0,0:14:27.33,0:14:31.18,Main,Belial,0000,0000,0000,,Para vocês duas, só resta aceitar a situação.
+Dialogue: 0,0:14:31.56,0:14:33.55,Main,Belial,0000,0000,0000,,Agora, Maria.
+Dialogue: 0,0:14:35.45,0:14:36.87,Main,Maria,0000,0000,0000,,Não...
+Dialogue: 0,0:14:36.87,0:14:38.46,Main,Maria,0000,0000,0000,,Eu não quero...
+Dialogue: 0,0:14:38.89,0:14:40.63,Main,Maria,0000,0000,0000,,Não!
+Dialogue: 0,0:14:40.63,0:14:42.25,Main,Belial,0000,0000,0000,,Você quer sim, Maria.
+Dialogue: 0,0:14:43.75,0:14:45.63,Main,Lucifer,0000,0000,0000,,Vamos, Maria!
+Dialogue: 0,0:14:46.78,0:14:49.25,Main,Lucifer,0000,0000,0000,,Me acerte com essa estaca de prata!
+Dialogue: 0,0:14:50.06,0:14:51.93,Main,Maria,0000,0000,0000,,Como pode falar isso?
+Dialogue: 0,0:14:51.93,0:14:54.57,Main,Maria,0000,0000,0000,,Eu não posso fazer isso.
+Dialogue: 0,0:14:54.57,0:14:55.64,Main,Lucifer,0000,0000,0000,,Ande logo!
+Dialogue: 0,0:14:58.97,0:15:03.04,Main,Belial,0000,0000,0000,,Acho que ainda sobrou \Num lado anjo em você.
+Dialogue: 0,0:15:03.04,0:15:06.74,Main,Belial,0000,0000,0000,,Você vai entregar o próprio corpo \Npara salvar uma humana.
+Dialogue: 0,0:15:07.83,0:15:09.04,Main,Maria,0000,0000,0000,,Mas...
+Dialogue: 0,0:15:09.35,0:15:11.73,Main,Maria,0000,0000,0000,,Se você morrer, eu...
+Dialogue: 0,0:15:12.32,0:15:14.59,Main,Lucifer,0000,0000,0000,,Você vai me desobedecer?
+Dialogue: 0,0:15:14.59,0:15:15.89,Main,Maria,0000,0000,0000,,Eu não quero fazer isso.
+Dialogue: 0,0:15:16.35,0:15:17.96,Main,Maria,0000,0000,0000,,Não diga isso.
+Dialogue: 0,0:15:17.96,0:15:19.42,Main,Maria,0000,0000,0000,,Por favor!
+Dialogue: 0,0:15:19.97,0:15:25.11,Main,Lucifer,0000,0000,0000,,Eu sinto muito pelo o que \Nfiz com você, Maria.
+Dialogue: 0,0:15:26.96,0:15:30.32,Main,Lucifer,0000,0000,0000,,Fui eu quem te envolveu em tudo isso.
+Dialogue: 0,0:15:31.10,0:15:35.20,Main,Lucifer,0000,0000,0000,,Você pode dar um fim em tudo isso \Ne voltar a ser livre.
+Dialogue: 0,0:15:37.42,0:15:39.35,Main,Maria,0000,0000,0000,,Eu não posso fazer isso, Lúcifer.
+Dialogue: 0,0:15:39.97,0:15:42.28,Main,Lucifer,0000,0000,0000,,Ande logo com isso!
+Dialogue: 0,0:15:42.63,0:15:46.71,Main,Lucifer,0000,0000,0000,,Estou dizendo para me matar, \Nentão ande logo!
+Dialogue: 0,0:15:53.72,0:15:55.09,Main,Lucifer,0000,0000,0000,,Muito bem.
+Dialogue: 0,0:16:05.62,0:16:08.93,Main,Maria,0000,0000,0000,,Eu matei a Lúcifer.
+Dialogue: 0,0:16:10.85,0:16:12.90,Main,Maria,0000,0000,0000,,Não...
+Dialogue: 0,0:16:14.30,0:16:15.40,Main,Bub,0000,0000,0000,,Lúcifer!
+Dialogue: 0,0:16:15.68,0:16:17.03,Main,Asmo,0000,0000,0000,,Lúcifer-chan!
+Dialogue: 0,0:16:17.03,0:16:18.36,Main,Mammon,0000,0000,0000,,Não pode ser.
+Dialogue: 0,0:16:22.15,0:16:25.73,Main,Belial,0000,0000,0000,,Que final! Rápido e completamente patético!
+Dialogue: 0,0:16:43.86,0:16:46.11,Main,Belial,0000,0000,0000,,O que está acontecendo?!
+Dialogue: 0,0:16:54.16,0:16:56.85,Main,Belial,0000,0000,0000,,L-Lúcifer?
+Dialogue: 0,0:16:56.85,0:16:58.03,Main,Belial,0000,0000,0000,,Não pode ser.
+Dialogue: 0,0:17:04.82,0:17:06.71,Main,Lucifer,0000,0000,0000,,Que pena ser você.
+Dialogue: 0,0:17:07.33,0:17:10.63,Main,Belial,0000,0000,0000,,Você pretendia trocar os \Ncorações desde o começo?
+Dialogue: 0,0:17:10.99,0:17:12.66,Main,Belial,0000,0000,0000,,Não pode ser!
+Dialogue: 0,0:17:13.35,0:17:15.81,Main,Lucifer,0000,0000,0000,,Talvez sim, talvez não.
+Dialogue: 0,0:17:15.81,0:17:17.55,Main,Lucifer,0000,0000,0000,,Mas foi um belo de um plano, não acha?
+Dialogue: 0,0:17:17.55,0:17:23.19,Main,Lucifer,0000,0000,0000,,Com alguém tão desonesta, baixa e vil \Ncomo você, nós precisamos nos esforçar.
+Dialogue: 0,0:17:24.30,0:17:27.78,Main,Lucifer,0000,0000,0000,,Maria, você realmente \Nme deixou preocupada.
+Dialogue: 0,0:17:28.50,0:17:30.55,Main,Maria,0000,0000,0000,,E-Eu...
+Dialogue: 0,0:17:32.86,0:17:34.66,Main,Maria,0000,0000,0000,,Lúcifer, você...
+Dialogue: 0,0:17:35.28,0:17:40.49,Main,Lucifer,0000,0000,0000,,Eu te dei o meu coração, \Nentão cuide bem dele até morrer.
+Dialogue: 0,0:17:42.96,0:17:43.94,Main,Maria,0000,0000,0000,,Você é...
+Dialogue: 0,0:17:45.09,0:17:48.52,Main,Maria,0000,0000,0000,,Você é uma pessoa horrível.
+Dialogue: 0,0:17:49.30,0:17:51.49,Main,Maria,0000,0000,0000,,Achei que você tinha morrido mesmo.
+Dialogue: 0,0:17:52.97,0:17:54.46,Main,Maria,0000,0000,0000,,Mas eu estou tão feliz.
+Dialogue: 0,0:17:54.89,0:17:57.95,Main,Belial,0000,0000,0000,,Lúcifer, sua maldita!
+Dialogue: 0,0:18:08.46,0:18:12.01,Main,Lucifer,0000,0000,0000,,Você nunca me derrotará.
+Dialogue: 0,0:18:12.01,0:18:13.59,Main,Belial,0000,0000,0000,,Como se atreve...
+Dialogue: 0,0:18:13.59,0:18:15.69,Main,Belial,0000,0000,0000,,Mas está tudo bem.
+Dialogue: 0,0:18:17.80,0:18:20.46,Main,Belial,0000,0000,0000,,Tudo será decidido aqui e agora.
+Dialogue: 0,0:18:21.93,0:18:24.17,Main,Belial,0000,0000,0000,,Meu nome é Satanael.
+Dialogue: 0,0:18:24.17,0:18:27.94,Main,Belial,0000,0000,0000,,Criada por Deus, o primeiro dos anjos!
+Dialogue: 0,0:18:29.12,0:18:32.88,Main,Belial,0000,0000,0000,,Você me acusou de um crime infundado \Ne me lançou ao Inferno,
+Dialogue: 0,0:18:32.88,0:18:35.09,Main,Belial,0000,0000,0000,,e eu não irei te perdoar por isso!
+Dialogue: 0,0:18:37.40,0:18:39.05,Main,Lucifer,0000,0000,0000,,É isso que te preocupa?
+Dialogue: 0,0:18:39.05,0:18:41.65,Main,Lucifer,0000,0000,0000,,Até quando vai reclamar de um \Npassado tão distante?
+Dialogue: 0,0:18:42.01,0:18:44.31,Main,Lucifer,0000,0000,0000,,É por isso que você é uma perdedora!
+Dialogue: 0,0:18:44.31,0:18:45.63,Main,Belial,0000,0000,0000,,Cale-se!
+Dialogue: 0,0:18:54.67,0:18:57.14,Main,Lucifer,0000,0000,0000,,Vou te contar algo bem interessante.
+Dialogue: 0,0:18:57.55,0:19:00.99,Main,Lucifer,0000,0000,0000,,Foi Deus quem te mandou para o Inferno.
+Dialogue: 0,0:19:02.98,0:19:06.99,Main,Lucifer,0000,0000,0000,,Não teria como você saber, já que não era \Nparte das Sete Virtudes Cardinais.
+Dialogue: 0,0:19:07.34,0:19:10.63,Main,Lucifer,0000,0000,0000,,Apenas Deus pode nos \Nmandar para o Inferno.
+Dialogue: 0,0:19:10.63,0:19:15.07,Main,Lucifer,0000,0000,0000,,Você e eu somos apenas\N brinquedos de Deus.
+Dialogue: 0,0:19:16.62,0:19:18.00,Main,Belial,0000,0000,0000,,Isso não é verdade!
+Dialogue: 0,0:19:18.00,0:19:23.47,Main,Lucifer,0000,0000,0000,,E mesmo depois de tudo o que aconteceu, \Nvocê ainda puxa o saco de Deus.
+Dialogue: 0,0:19:23.47,0:19:25.77,Main,Lucifer,0000,0000,0000,,Cadê o seu orgulho?
+Dialogue: 0,0:19:26.64,0:19:30.98,Main,Lucifer,0000,0000,0000,,Você não preferiria dar um belo \Ncruzado de direita em Deus?
+Dialogue: 0,0:19:31.72,0:19:34.25,Main,Belial,0000,0000,0000,,Sua infiel!
+Dialogue: 0,0:19:34.25,0:19:36.65,Main,Lucifer,0000,0000,0000,,Para mim tudo bem.
+Dialogue: 0,0:19:36.65,0:19:40.82,Main,Lucifer,0000,0000,0000,,Se você quer se virar do avesso \Npor aquilo que Deus diz,
+Dialogue: 0,0:19:40.82,0:19:42.20,Main,Lucifer,0000,0000,0000,,eu prefiro ser destruída!
+Dialogue: 0,0:19:42.20,0:19:45.19,Main,Belial,0000,0000,0000,,Você será destruída então!
+Dialogue: 0,0:19:50.09,0:19:54.56,Main,Lucifer,0000,0000,0000,,Seus ataques não funcionam mais em mim.
+Dialogue: 0,0:20:00.45,0:20:05.52,Main,Lucifer,0000,0000,0000,,Uma bela porcaria, para variar. \NEssa sua Seiláoquesleif, digo.
+Dialogue: 0,0:20:06.18,0:20:07.44,Main,Belial,0000,0000,0000,,Ora, sua...
+Dialogue: 0,0:20:07.44,0:20:10.09,Main,Belial,0000,0000,0000,,Já é a segunda vez!
+Dialogue: 0,0:20:11.39,0:20:13.11,Main,Lucifer,0000,0000,0000,,Esse é o fim.
+Dialogue: 0,0:20:22.64,0:20:24.29,Main,Satan,0000,0000,0000,,Essa batalha acabou.
+Dialogue: 0,0:20:27.08,0:20:29.16,Main,Belphe,0000,0000,0000,,Ela perdeu de novo.
+Dialogue: 0,0:20:29.16,0:20:32.02,Main,Asmo,0000,0000,0000,,Mas é diferente da última vez.
+Dialogue: 0,0:20:32.57,0:20:36.52,Main,Mammon,0000,0000,0000,,Agora podemos aceitar a Lúcifer-san \Ncomo nossa nova líder.
+Dialogue: 0,0:20:42.57,0:20:45.70,Main,Levi,0000,0000,0000,,Onee-sama! Você conseguiu!
+Dialogue: 0,0:20:45.70,0:20:48.10,Main,Levi,0000,0000,0000,,É por isso que você é a minha Onee-sama!
+Dialogue: 0,0:20:49.64,0:20:51.04,Main,Astaroth,0000,0000,0000,,Belial-sama...
+Dialogue: 0,0:20:52.94,0:20:55.38,Main,Belial,0000,0000,0000,,Parece que eu perdi.
+Dialogue: 0,0:20:55.38,0:20:56.50,Main,Lucifer,0000,0000,0000,,Sim.
+Dialogue: 0,0:20:56.50,0:20:58.03,Main,Lucifer,0000,0000,0000,,Eu venci.
+Dialogue: 0,0:20:58.03,0:21:03.48,Main,Lucifer,0000,0000,0000,,Que tal fazermos a derrotada passar \Na eternidade sendo torturada?
+Dialogue: 0,0:21:04.94,0:21:08.76,Main,Lucifer,0000,0000,0000,,Eu acho que vou largar ela na Terra.
+Dialogue: 0,0:21:08.76,0:21:11.45,Main,Lucifer,0000,0000,0000,,Como eu sou uma pessoa muito generosa,
+Dialogue: 0,0:21:12.07,0:21:14.54,Main,Lucifer,0000,0000,0000,,eu vou fazer o que você mais odeia.
+Dialogue: 0,0:21:15.19,0:21:16.84,Main,Belial,0000,0000,0000,,Sua maldita!
+Dialogue: 0,0:21:19.18,0:21:20.79,Main,Maria,0000,0000,0000,,O-O que está acontecendo?
+Dialogue: 0,0:21:22.62,0:21:26.76,Main,Belial,0000,0000,0000,,Parece que a batalha ainda não acabou.
+Dialogue: 0,0:21:31.32,0:21:32.39,Main,Mammon,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:21:32.39,0:21:34.59,Main,Belial,0000,0000,0000,,Chegou a hora.
+Dialogue: 0,0:21:34.59,0:21:35.73,Main,Satan,0000,0000,0000,,O que foi isso?
+Dialogue: 0,0:21:48.93,0:21:49.98,Main,Satan,0000,0000,0000,,É...
+Dialogue: 0,0:21:50.39,0:21:51.53,Main,Satan,0000,0000,0000,,...um anjo!
+Dialogue: 0,0:21:53.28,0:21:54.59,Main,Lucifer,0000,0000,0000,,Michael!
+Dialogue: 0,0:21:55.16,0:22:00.25,sign_31533_297_Pe__am__e_Lhes_S,Lucifer,0000,0000,0000,,{\fad(1029,1)}Peçam, e Lhes Será Dado
+Dialogue: 0,0:23:32.01,0:23:35.00,sign_33855_298_Ilustra____o__Hi,,0000,0000,0000,,Ilustração: Hidari

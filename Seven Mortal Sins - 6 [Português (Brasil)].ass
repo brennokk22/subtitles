@@ -1,0 +1,374 @@
+﻿[Script Info]
+Title: Português (Brasil)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 624
+PlayResY: 366
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: sign_31629_361_The_Proud_Fallen,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0215,1
+Style: sign_31789_361_7_Mortal_Sins,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0030,0030,0235,1
+Style: songs,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H0060432F,&H0060432F,1,1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: songs - bottom,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H0060432F,&H0060432F,1,1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: sign_18147_165_All_effects_from,Times New Roman,22,&H00EFF4ED,&H000000FF,&H008055A6,&H00000000,1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0200,1
+Style: sign_33856_341_Episode_7,Times New Roman,22,&H00FFFBFB,&H000000FF,&H00BAAB32,&H00000000,1,0,0,0,100,100,0,-15,1,3,0,7,0381,0156,0051,1
+Style: sign_33856_342_Guiltless_Glutto,Times New Roman,30,&H00FCFFFF,&H000000FF,&H00BBAB2D,&H00000000,1,0,0,0,100,100,0,0,1,3,0,2,0188,0188,0050,1
+Style: Flashback-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H0049090B,&H00000000,1,1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: sign_30096_316_Missing,Arial,14,&H00989E45,&H000000FF,&H00BBDB8E,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,1,0170,0030,0260,1
+Style: sign_30096_317_Missing_2,Arial,12,&H00989E45,&H000000FF,&H00BBDB8E,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,7,0185,0340,0170,1
+Style: sign_30096_318_Mammon_,Arial,14,&H00989E45,&H000000FF,&H00BBDB8E,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,7,0365,0030,0200,1
+Style: sign_33976_344_Illustration__Hi,Times New Roman,12,&H00F6F1FF,&H000000FF,&H00322F29,&H00909393,1,0,0,0,100,100,0,0,1,3,0,3,0030,0050,0050,1
+Style: sign_1286_7_Sete_Pecados_Cap,Times New Roman,30,&H00091232,&H000000FF,&H00F8F3F5,&H002617E9,1,0,0,0,100,100,0,0,1,3,3,8,0162,0162,0235,1
+Style: sign_2786_8_Pregui__a_Online,Times New Roman,30,&H00FBFCFB,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0202,0202,0215,1
+Style: sign_18147_165_Efeitos_de_linge,Times New Roman,22,&H00EFF4ED,&H000000FF,&H008055A6,&H00000000,1,0,0,0,100,100,0,0,1,4,0,2,0155,0155,0200,1
+Style: sign_30096_315_,Arial,14,&H00989E45,&H000000FF,&H00BBDB8E,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,1,0170,0470,0260,1
+Style: sign_30096_316_,Arial,12,&H00989E45,&H000000FF,&H00BBDB8E,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,7,0185,0455,0170,1
+Style: sign_30096_317_Mammon,Arial,14,&H00989E45,&H000000FF,&H00BBDB8E,&H006AA4C3,1,0,0,0,100,100,0,0,1,4,0,7,0365,0206,0200,1
+Style: sign_33856_340_Epis__dio_7,Times New Roman,22,&H00FFFBFB,&H000000FF,&H00BAAB32,&H00000000,1,0,0,0,100,100,0,-15,1,3,0,7,0381,0147,0051,1
+Style: sign_33856_341_Gula_Inocente,Times New Roman,30,&H00FCFFFF,&H000000FF,&H00BBAB2D,&H00000000,1,0,0,0,100,100,0,0,1,3,0,2,0217,0217,0050,1
+Style: sign_33976_342_Ilustra____o__Hi,Times New Roman,12,&H00F6F1FF,&H000000FF,&H00322F29,&H00909393,1,0,0,0,100,100,0,0,1,3,0,3,0488,0050,0050,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.40,0:00:09.13,Main,R1,0000,0000,0000,,Conseguimos! Derrotamos\N a Rainha Demônio!
+Dialogue: 0,0:00:09.13,0:00:10.85,Main,R2,0000,0000,0000,,Conseguimos zerar o jogo!
+Dialogue: 0,0:00:11.17,0:00:13.06,Main,R3,0000,0000,0000,,Chegamos no nível máximo também!
+Dialogue: 0,0:00:14.59,0:00:18.83,Main,Belphe,0000,0000,0000,,Eles andam terminando os eventos\N bem mais rápido ultimamente.
+Dialogue: 0,0:00:18.83,0:00:21.54,Main,Belphe,0000,0000,0000,,Vou começar a perder seguidores assim.
+Dialogue: 0,0:00:22.13,0:00:25.40,Main,Belphe,0000,0000,0000,,Preciso preparar logo o próximo evento.
+Dialogue: 0,0:00:53.61,0:00:56.57,sign_1286_7_Sete_Pecados_Cap,,0000,0000,0000,,{\fad(361,1)}Sete Pecados Capitais
+Dialogue: 0,0:01:56.17,0:02:01.10,sign_2786_8_Pregui__a_Online,,0000,0000,0000,,{\fad(988,980)}Preguiça Online
+Dialogue: 0,0:02:04.62,0:02:08.43,Main,Lucifer,0000,0000,0000,,E então, como é Belphegor,\N a Rainha Demônio da Preguiça?
+Dialogue: 0,0:02:10.33,0:02:15.64,Main,Levi,0000,0000,0000,,Ela é forte quando quer \Ne assustadora quando está brava.
+Dialogue: 0,0:02:15.64,0:02:17.83,Main,Levi,0000,0000,0000,,Ela tem dezenas de milhares de seguidores.
+Dialogue: 0,0:02:17.83,0:02:19.41,Main,Levi,0000,0000,0000,,Dizem um monte de coisas dela.
+Dialogue: 0,0:02:19.62,0:02:21.02,Main,Lucifer,0000,0000,0000,,O que mais?
+Dialogue: 0,0:02:21.85,0:02:25.22,Main,Levi,0000,0000,0000,,Ela levou a Internet para o Pandemônio...
+Dialogue: 0,0:02:25.22,0:02:26.26,Main,Lucifer,0000,0000,0000,,A Internet?
+Dialogue: 0,0:02:26.26,0:02:26.86,Main,Levi,0000,0000,0000,,Sim.
+Dialogue: 0,0:02:26.86,0:02:30.36,Main,Levi,0000,0000,0000,,Ela tem um jogo online com a Mammon\N e atrai seguidores através dele.
+Dialogue: 0,0:02:35.66,0:02:37.25,Main,Levi,0000,0000,0000,,Terminei! É o Behemoth!
+Dialogue: 0,0:02:44.84,0:02:48.02,Main,Levi,0000,0000,0000,,A Belphegor é só uma reclusa, \Numa {\i1}hikikomori{\i0}!
+Dialogue: 0,0:02:57.95,0:02:59.16,Main,Lucifer,0000,0000,0000,,Levi?
+Dialogue: 0,0:03:01.81,0:03:02.95,Main,Lucifer,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:03:20.74,0:03:21.64,Main,Lucifer,0000,0000,0000,,Bolhas?
+Dialogue: 0,0:03:23.09,0:03:24.42,Main,Lucifer,0000,0000,0000,,Behemoth, é?
+Dialogue: 0,0:03:39.82,0:03:42.25,Main,Belphe,0000,0000,0000,,Nossa, você está sem roupa nenhuma?
+Dialogue: 0,0:03:42.68,0:03:45.19,Main,Belphe,0000,0000,0000,,Faz sentido para mim.
+Dialogue: 0,0:03:46.56,0:03:49.61,Main,Belphe,0000,0000,0000,,Vestir roupas é um saco mesmo.
+Dialogue: 0,0:03:50.34,0:03:54.58,Main,Lucifer,0000,0000,0000,,O Quarto Pecado, a Rainha Demônio \Nda Preguiça, Belphegor.
+Dialogue: 0,0:03:54.82,0:03:57.24,Main,Belphe,0000,0000,0000,,Quanto tempo, Luci.
+Dialogue: 0,0:03:57.24,0:03:58.58,Main,Lucifer,0000,0000,0000,,Quem é Luci?
+Dialogue: 0,0:03:58.58,0:04:00.04,Main,Lucifer,0000,0000,0000,,Você não tem respeito algum.
+Dialogue: 0,0:04:00.38,0:04:02.92,Main,Lucifer,0000,0000,0000,,Bem, você me poupou \Nde ter que te procurar.
+Dialogue: 0,0:04:02.92,0:04:05.56,Main,Belphe,0000,0000,0000,,Você está caçando os Pecados Capitais,
+Dialogue: 0,0:04:05.56,0:04:09.87,Main,Belphe,0000,0000,0000,,então a Bel-chin mandou\N dar um fim em você.
+Dialogue: 0,0:04:10.26,0:04:12.22,Main,Lucifer,0000,0000,0000,,Então é assim que vai ser?
+Dialogue: 0,0:04:16.36,0:04:19.91,Main,Belphe,0000,0000,0000,,Sim. Eu vou te enfrentar num jogo.
+Dialogue: 0,0:04:19.91,0:04:20.72,Main,Lucifer,0000,0000,0000,,Jogo?
+Dialogue: 0,0:04:20.72,0:04:25.76,Main,Belphe,0000,0000,0000,,Esse é um jogo online que pedi para\N a Mammo-chin cuidar para mim.
+Dialogue: 0,0:04:25.76,0:04:27.52,Main,Belphe,0000,0000,0000,,As regras são simples.
+Dialogue: 0,0:04:27.52,0:04:32.17,Main,Belphe,0000,0000,0000,,A Rainha Demônio luta contra os \Nheróis pela dominação do mundo.
+Dialogue: 0,0:04:33.34,0:04:35.81,Main,Belphe,0000,0000,0000,,E então, entre a Rainha\N Demônio e os heróis...
+Dialogue: 0,0:04:35.81,0:04:37.63,Main,Lucifer,0000,0000,0000,,Não é óbvio? \NSerei a Rainha Demônio.
+Dialogue: 0,0:04:37.84,0:04:39.83,Main,Belphe,0000,0000,0000,,Imaginava que fosse dizer isso.
+Dialogue: 0,0:04:40.19,0:04:45.19,Main,Belphe,0000,0000,0000,,Nesse caso, farei um evento onde todos\N devem derrotar a Rainha Demônio Lúcifer.
+Dialogue: 0,0:04:45.19,0:04:46.18,Main,Lucifer,0000,0000,0000,,Todos?
+Dialogue: 0,0:04:46.18,0:04:48.14,Main,Lucifer,0000,0000,0000,,Não é você quem vai lutar?
+Dialogue: 0,0:04:49.40,0:04:54.32,Main,Belphe,0000,0000,0000,,Jogos são melhores quando\N todos os jogadores aproveitam.
+Dialogue: 0,0:04:54.32,0:04:57.25,Main,Lucifer,0000,0000,0000,,Quando você diz todos, \Nfala dos seus seguidores?
+Dialogue: 0,0:04:57.25,0:04:58.89,Main,Belphe,0000,0000,0000,,Isso mesmo!
+Dialogue: 0,0:04:58.89,0:05:02.29,Main,Belphe,0000,0000,0000,,Se você dominar o mundo, você vence.
+Dialogue: 0,0:05:02.57,0:05:06.14,Main,Belphe,0000,0000,0000,,Eu até te darei meu trono\N como Pecado Capital.
+Dialogue: 0,0:05:06.14,0:05:08.75,Main,Lucifer,0000,0000,0000,,Você está bastante confiante.
+Dialogue: 0,0:05:08.96,0:05:11.07,Main,Belphe,0000,0000,0000,,Mas se você perder, Luci...
+Dialogue: 0,0:05:11.07,0:05:12.85,Main,Lucifer,0000,0000,0000,,Faça o que você quiser.
+Dialogue: 0,0:05:12.85,0:05:14.45,Main,Lucifer,0000,0000,0000,,Eu não vou perder.
+Dialogue: 0,0:05:15.59,0:05:17.17,Main,Belphe,0000,0000,0000,,Certo...
+Dialogue: 0,0:05:28.33,0:05:30.27,Main,Lucifer,0000,0000,0000,,Vamos lá!
+Dialogue: 0,0:05:30.27,0:05:32.59,Main,Lucifer,0000,0000,0000,,Saiam do meu caminho, seus fracotes!
+Dialogue: 0,0:05:36.32,0:05:40.26,Main,Belphe,0000,0000,0000,,Já que é assim, eu vou me livrar dela!
+Dialogue: 0,0:05:40.26,0:05:42.14,Main,R,0000,0000,0000,,Belphegor-sama!
+Dialogue: 0,0:05:50.89,0:05:52.94,Main,Belphe,0000,0000,0000,,Luci, você é forte como um demônio.
+Dialogue: 0,0:05:54.22,0:05:58.95,Main,Belphe,0000,0000,0000,,Pessoal, estou certa que irá \Naparecer alguém para me substituir!
+Dialogue: 0,0:06:00.72,0:06:03.79,Main,Belphe,0000,0000,0000,,Até lá, protejam esse lugar a todo custo!
+Dialogue: 0,0:06:04.83,0:06:07.18,Main,R4,0000,0000,0000,,Vocês escutaram a Belphegor-sama.
+Dialogue: 0,0:06:07.18,0:06:10.43,Main,R4,0000,0000,0000,,Temos que nos concentrar\N e continuar a batalha!
+Dialogue: 0,0:06:10.59,0:06:14.16,Main,R5,0000,0000,0000,,Sim, precisamos estar \Ndispostos a sacrificar tudo.
+Dialogue: 0,0:06:14.16,0:06:16.39,Main,R3,0000,0000,0000,,Essa emoção e esse suspense...
+Dialogue: 0,0:06:16.39,0:06:19.30,Main,R3,0000,0000,0000,,Agora eu estou animado!
+Dialogue: 0,0:06:21.56,0:06:23.42,Main,Mariya,0000,0000,0000,,Acho que isso é tudo.
+Dialogue: 0,0:06:25.79,0:06:27.57,Main,Mariya,0000,0000,0000,,Hein? Levi-chan?
+Dialogue: 0,0:06:31.21,0:06:33.71,Main,Mariya,0000,0000,0000,,Hein? O quê?
+Dialogue: 0,0:06:34.66,0:06:37.33,Main,Mariya,0000,0000,0000,,Tem alguém... Tem alguém aqui?
+Dialogue: 0,0:06:38.42,0:06:41.33,Main,Mariya,0000,0000,0000,,Ei! Espere aí!
+Dialogue: 0,0:06:45.06,0:06:46.73,Main,Mariya,0000,0000,0000,,Que nevoeiro mais denso...
+Dialogue: 0,0:06:51.88,0:06:54.02,Main,Mariya,0000,0000,0000,,Acho que foi minha imaginação.
+Dialogue: 0,0:06:54.41,0:06:56.75,Main,Belphe,0000,0000,0000,,Você precisa de alguma coisa?
+Dialogue: 0,0:07:00.71,0:07:02.93,Main,Belphe,0000,0000,0000,,Pegue isso aí para mim.
+Dialogue: 0,0:07:06.78,0:07:08.07,Main,Belphe,0000,0000,0000,,O que você acha?
+Dialogue: 0,0:07:08.07,0:07:10.21,Main,Belphe,0000,0000,0000,,É bem leve, não é?
+Dialogue: 0,0:07:10.21,0:07:11.36,Main,Mariya,0000,0000,0000,,Sim...
+Dialogue: 0,0:07:11.59,0:07:14.40,Main,Belphe,0000,0000,0000,,Essa é uma espada mágica.
+Dialogue: 0,0:07:14.40,0:07:16.32,Main,Belphe,0000,0000,0000,,Agora você precisa de uma armadura.
+Dialogue: 0,0:07:21.25,0:07:23.99,Main,Belphe,0000,0000,0000,,Vamos, vista ela...
+Dialogue: 0,0:07:29.77,0:07:31.27,Main,Mariya,0000,0000,0000,,Q-Que pesada.
+Dialogue: 0,0:07:31.59,0:07:34.35,Main,Belphegor,0000,0000,0000,,Pois bem, vamos direto para uma batalha.
+Dialogue: 0,0:07:35.10,0:07:36.15,Main,Mariya,0000,0000,0000,,Impossível...
+Dialogue: 0,0:07:41.59,0:07:42.55,Main,Mariya,0000,0000,0000,,Hein?
+Dialogue: 0,0:07:48.48,0:07:51.90,Main,Belphegor,0000,0000,0000,,Armaduras raras de \Nmetal fazem isso mesmo.
+Dialogue: 0,0:07:52.72,0:07:54.63,Main,Mariya,0000,0000,0000,,É-É muito pesada.
+Dialogue: 0,0:07:58.77,0:08:01.06,Main,Mariya,0000,0000,0000,,Me ajudem!
+Dialogue: 0,0:08:01.45,0:08:02.76,Main,Mariya,0000,0000,0000,,Alguém!
+Dialogue: 0,0:08:03.75,0:08:05.72,Main,Mariya,0000,0000,0000,,Me solte!
+Dialogue: 0,0:08:08.27,0:08:09.19,Main,Mariya,0000,0000,0000,,Hein?
+Dialogue: 0,0:08:15.26,0:08:17.40,Main,Belphe,0000,0000,0000,,Isso foi excelente.
+Dialogue: 0,0:08:19.76,0:08:25.24,Main,Belphe,0000,0000,0000,,Esse mundo está em grave perigo \Npor conta de uma Rainha Demônio.
+Dialogue: 0,0:08:25.24,0:08:26.23,Main,Mariya,0000,0000,0000,,Rainha Demônio?
+Dialogue: 0,0:08:26.23,0:08:31.69,Main,Belphe,0000,0000,0000,,Você vai partir em uma jornada \Npara derrotar a Rainha Demônio.
+Dialogue: 0,0:08:34.94,0:08:37.07,Main,Mariya,0000,0000,0000,,Sem chance. Nem pensar.
+Dialogue: 0,0:08:37.07,0:08:38.89,Main,Belphe,0000,0000,0000,,É, eu acho que vou precisar daquilo.
+Dialogue: 0,0:08:45.97,0:08:46.70,Main,Belphe,0000,0000,0000,,Tome.
+Dialogue: 0,0:08:48.49,0:08:50.28,Main,Belphe,0000,0000,0000,,Muito bem, estamos prontas.
+Dialogue: 0,0:08:50.55,0:08:51.70,Main,Mariya,0000,0000,0000,,Mas que leve.
+Dialogue: 0,0:08:51.70,0:08:52.68,Main,Mariya,0000,0000,0000,,Com isso, eu posso...
+Dialogue: 0,0:08:53.03,0:08:55.94,Main,Mariya,0000,0000,0000,,Espere aí. De onde você tirou isso?
+Dialogue: 0,0:08:56.32,0:08:58.17,Main,Belphe,0000,0000,0000,,Ficou bom.
+Dialogue: 0,0:08:58.17,0:09:01.34,Main,Belphe,0000,0000,0000,,A defesa dela é ainda maior que a de antes.
+Dialogue: 0,0:09:02.25,0:09:04.45,Main,Mariya,0000,0000,0000,,Não é esse o problema!
+Dialogue: 0,0:09:04.45,0:09:07.37,Main,Belphe,0000,0000,0000,,Como você reclama.
+Dialogue: 0,0:09:07.74,0:09:09.86,Main,Belphe,0000,0000,0000,,Anda, é hora de você lutar.
+Dialogue: 0,0:09:16.47,0:09:18.73,Main,R1,0000,0000,0000,,Se afastem! Se afastem!
+Dialogue: 0,0:09:18.73,0:09:22.39,Main,R2,0000,0000,0000,,Nunca derrotaremos essa \Ncoisa com itens gratuitos!
+Dialogue: 0,0:09:29.83,0:09:32.64,Main,Belphe,0000,0000,0000,,Maririn, você talvez consiga derrotá-lo.
+Dialogue: 0,0:09:32.64,0:09:33.94,Main,Mariya,0000,0000,0000,,Maririn?
+Dialogue: 0,0:09:33.94,0:09:35.16,Main,Mariya,0000,0000,0000,,Você quer dizer eu?
+Dialogue: 0,0:09:35.66,0:09:38.22,Main,Belphe,0000,0000,0000,,Eu não posso lutar mais,
+Dialogue: 0,0:09:38.22,0:09:41.67,Main,Belphe,0000,0000,0000,,então quero que salve \Neste mundo em meu lugar,
+Dialogue: 0,0:09:41.67,0:09:43.67,Main,Belphe,0000,0000,0000,,heroína Maririn!
+Dialogue: 0,0:09:45.54,0:09:46.71,Main,Mariya,0000,0000,0000,,Lutar...
+Dialogue: 0,0:09:46.71,0:09:48.02,Main,Mariya,0000,0000,0000,,Eu?
+Dialogue: 0,0:10:09.42,0:10:10.44,Main,R4,0000,0000,0000,,Você nos salvou!
+Dialogue: 0,0:10:10.44,0:10:11.66,Main,R4,0000,0000,0000,,Você é forte!
+Dialogue: 0,0:10:11.66,0:10:13.88,Main,R5,0000,0000,0000,,Essa não é uma espada mágica?
+Dialogue: 0,0:10:15.69,0:10:17.01,Main,R5,0000,0000,0000,,Qual o seu nome?
+Dialogue: 0,0:10:18.10,0:10:20.55,Main,Mariya,0000,0000,0000,,Heroína Maririn.
+Dialogue: 0,0:10:31.03,0:10:33.68,Main,Belphe,0000,0000,0000,,Ela é boa nisso.
+Dialogue: 0,0:10:34.02,0:10:37.43,Main,Belial,0000,0000,0000,,Como anda o plano para\N aprisionar a Lúcifer?
+Dialogue: 0,0:10:37.68,0:10:41.90,Main,Belphe,0000,0000,0000,,Bem, ela era forte demais e meus \Nseguidores já estavam para desistir,
+Dialogue: 0,0:10:42.25,0:10:45.90,Main,Belphe,0000,0000,0000,,mas a Maririn apareceu para salvar as coisas.
+Dialogue: 0,0:10:45.90,0:10:48.86,Main,Belphe,0000,0000,0000,,Tudo está indo exatamente como planejei.
+Dialogue: 0,0:10:49.29,0:10:51.21,Main,,0000,0000,0000,,Não me decepcione.
+Dialogue: 0,0:10:51.52,0:10:55.73,Main,Belial,0000,0000,0000,,Você está juntando um \Nmonte de porcaria aqui.
+Dialogue: 0,0:10:55.73,0:10:57.25,Main,Belial,0000,0000,0000,,Devia dar uma limpada nisso.
+Dialogue: 0,0:10:57.50,0:10:59.44,Main,Belphe,0000,0000,0000,,Não tem problema.
+Dialogue: 0,0:10:59.44,0:11:02.93,Main,Belphe,0000,0000,0000,,Eu sei onde cada coisa está.
+Dialogue: 0,0:11:02.93,0:11:04.72,Main,Belphe,0000,0000,0000,,E minha cauda consegue\N alcançar tudo assim.
+Dialogue: 0,0:11:10.91,0:11:13.11,Main,Mariya,0000,0000,0000,,Tem uma Rainha Demônio por aqui?
+Dialogue: 0,0:11:13.11,0:11:14.42,Main,Belphegor,0000,0000,0000,,Isso mesmo.
+Dialogue: 0,0:11:14.42,0:11:17.21,Main,Belphegor,0000,0000,0000,,Ela está relaxando na fonte\N termal, aparentemente.
+Dialogue: 0,0:11:17.21,0:11:18.36,Main,Mariya,0000,0000,0000,,Mesmo?
+Dialogue: 0,0:11:29.39,0:11:31.81,Main,Mariya,0000,0000,0000,,Você é... Lúcifer?
+Dialogue: 0,0:11:32.29,0:11:33.54,Main,Lucifer,0000,0000,0000,,Maria?
+Dialogue: 0,0:11:34.13,0:11:37.91,Main,Lucifer,0000,0000,0000,,Então é você a tal heroína Maririn?
+Dialogue: 0,0:11:37.91,0:11:40.48,Main,Mariya,0000,0000,0000,,Creio que sim.
+Dialogue: 0,0:11:40.48,0:11:45.02,Main,Mariya,0000,0000,0000,,Não achava que você fosse \Numa Rainha Demônio malvada!
+Dialogue: 0,0:11:45.46,0:11:48.18,Main,Lucifer,0000,0000,0000,,Sim, sim, não se preocupe.
+Dialogue: 0,0:11:48.18,0:11:49.97,Main,Lucifer,0000,0000,0000,,Venha aqui.
+Dialogue: 0,0:11:50.56,0:11:51.97,Main,Lucifer,0000,0000,0000,,Está uma delícia.
+Dialogue: 0,0:11:51.97,0:11:53.04,Main,Mariya,0000,0000,0000,,Eu não quero.
+Dialogue: 0,0:11:53.50,0:11:56.77,Main,Lucifer,0000,0000,0000,,Isso é meio clichê, mas te\N darei metade do mundo.
+Dialogue: 0,0:11:56.77,0:11:57.96,Main,Mariya,0000,0000,0000,,Eu não preciso disso!
+Dialogue: 0,0:11:58.86,0:12:02.52,Main,Lucifer,0000,0000,0000,,Você ficou bem valente \Nlonge da minha presença.
+Dialogue: 0,0:12:02.52,0:12:06.11,Main,Mariya,0000,0000,0000,,Todos estão contando comigo agora.
+Dialogue: 0,0:12:06.11,0:12:07.13,Main,Mariya,0000,0000,0000,,É por isso que eu...
+Dialogue: 0,0:12:07.13,0:12:08.48,Main,R1,0000,0000,0000,,Maririn, você consegue!
+Dialogue: 0,0:12:08.48,0:12:09.27,Main,R2,0000,0000,0000,,Vai com tudo!
+Dialogue: 0,0:12:09.27,0:12:11.13,Main,R3,0000,0000,0000,,Derrote ela!
+Dialogue: 0,0:12:11.43,0:12:13.74,Main,Lucifer,0000,0000,0000,,Vocês estão se achando.
+Dialogue: 0,0:12:13.74,0:12:15.00,Main,Lucifer,0000,0000,0000,,Maririn, sua tola.
+Dialogue: 0,0:12:15.00,0:12:16.20,Main,Mariya,0000,0000,0000,,Prepare-se.
+Dialogue: 0,0:12:19.81,0:12:23.09,Main,Mariya,0000,0000,0000,,Eu vou te derrotar e salvar o mundo!
+Dialogue: 0,0:12:23.09,0:12:24.56,Main,Lucifer,0000,0000,0000,,Não me resta escolha.
+Dialogue: 0,0:12:24.56,0:12:26.27,Main,Lucifer,0000,0000,0000,,Você precisa ser castigada.
+Dialogue: 0,0:12:30.89,0:12:32.72,Main,Lucifer,0000,0000,0000,,Doeu, não?
+Dialogue: 0,0:12:32.72,0:12:35.62,Main,Lucifer,0000,0000,0000,,Essa é a fonte termal do Canal Nº 5
+Dialogue: 0,0:12:35.62,0:12:36.86,Main,Lucifer,0000,0000,0000,,Os efeitos dela incluem...
+Dialogue: 0,0:12:36.86,0:12:38.36,sign_18147_165_Efeitos_de_linge,Lucifer,0000,0000,0000,,Efeitos de lingerie são negados.\NChance de aumentar os seios.
+Dialogue: 0,0:12:38.36,0:12:40.51,Main,Lucifer,0000,0000,0000,,...a anulação de qualquer lingerie!
+Dialogue: 0,0:12:48.13,0:12:50.90,Main,Mariya,0000,0000,0000,,Não... Eu não consigo.
+Dialogue: 0,0:12:50.90,0:12:54.03,Main,Mariya,0000,0000,0000,,Você vai me derrotar e salvar o mundo?
+Dialogue: 0,0:12:54.03,0:12:56.12,Main,Mariya,0000,0000,0000,,Não me entenda mal.
+Dialogue: 0,0:12:56.57,0:13:00.20,Main,Mariya,0000,0000,0000,,Eu salvarei os humanos.
+Dialogue: 0,0:13:01.87,0:13:03.50,Main,Belphe,0000,0000,0000,,Miau!
+Dialogue: 0,0:13:03.75,0:13:07.73,Main,Belphe,0000,0000,0000,,A heroína Maririn não pode perder agora.
+Dialogue: 0,0:13:07.73,0:13:09.47,Main,Belphe,0000,0000,0000,,Vamos recuar por um instante.
+Dialogue: 0,0:13:09.47,0:13:10.56,Main,Lucifer,0000,0000,0000,,Ora sua...
+Dialogue: 0,0:13:11.57,0:13:13.59,Main,Belphe,0000,0000,0000,,Até mais, Luci.
+Dialogue: 0,0:13:19.42,0:13:20.86,Main,Belphe,0000,0000,0000,,Calcinhas vegetais.
+Dialogue: 0,0:13:20.86,0:13:21.85,Main,Belphe,0000,0000,0000,,Ficaram ótimas.
+Dialogue: 0,0:13:22.84,0:13:24.57,Main,Mariya,0000,0000,0000,,Isso coça bastante.
+Dialogue: 0,0:13:24.57,0:13:29.52,Main,Belphe,0000,0000,0000,,Todas as plantas aqui são venenosas,\N então não posso fazer nada.
+Dialogue: 0,0:13:29.52,0:13:32.03,Main,Mariya,0000,0000,0000,,Mas eu não estou aguentando.
+Dialogue: 0,0:13:32.23,0:13:35.83,Main,Belphe,0000,0000,0000,,Eu não tenho nenhum outro equipamento.
+Dialogue: 0,0:13:35.83,0:13:38.24,Main,Mariya,0000,0000,0000,,Ao menos me deixe vestir\N umas roupas normais.
+Dialogue: 0,0:13:38.47,0:13:41.30,Main,Belphe,0000,0000,0000,,Cavalo dado não se olha os dentes.
+Dialogue: 0,0:13:41.30,0:13:46.73,Main,Belphe,0000,0000,0000,,Você não vai conseguir derrotar a\NRainha Demônio se isso te incomoda.
+Dialogue: 0,0:13:46.73,0:13:48.25,Main,Mariya,0000,0000,0000,,Eu sei disso.
+Dialogue: 0,0:13:48.25,0:13:49.08,Main,Mariya,0000,0000,0000,,Gata-sama!
+Dialogue: 0,0:13:49.89,0:13:52.55,Main,Mariya,0000,0000,0000,,Por favor, me treine.
+Dialogue: 0,0:13:53.22,0:13:55.69,Main,Belphe,0000,0000,0000,,Irei acreditar em suas palavras.
+Dialogue: 0,0:13:56.25,0:14:01.48,Main,Belphe,0000,0000,0000,,Você derrotará a Rainha Demônio e\N a prenderá para toda a eternidade.
+Dialogue: 0,0:14:02.08,0:14:04.69,Main,Belphe,0000,0000,0000,,Que comece o treinamento!
+Dialogue: 0,0:14:05.81,0:14:10.81,songs,Belphe,0000,0000,0000,,Mas que saco!
+Dialogue: 0,0:14:11.38,0:14:14.28,songs,Belphe,0000,0000,0000,,Ah nem, eu não quero trabalhar
+Dialogue: 0,0:14:14.28,0:14:17.29,songs,Belphe,0000,0000,0000,,Ah nem, vamos relaxar
+Dialogue: 0,0:14:17.29,0:14:19.99,songs,Belphe,0000,0000,0000,,Ah nem, não vou limpar nada não
+Dialogue: 0,0:14:19.99,0:14:22.96,songs,Belphe,0000,0000,0000,,Ah nem, quero ficar deitada o tempo todo
+Dialogue: 0,0:14:22.96,0:14:24.42,songs,Belphe,0000,0000,0000,,Ah nem, ah nem, miau
+Dialogue: 0,0:14:24.42,0:14:25.46,Main,Belphe,0000,0000,0000,,Isso aí!
+Dialogue: 0,0:14:25.46,0:14:26.51,Main,Belphe,0000,0000,0000,,Um, dois!
+Dialogue: 0,0:14:27.08,0:14:31.96,songs,Belphe,0000,0000,0000,,Quando quer algo, você aparece
+Dialogue: 0,0:14:27.41,0:14:28.95,Main,Belphe,0000,0000,0000,,Lá vai!
+Dialogue: 0,0:14:32.78,0:14:38.12,songs,Belphe,0000,0000,0000,,Mas agora estou cansada, \Nentão quem sabe depois
+Dialogue: 0,0:14:38.12,0:14:43.50,songs,Belphe,0000,0000,0000,,Piscar e até respirar...
+Dialogue: 0,0:14:42.91,0:14:44.47,Main,Belphe,0000,0000,0000,,Elas estão vindo!
+Dialogue: 0,0:14:43.50,0:14:49.78,songs,Belphe,0000,0000,0000,,Quem tem tempo para isso?
+Dialogue: 0,0:14:47.64,0:14:49.79,Main,Belphe,0000,0000,0000,,Eu odeio insetos!
+Dialogue: 0,0:14:49.78,0:14:54.74,songs,Belphe,0000,0000,0000,,Ah nem, ah nem, sejamos todos ah nem.
+Dialogue: 0,0:14:55.08,0:15:00.33,songs,Belphe,0000,0000,0000,,Ah não, não, ah nem mesmo
+Dialogue: 0,0:15:00.33,0:15:08.59,songs,Belphe,0000,0000,0000,,Tenho preguiça até de apertar botões \Npara falar com os outros
+Dialogue: 0,0:15:09.29,0:15:12.12,songs,Belphe,0000,0000,0000,,Quem precisa fazer qualquer coisa?
+Dialogue: 0,0:15:12.12,0:15:15.09,songs,Belphe,0000,0000,0000,,Não preciso estar certa
+Dialogue: 0,0:15:15.09,0:15:20.50,songs,Belphe,0000,0000,0000,,Quero que tudo se exploda
+Dialogue: 0,0:15:20.50,0:15:26.19,songs,Belphe,0000,0000,0000,,Se eu me negar a fazer qualquer coisa,
+Dialogue: 0,0:15:26.19,0:15:31.29,songs,Belphe,0000,0000,0000,,tudo o que eu quero vai acontecer na hora
+Dialogue: 0,0:15:31.29,0:15:36.25,songs,Belphe,0000,0000,0000,,Eu não quero fazer nada no momento
+Dialogue: 0,0:15:36.25,0:15:38.46,songs,Belphe,0000,0000,0000,,Agora eu não quero nem saber
+Dialogue: 0,0:15:37.57,0:15:40.44,songs - bottom,Belphe,0000,0000,0000,,Ah nem, eu não quero trabalhar
+Dialogue: 0,0:15:39.52,0:15:41.58,songs,Belphe,0000,0000,0000,,Mas que saco
+Dialogue: 0,0:15:40.44,0:15:43.46,songs - bottom,Belphe,0000,0000,0000,,Ah nem, vamos relaxar
+Dialogue: 0,0:15:42.29,0:15:44.39,songs,Belphe,0000,0000,0000,,Mas que saco
+Dialogue: 0,0:15:43.46,0:15:46.19,songs - bottom,Belphe,0000,0000,0000,,Ah nem, não vou limpar nada não
+Dialogue: 0,0:15:45.32,0:15:47.77,songs,Belphe,0000,0000,0000,,Mas que saco
+Dialogue: 0,0:15:46.19,0:15:49.33,songs - bottom,Belphe,0000,0000,0000,,Ah nem, quero ficar deitada o tempo todo
+Dialogue: 0,0:15:49.33,0:15:55.41,Flashback-Italics,Belphe,0000,0000,0000,,No fundo da Cachoeira Julio Iglesias, \Nexiste um anjo que controla a água.
+Dialogue: 0,0:15:55.41,0:15:58.83,Flashback-Italics,Belphe,0000,0000,0000,,Esse anjo protege os equipamentos\N lendários que ali repousam.
+Dialogue: 0,0:15:58.83,0:16:01.64,Flashback-Italics,Mariya,0000,0000,0000,,Então você quer que eu derrote\N o anjo e pegue o equipamento?
+Dialogue: 0,0:16:02.03,0:16:04.09,Flashback-Italics,Mariya,0000,0000,0000,,Eu não gosto dessa ideia...
+Dialogue: 0,0:16:04.09,0:16:08.32,Flashback-Italics,Belphe,0000,0000,0000,,Heroína Maririn, isso é\N para salvar o mundo.
+Dialogue: 0,0:16:09.56,0:16:11.40,Main,Mariya,0000,0000,0000,,{\i1}Anjo-sama{\i0}...
+Dialogue: 0,0:16:11.79,0:16:16.95,Main,Levi,0000,0000,0000,,Heroína, a Dama lhe guiou até aqui,\N assim como ela faz com tudo.
+Dialogue: 0,0:16:16.95,0:16:20.70,Main,Levi,0000,0000,0000,,Seja grata por esse milagre\N e complete o seu desafio.
+Dialogue: 0,0:16:21.82,0:16:23.97,Main,Mariya,0000,0000,0000,,Hein? Levi-chan?
+Dialogue: 0,0:16:23.97,0:16:26.55,Main,Levi,0000,0000,0000,,Sim, meu nome é Levi.
+Dialogue: 0,0:16:26.55,0:16:27.22,Main,Levi,0000,0000,0000,,Hein?
+Dialogue: 0,0:16:28.25,0:16:30.76,Main,Levi,0000,0000,0000,,O que você está fazendo aqui?!
+Dialogue: 0,0:16:30.76,0:16:32.13,Main,Mariya,0000,0000,0000,,E por que você é um anjo?
+Dialogue: 0,0:16:32.13,0:16:34.73,Main,Levi,0000,0000,0000,,N-Não é do seu interesse!
+Dialogue: 0,0:16:34.73,0:16:36.59,Main,Levi,0000,0000,0000,,Nem um pouquinho!
+Dialogue: 0,0:16:36.59,0:16:39.51,Main,Mariya,0000,0000,0000,,Essa roupa de anjo ficou\N muito bonita em você!
+Dialogue: 0,0:16:40.32,0:16:41.80,Main,Levi,0000,0000,0000,,Vá embora.
+Dialogue: 0,0:16:41.80,0:16:43.55,Main,Levi,0000,0000,0000,,Eu vou te dar o equipamento lendário!
+Dialogue: 0,0:16:43.55,0:16:44.78,Main,Mariya,0000,0000,0000,,Tem certeza?
+Dialogue: 0,0:16:44.78,0:16:46.56,Main,Levi,0000,0000,0000,,Sim, eu vou te dar ele.
+Dialogue: 0,0:16:48.39,0:16:49.73,Main,Levi,0000,0000,0000,,Agora vá embora.
+Dialogue: 0,0:16:50.57,0:16:51.88,Main,Levi,0000,0000,0000,,Não fale para ninguém.
+Dialogue: 0,0:16:51.88,0:16:52.46,Main,Mariya,0000,0000,0000,,Hein?
+Dialogue: 0,0:16:52.46,0:16:54.44,Main,Levi,0000,0000,0000,,Eu estou falando sério!
+Dialogue: 0,0:16:55.67,0:16:57.32,Main,Mariya,0000,0000,0000,,Você ficou mesmo muito bonita.
+Dialogue: 0,0:16:57.77,0:17:01.30,Main,Levi,0000,0000,0000,,Se contar para a Onee-sama, \Ncoloco uma maldição em você!
+Dialogue: 0,0:17:02.94,0:17:06.00,Main,Mariya,0000,0000,0000,,Essa é igual àquela outra, não?
+Dialogue: 0,0:17:06.43,0:17:09.46,Main,Belphe,0000,0000,0000,,É mais barato copiar o mesmo item \Ncom uma cor diferente.
+Dialogue: 0,0:17:19.60,0:17:21.01,Main,R6,0000,0000,0000,,É a heroína Maririn!
+Dialogue: 0,0:17:21.01,0:17:22.40,Main,R5,0000,0000,0000,,Você veio!
+Dialogue: 0,0:17:22.40,0:17:24.08,Main,Mariya,0000,0000,0000,,Eu cheguei!
+Dialogue: 0,0:17:24.08,0:17:27.59,Main,R3,0000,0000,0000,,Eu tenho que trabalhar amanhã,\N então acho que vou sair por hoje.
+Dialogue: 0,0:17:27.59,0:17:29.10,Main,R2,0000,0000,0000,,Já está tarde assim?
+Dialogue: 0,0:17:29.10,0:17:30.72,Main,R5,0000,0000,0000,,Eu tenho que ir também.
+Dialogue: 0,0:17:30.72,0:17:33.49,Main,Belphe,0000,0000,0000,,Vocês já estão saindo?
+Dialogue: 0,0:17:34.77,0:17:36.95,Main,Mariya,0000,0000,0000,,Hein? Gata-sama?
+Dialogue: 0,0:17:37.24,0:17:40.17,Main,Belphe,0000,0000,0000,,Agora que as coisas iam ficar interessantes.
+Dialogue: 0,0:17:40.54,0:17:43.40,Main,R3,0000,0000,0000,,Eu vou ser demitido \Nse tiver de faltar de novo.
+Dialogue: 0,0:17:43.40,0:17:47.38,Main,Belphe,0000,0000,0000,,Você devia é pedir as contas\N se não te deixam faltar.
+Dialogue: 0,0:17:47.38,0:17:48.89,Main,Belphe,0000,0000,0000,,Trabalhar é perder.
+Dialogue: 0,0:17:49.27,0:17:53.09,Main,Belphe,0000,0000,0000,,Darei itens especiais a todos vocês.
+Dialogue: 0,0:17:54.21,0:17:55.78,Main,R4,0000,0000,0000,,Equipamento demoníaco!
+Dialogue: 0,0:17:55.78,0:17:58.33,Main,R4,0000,0000,0000,,Acho que podemos vencer \Na Rainha Demônio assim.
+Dialogue: 0,0:17:59.01,0:18:01.20,Main,R5,0000,0000,0000,,Acho que vou tentar!
+Dialogue: 0,0:18:01.20,0:18:03.10,Main,R3,0000,0000,0000,,Ah, dane-se o trabalho!
+Dialogue: 0,0:18:03.10,0:18:04.70,Main,BG,0000,0000,0000,,Belphegor-sama!
+Dialogue: 0,0:18:08.89,0:18:10.79,Main,Lucifer,0000,0000,0000,,Isso é divertido.
+Dialogue: 0,0:18:10.79,0:18:13.69,Main,Lucifer,0000,0000,0000,,Isso que é estar excitada.
+Dialogue: 0,0:18:13.69,0:18:15.95,Main,Lucifer,0000,0000,0000,,Ser uma Rainha Demônio é ótimo!
+Dialogue: 0,0:18:16.25,0:18:21.16,Main,Lucifer,0000,0000,0000,,Vou mostrar para vocês o quão \Nterrível a Rainha Demônio Lúcifer é.
+Dialogue: 0,0:18:22.58,0:18:28.03,Main,Belphe,0000,0000,0000,,Heroína Maririn, tenho certeza que \Nconsegue derrotar a Rainha Demônio.
+Dialogue: 0,0:18:28.03,0:18:28.75,Main,Mariya,0000,0000,0000,,Certo.
+Dialogue: 0,0:18:30.66,0:18:32.80,Main,Mariya,0000,0000,0000,,Vamos derrotar a Rainha Demônio!
+Dialogue: 0,0:18:34.90,0:18:37.50,Main,Lucifer,0000,0000,0000,,Estava esperando por você, heroína Maririn.
+Dialogue: 0,0:18:37.81,0:18:40.01,Main,Lucifer,0000,0000,0000,,Virou bichinho de estimação dela, é?
+Dialogue: 0,0:18:40.44,0:18:42.97,Main,Mariya,0000,0000,0000,,Eu não vou perder mais!
+Dialogue: 0,0:18:42.97,0:18:44.36,Main,Lucifer,0000,0000,0000,,Muito bem.
+Dialogue: 0,0:18:44.36,0:18:47.45,Main,Lucifer,0000,0000,0000,,Vou arrancar suas roupas e fazer \Nvocê chorar como uma criancinha.
+Dialogue: 0,0:18:47.45,0:18:49.51,Main,Lucifer,0000,0000,0000,,Isso vai ser divertido!
+Dialogue: 0,0:18:57.53,0:18:58.84,Main,Lucifer,0000,0000,0000,,Eu sabia.
+Dialogue: 0,0:18:58.84,0:19:01.11,Main,Lucifer,0000,0000,0000,,Você fica muito melhor nua.
+Dialogue: 0,0:19:05.18,0:19:06.95,Main,Lucifer,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:19:10.55,0:19:11.64,Main,Mariya,0000,0000,0000,,Hein?
+Dialogue: 0,0:19:12.08,0:19:13.84,Main,Lucifer,0000,0000,0000,,Equipamento lendário...
+Dialogue: 0,0:19:13.84,0:19:15.18,Main,Mariya,0000,0000,0000,,Prepare-se!
+Dialogue: 0,0:19:19.88,0:19:21.97,Main,Belphe,0000,0000,0000,,Acabe com ela!
+Dialogue: 0,0:19:23.42,0:19:25.42,Main,Mariya,0000,0000,0000,,A Rainha Demônio foi derrotada.
+Dialogue: 0,0:19:28.94,0:19:30.75,Main,R3,0000,0000,0000,,Eu preciso ir trabalhar.
+Dialogue: 0,0:19:30.75,0:19:31.61,Main,R4,0000,0000,0000,,Eu também.
+Dialogue: 0,0:19:31.61,0:19:33.73,Main,R5,0000,0000,0000,,Que cansaço.
+Dialogue: 0,0:19:33.73,0:19:36.50,Main,R6,0000,0000,0000,,Belphegor-sama, isso foi divertido.
+Dialogue: 0,0:19:36.50,0:19:37.88,Main,R4,0000,0000,0000,,Até a próxima.
+Dialogue: 0,0:19:37.88,0:19:39.28,Main,R3,0000,0000,0000,,Tenham uma boa jornada!
+Dialogue: 0,0:19:41.31,0:19:46.42,Main,Belphe,0000,0000,0000,,Não, parem! Não foi isso o que planejei!
+Dialogue: 0,0:19:46.42,0:19:49.37,Main,Belphe,0000,0000,0000,,Se não fizer isso, você não\N me deixa escolha, Maririn.
+Dialogue: 0,0:19:50.02,0:19:51.62,Main,Belphe,0000,0000,0000,,Eu mesma faço!
+Dialogue: 0,0:19:57.80,0:19:59.92,Main,Belphe,0000,0000,0000,,Não me atrapalhe!
+Dialogue: 0,0:20:00.98,0:20:02.52,Main,Lucifer,0000,0000,0000,,Um ataque desses...
+Dialogue: 0,0:20:02.52,0:20:04.19,Main,Lucifer,0000,0000,0000,,É assim...
+Dialogue: 0,0:20:04.88,0:20:06.25,Main,Lucifer,0000,0000,0000,,...que se usa magia!
+Dialogue: 0,0:20:08.05,0:20:11.11,Main,Belphe,0000,0000,0000,,O jogo vai {\i1}bugar{\i0} se você fizer isso!
+Dialogue: 0,0:20:11.11,0:20:12.90,Main,Lucifer,0000,0000,0000,,Como se eu me importasse!
+Dialogue: 0,0:20:12.90,0:20:15.77,Main,Lucifer,0000,0000,0000,,Tudo o que me importa é te derrotar!
+Dialogue: 0,0:20:18.93,0:20:22.57,Main,Belphe,0000,0000,0000,,Mas que saco...
+Dialogue: 0,0:20:22.57,0:20:24.45,Main,Belphe,0000,0000,0000,,Já chega.
+Dialogue: 0,0:20:24.45,0:20:26.24,Main,Lucifer,0000,0000,0000,,Então você admite derrota?
+Dialogue: 0,0:20:26.53,0:20:29.33,Main,Belphe,0000,0000,0000,,Todos os meus seguidores sumiram.
+Dialogue: 0,0:20:29.33,0:20:32.66,Main,Belphe,0000,0000,0000,,Não tem graça se você continuar com isso.
+Dialogue: 0,0:20:33.45,0:20:37.71,Main,Belphe,0000,0000,0000,,Eu nunca mais vou jogar\N nenhum jogo com você!
+Dialogue: 0,0:20:44.52,0:20:46.85,Main,Belial,0000,0000,0000,,O que você está fazendo, Preguiça?!
+Dialogue: 0,0:20:46.85,0:20:48.59,Main,Belphe,0000,0000,0000,,Nada.
+Dialogue: 0,0:20:49.45,0:20:53.75,Main,Belphe,0000,0000,0000,,Me cansei, então não vou \Njogar online por um tempo.
+Dialogue: 0,0:20:55.23,0:20:56.44,sign_30096_317_Mammon,Belphe,0000,0000,0000,,Mammon
+Dialogue: 0,0:20:56.67,0:20:59.06,Main,Belphe,0000,0000,0000,,Não pode ser!
+Dialogue: 0,0:21:00.99,0:21:03.36,Main,Lucifer,0000,0000,0000,,Fico surpresa de você \Nter percebido que estava
+Dialogue: 0,0:21:03.36,0:21:07.66,Main,Lucifer,0000,0000,0000,,num jogo que a Belphegor criou\N para conseguir seguidores.
+Dialogue: 0,0:21:07.66,0:21:11.83,Main,Mariya,0000,0000,0000,,Me assustei quando vi que fui\N parar em um outro mundo!
+Dialogue: 0,0:21:11.83,0:21:15.42,Main,Mariya,0000,0000,0000,,Foi divertido ser uma pessoa diferente,
+Dialogue: 0,0:21:15.42,0:21:19.28,Main,Mariya,0000,0000,0000,,mas achei estranho quando\N tive de lutar com você.
+Dialogue: 0,0:21:19.58,0:21:22.41,Main,Mariya,0000,0000,0000,,Parecia que tudo era perfeito demais.
+Dialogue: 0,0:21:22.41,0:21:24.25,Main,Mariya,0000,0000,0000,,Como se tudo fosse uma farsa.
+Dialogue: 0,0:21:24.25,0:21:26.27,Main,Lucifer,0000,0000,0000,,Era só um jogo.
+Dialogue: 0,0:21:26.58,0:21:29.21,Main,Lucifer,0000,0000,0000,,É por isso que, mesmo \Nse você me derrotasse,
+Dialogue: 0,0:21:29.22,0:21:30.89,Main,Lucifer,0000,0000,0000,,o próximo evento \Ncomeçaria logo em seguida,
+Dialogue: 0,0:21:30.89,0:21:33.98,Main,Lucifer,0000,0000,0000,,e aquele mundo estaria \Nem perigo mais uma vez.
+Dialogue: 0,0:21:33.98,0:21:36.98,Main,Mariya,0000,0000,0000,,Desculpe, eu acabei me deixando levar.
+Dialogue: 0,0:21:36.98,0:21:39.92,Main,Lucifer,0000,0000,0000,,Você iria me derrotar e salvar o mundo?
+Dialogue: 0,0:21:39.92,0:21:41.66,Main,Lucifer,0000,0000,0000,,Quer tentar de novo?
+Dialogue: 0,0:21:41.66,0:21:44.18,Main,Lucifer,0000,0000,0000,,Heroína Maririn e sua \Narmadura de lingerie...
+Dialogue: 0,0:21:44.18,0:21:46.95,Main,Mariya,0000,0000,0000,,Você é muito má, Lúcifer!
+Dialogue: 0,0:21:47.34,0:21:49.65,Main,Lucifer,0000,0000,0000,,E qual a explicação disso?
+Dialogue: 0,0:21:49.65,0:21:51.18,Main,Mariya,0000,0000,0000,,Bem...
+Dialogue: 0,0:21:52.04,0:21:53.63,Main,Lucifer,0000,0000,0000,,Asas de anjo?
+Dialogue: 0,0:21:53.97,0:21:57.54,Main,Lucifer,0000,0000,0000,,Levi, você é corajosa...
+Dialogue: 0,0:21:58.44,0:21:59.87,Main,Levi,0000,0000,0000,,Essa não.
+Dialogue: 0,0:23:32.05,0:23:37.06,sign_33856_340_Epis__dio_7,{Episode 7,0000,0000,0000,,Episódio 7
+Dialogue: 0,0:23:32.05,0:23:37.06,sign_33856_341_Gula_Inocente,{Episode 7,0000,0000,0000,,Gula Inocente
+Dialogue: 0,0:23:37.06,0:23:40.02,sign_33976_342_Ilustra____o__Hi,,0000,0000,0000,,Ilustração: Hisasi
